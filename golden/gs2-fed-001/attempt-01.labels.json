@@ -1,0 +1,36 @@
+{
+  "_note": "SIMULATED labels copied from the worked example in docs/01-brainstorm-evaluator-v1.md section 8. Not yet human-reviewed. Replace with real, double-labelled attempts (see docs/01 section 9).",
+  "student_decode": "Discuss Gov const position + examine issues",
+  "decode_check": {
+    "directives_identified": ["discuss", "examine"],
+    "missed_directives": [],
+    "misread": false,
+    "drifts": false,
+    "comment": ""
+  },
+  "points": [
+    {"id": "p1", "text": "Gov – const head, Art 153", "maps_to": "dual_role", "relevance": "relevant", "quality": "specific",
+     "evidence": [{"anchor": "Art 153", "status": "accurate"}]},
+    {"id": "p2", "text": "appointed by Pres, pleasure (156)", "maps_to": "appointment_tenure", "relevance": "relevant", "quality": "specific",
+     "evidence": [{"anchor": "Art 156", "status": "accurate"}]},
+    {"id": "p3", "text": "discretion Art 163", "maps_to": "discretionary_powers", "relevance": "relevant", "quality": "label",
+     "evidence": [{"anchor": "Art 163", "status": "accurate"}]},
+    {"id": "p4", "text": "agent of centre", "maps_to": "dual_role", "relevance": "relevant", "quality": "label", "evidence": []},
+    {"id": "p5", "text": "misuse 356 – Bommai", "maps_to": "art356", "relevance": "relevant", "quality": "specific",
+     "evidence": [{"anchor": "Art 356", "status": "accurate"}, {"anchor": "Bommai", "status": "accurate"}]},
+    {"id": "p6", "text": "political appointees", "maps_to": "politicisation", "relevance": "relevant", "quality": "label", "evidence": []},
+    {"id": "p7", "text": "delay in bills – TN, Kerala", "maps_to": "assent_to_bills", "relevance": "relevant", "quality": "specific",
+     "evidence": [{"anchor": "TN/Kerala examples", "status": "accurate"}]},
+    {"id": "p8", "text": "powers: pardon, ordinance, exec, legis", "maps_to": null, "relevance": "tangential", "quality": "label", "evidence": []},
+    {"id": "p9", "text": "Sarkaria comm.", "maps_to": "commission_reforms", "relevance": "relevant", "quality": "label", "evidence": []},
+    {"id": "p10", "text": "Way fwd: reforms", "maps_to": null, "relevance": "relevant", "quality": "label", "evidence": []}
+  ],
+  "structure": {"grouped": false, "ordered": false, "top_marked": false, "has_intro_seed": true, "has_conclusion_seed": true},
+  "expected": {
+    "gate": 2,
+    "scores": {"A": 2, "B": 2, "C": 1, "D": 3, "E": 3, "F": 1},
+    "composite": 0.6667,
+    "gaps_core": ["govt_formation"],
+    "docs_note_A": "docs/01 section 8 gives A=3 by crediting demand D4 via the weak implicit link 'agent of centre'. Under the strict anchors in section 2 (every demand needs a relevant point mapped to one of its dimensions) D4 is uncovered, so A=2. Decide which reading you want."
+  }
+}

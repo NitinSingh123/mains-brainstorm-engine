@@ -4,7 +4,29 @@ A brainstorming coach for UPSC Mains aspirants. It trains points to come to
 mind the moment you read a question, through repeated timed practice and
 feedback based on what *you* missed.
 
-**Status:** prototype planning. First topic: GS2 – Federalism / Centre-State Relations.
+**Status:** local prototype runs end to end. First topic: GS2 – Federalism / Centre-State Relations.
+
+## Run it (needs Python 3.10+ and `pip install pyyaml`)
+
+```
+python run.py                              # demo mode: no key, no cost, keyword matching
+ANTHROPIC_API_KEY=sk-ant-... python run.py # live mode: real evaluation
+```
+
+Then open http://127.0.0.1:8000. Tests: `python -m unittest discover -s tests`.
+
+**Demo mode is for testing the screens and flow only.** Its labeller matches words; it cannot judge
+reasoning. Real evaluation needs live mode. Live mode was written against the public Messages API
+and tested only against mocks, so your first live run is its real integration test.
+`MAINS_MODEL` selects the model (default `claude-sonnet-5-5`). Every call's tokens and latency
+are logged to the local database and summarised on the profile page.
+
+How the code is split: `engine/` has no web code (maps, labelling, deterministic scoring, hints,
+profile); `app/` is a thin local server and one-page UI. The server binds to localhost only and has
+no authentication, so don't expose it.
+
+**To add a question:** put a new map YAML next to `gs2-fed-001-governor.yaml`, reusing dimension
+ids when the concept is the same, then restart. A broken map is reported in the banner, not silently skipped.
 
 ## Core loop
 
@@ -18,8 +40,11 @@ Student history → pick a PYQ → student brainstorms (2 min) → feedback (hit
 | `docs/` | Design notes |
 | `knowledge/federalism/` | The UPSC-specific knowledge pack (in our own words) |
 | `knowledge/federalism/answer-keys/` | One reviewed answer key per PYQ |
-| `prompts/` | Engine instructions (later) |
-| `app/` | Simple web prototype (later) |
+| `prompts/` | The two LLM prompts (analyse = label points, feedback = hint wording) |
+| `engine/` | Core logic, no web code |
+| `app/` | Local web server and UI |
+| `golden/` | Labelled test attempts the scoring is checked against |
+| `tests/` | 29 tests, including the full loop over HTTP |
 
 ## Rules
 

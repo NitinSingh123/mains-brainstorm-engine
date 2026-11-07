@@ -24,7 +24,7 @@ decode:
       applies_to: issues surrounding the office
       expects: probe the issues with evidence, causes and implications
   central_theme: Governor as a point of friction in Centre-State relations
-  context_cue: "increasingly contentious" -> recent disputes are expected, not only 1980s history
+  context_cue: '"increasingly contentious" -> recent disputes are expected, not only 1980s history'
   demands:
     - id: D1
       text: Constitutional position of the Governor
@@ -52,7 +52,7 @@ dimensions:
     demand: D1
     tier: core
     label: Dual role — constitutional head of the state vs link/agent of the Centre
-    trigger: "constitutional position" + "in Indian federalism"
+    trigger: '"constitutional position" + "in Indian federalism"'
     evidence:
       - { text: "Art 153, 154 — Governor for each state; executive power vested in Governor", verified: false }
       - { text: "Art 163 — aid and advice of Council of Ministers, except discretion", verified: false }
@@ -71,7 +71,7 @@ dimensions:
     demand: D1
     tier: strong
     label: Discretionary powers — express (Art 163(2), reservation of Bills, special responsibilities) and situational (hung assembly, report under Art 356)
-    trigger: "constitutional position" (discretion is what makes the position contestable)
+    trigger: '"constitutional position" (discretion is what makes the position contestable)'
     evidence:
       - { text: "Art 163(2) — Governor's decision on whether a matter is discretionary is final", verified: false }
       - { text: "Special responsibilities under Art 371 series / Sixth Schedule", verified: false }
@@ -81,7 +81,7 @@ dimensions:
     demand: D2
     tier: core
     label: Delay / withholding of assent and reservation of State Bills for the President
-    trigger: "increasingly contentious" (the most visible recent dispute)
+    trigger: '"increasingly contentious" (the most visible recent dispute)'
     evidence:
       - { text: "Art 200 (Governor's options on a Bill), Art 201 (Bills reserved for President)", verified: false }
       - { text: "State of Punjab v Principal Secretary to the Governor (2023) — cannot sit on Bills indefinitely; withholding requires return to legislature", verified: false }
@@ -93,7 +93,7 @@ dimensions:
     demand: D2
     tier: core
     label: Government formation, floor test and dissolution in hung / unstable assemblies
-    trigger: "increasingly contentious" + "role of the Governor"
+    trigger: '"increasingly contentious" + "role of the Governor"'
     evidence:
       - { text: "S.R. Bommai (1994) — majority to be tested on the floor of the House", verified: false }
       - { text: "Rameshwar Prasad (2006) — dissolution of Bihar assembly held unconstitutional", verified: false }
@@ -129,7 +129,7 @@ dimensions:
     demand: D3
     tier: core
     label: Reform recommendations of commissions
-    trigger: "examine the issues" (an examination should end with remedies)
+    trigger: '"examine the issues" (an examination should end with remedies)'
     evidence:
       - { text: "Sarkaria (1988) — eminent person, from outside the state, not recently active in politics, CM to be consulted", verified: false }
       - { text: "Punchhi (2010) — fixed 5-year tenure, removal through resolution of state legislature, time limit for decision on Bills", verified: false }
