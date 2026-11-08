@@ -2,6 +2,7 @@
 once, then reported as a failure — never turned into a made-up result."""
 from __future__ import annotations
 
+from . import sections as S
 from .maps import QuestionMap
 
 RELEVANCE = {"relevant", "tangential", "irrelevant"}
@@ -13,7 +14,7 @@ def _is_str(x) -> bool:
     return isinstance(x, str) and x.strip() != ""
 
 
-def validate_analysis(obj, qmap: QuestionMap) -> list[str]:
+def validate_analysis(obj, qmap: QuestionMap, require_checks: bool = False) -> list[str]:
     errs: list[str] = []
     if not isinstance(obj, dict):
         return ["top level must be a JSON object"]
@@ -47,6 +48,8 @@ def validate_analysis(obj, qmap: QuestionMap) -> list[str]:
             seen.add(pid)
         if not _is_str(p.get("text")):
             errs.append(f"{where}.text missing")
+        if p.get("section") is not None and p.get("section") not in S.SECTIONS:
+            errs.append(f"{where}.section must be one of {list(S.SECTIONS)}")
         m = p.get("maps_to")
         if m is not None and m != "unmapped_relevant" and m not in qmap.dimensions:
             errs.append(f"{where}.maps_to {m!r} is not a dimension id of this map, 'unmapped_relevant' or null")
@@ -72,6 +75,24 @@ def validate_analysis(obj, qmap: QuestionMap) -> list[str]:
         for k in ("grouped", "ordered", "top_marked", "has_intro_seed", "has_conclusion_seed"):
             if not isinstance(st.get(k), bool):
                 errs.append(f"structure.{k} must be true/false")
+    sc = obj.get("section_checks")
+    if sc is None and not require_checks:
+        pass
+    elif not isinstance(sc, dict):
+        errs.append("section_checks must be an object with 'intro' and 'conclusion'")
+    else:
+        for sec in S.CHECKED:
+            box = sc.get(sec)
+            want = [i["id"] for i in qmap.section_items[sec]]
+            if not isinstance(box, dict):
+                errs.append(f"section_checks.{sec} must be an object keyed by {want}")
+                continue
+            for iid in want:
+                c = box.get(iid)
+                if not (isinstance(c, dict) and isinstance(c.get("met"), bool)):
+                    errs.append(f"section_checks.{sec}.{iid} must be {{\"met\": true/false, \"quote\": \"...\"}}")
+                elif c["met"] and not _is_str(c.get("quote")):
+                    errs.append(f"section_checks.{sec}.{iid} is met but has no quote copied from that box")
     return errs
 
 
@@ -82,7 +103,9 @@ def normalize_analysis(obj: dict) -> dict:
         p["duplicate_of"] = p.get("duplicate_of") or None
         p["parroted"] = bool(p.get("parroted", False))
         p["new_in_attempt2"] = bool(p.get("new_in_attempt2", False))
+        p["section"] = p["section"] if p.get("section") in S.SECTIONS else "body"
     obj["decode_check"].setdefault("comment", "")
+    obj.setdefault("section_checks", {})
     return obj
 
 

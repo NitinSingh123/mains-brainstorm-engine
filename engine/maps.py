@@ -10,6 +10,7 @@ import os
 
 import yaml
 
+from . import sections as sec_mod
 from . import text
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -42,6 +43,11 @@ class QuestionMap:
         self.directives = raw["decode"].get("directives", [])
         self.anti_patterns = raw.get("anti_patterns", [])
         self.feasible = tuple(raw.get("feasible_point_range", [8, 12]))
+        self.pyq_id = str(raw["pyq_id"]) if raw.get("pyq_id") else ""
+        try:
+            self.section_items = {s: sec_mod.items_for(raw, s) for s in sec_mod.CHECKED}
+        except ValueError as e:
+            raise MapError(f"{self.id}: {e}")
         self._validate()
 
     def _validate(self):

@@ -42,7 +42,7 @@ def plan_feedback(qmap: QuestionMap, analysis: dict, sc: dict, prior_misses: dic
     gaps = []
     for did in sc["gaps"]["core"][:3]:  # attempt 1: core gaps only, never more than 3
         level = hint_level_for(prior_misses.get(did, 0))
-        ref = notes_mod.find_ref(qmap, did, user_notes) if (level >= 3 and user_notes) else None
+        ref = notes_mod.find_ref(qmap, did, user_notes) if (level >= 2 and user_notes) else None
         gaps.append({"dimension_id": did, "level": level, "note_ref": ref})
 
     def rank(p):
@@ -69,11 +69,14 @@ def template_hint(qmap: QuestionMap, gap: dict) -> str:
     quoted = _quoted(trigger_words(qmap, gap["dimension_id"]))
     if gap["level"] == 1:
         return f"Look again at the words {quoted} in the question. What kind of point should those words make you go looking for?"
+    ref = gap.get("note_ref")
     if gap["level"] == 2:
         demand = qmap.demands[d["demand"]]["text"]
-        return (f"The part of the question about “{demand}” has more in it than your page shows. "
+        base = (f"The part of the question about “{demand}” has more in it than your page shows. "
                 "Which different angle under it have you not touched yet?")
-    ref = gap.get("note_ref")
+        if ref:
+            base += f" Your own notes have something on this, under “{ref['heading']}” in “{ref['note_title']}”."
+        return base
     if ref:
         return f"Your note “{ref['note_title']}” has a section “{ref['heading']}”. What does it say that applies here?"
     return f"Think of a real, recent situation connected to {quoted}. What happened, and which part of the topic did it involve?"
@@ -189,7 +192,7 @@ def build_feedback(qmap: QuestionMap, analysis: dict, plan: dict) -> tuple[dict,
                     "note": ai_fact.get(f["point_id"], f"Check “{f['anchor']}” against the source before relying on it.")}
                    for f in plan["fact_flags"]]
 
-    turn = (ai or {}).get("your_turn") or "Add to your brainstorm — don't rewrite. You have about 60 seconds."
+    turn = (ai or {}).get("your_turn") or "Add to your brainstorm in whichever box needs it. About 90 seconds."
     if plan["star_top_n"] and str(plan["star_top_n"]) not in turn:
         turn += f" You have more points than fit in the answer: mark your top {plan['star_top_n']}."
     return ({"gate": plan["gate"], "decode_comment": comment, "got_right": got_right, "gaps": gaps, "sharpen": sharpen,

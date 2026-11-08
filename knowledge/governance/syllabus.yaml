@@ -1,0 +1,57 @@
+# GS Paper II — the "Governance" cluster of the Mains syllabus, broken into practice topics.
+#
+# `line` is the syllabus wording as read from the official UPSC examination notice
+# (https://www.upsc.gov.in/sites/default/files/Notif-CSP-2026-Engl-060226Rev.pdf). Re-check it against the
+# latest notice before relying on it.
+#
+# Everything else here (topic split, ids, keywords) is OUR breakdown, not UPSC's. Keywords are a plain
+# word-matching heuristic used to (a) tag PYQs to a topic and (b) see which topics your notes mention.
+# They do not understand meaning. Fix them freely; a `topic` column in pyqs.csv overrides auto-tagging.
+#
+# The polity / constitution / federalism / executive / judiciary lines of GS-II are separate topics and
+# are not in this file.
+
+exam: UPSC Civil Services (Main)
+paper: GS2
+cluster: governance
+
+topics:
+  - id: governance.policies_interventions
+    name: Government policies and interventions
+    line: "Government policies and interventions for development in various sectors and issues arising out of their design and implementation."
+    keywords: ["policy", "policies", "intervention", "scheme", "programme", "design and implementation", "implementation", "delivery", "flagship", "direct benefit transfer", "dbt", "niti aayog", "convergence", "decentralised planning", "public-private", "ppp", "outcome budgeting", "leakage"]
+
+  - id: governance.development_industry
+    name: Development processes and the development industry (NGOs, SHGs, donors)
+    line: "Development processes and the development industry — the role of NGOs, SHGs, various groups and associations, donors, charities, institutional and other stakeholders."
+    keywords: ["ngo", "non-governmental", "shg", "self-help group", "self help group", "civil society", "donor", "charity", "philanthropy", "csr", "voluntary", "microfinance", "fcra", "stakeholder", "third sector", "community-based"]
+
+  - id: governance.welfare_schemes
+    name: Welfare schemes and bodies for vulnerable sections
+    line: "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections."
+    keywords: ["vulnerable", "welfare", "women", "children", "elderly", "senior citizens", "persons with disabilities", "disability", "scheduled caste", "scheduled tribe", "tribal", "minorities", "transgender", "social justice", "commission for", "pocso", "protection", "marginalised"]
+
+  - id: governance.social_sector
+    name: Social sector and services - health, education, human resources
+    line: "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources."
+    keywords: ["health", "education", "human resources", "human capital", "nutrition", "school", "hospital", "ayushman", "literacy", "skill", "universal health", "public health", "primary health", "teacher", "enrolment", "right to education", "nep", "learning outcomes"]
+
+  - id: governance.poverty_hunger
+    name: Poverty and hunger
+    line: "Issues relating to poverty and hunger."
+    keywords: ["poverty", "hunger", "malnutrition", "undernutrition", "food security", "public distribution", "pds", "nfsa", "mgnrega", "multidimensional", "below poverty line", "bpl", "stunting", "wasting", "mid-day meal", "global hunger index", "inequality"]
+
+  - id: governance.transparency_accountability
+    name: Transparency and accountability, citizens charters, institutional measures
+    line: "Important aspects of governance, transparency and accountability, e-governance - applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures."
+    keywords: ["transparency", "accountability", "rti", "right to information", "lokpal", "lokayukta", "citizen's charter", "citizens charter", "citizens' charter", "social audit", "grievance", "whistle", "ombudsman", "vigilance", "corruption", "audit", "cag", "public service guarantee", "sevottam", "answerability"]
+
+  - id: governance.e_governance
+    name: E-governance - applications, models, successes, limitations, potential
+    line: "Important aspects of governance, transparency and accountability, e-governance - applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures."
+    keywords: ["e-governance", "e governance", "digital", "digilocker", "umang", "aadhaar", "digital india", "e-office", "gem", "cowin", "upi", "ict", "online", "portal", "mygov", "negp", "digital divide", "cyber", "data protection", "artificial intelligence", "technology"]
+
+  - id: governance.civil_services
+    name: Role of civil services in a democracy
+    line: "Role of civil services in a democracy."
+    keywords: ["civil service", "civil services", "civil servant", "bureaucracy", "administrative reform", "arc", "neutrality", "political executive", "permanent executive", "lateral entry", "mission karmayogi", "steel frame", "generalist", "specialist", "district collector", "capacity building", "code of conduct", "anonymity"]

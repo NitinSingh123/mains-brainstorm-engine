@@ -6,9 +6,10 @@ validation errors appended; a second failure raises AnalysisFailed — we never 
 from __future__ import annotations
 
 import hashlib
+import json
 import os
 
-from . import demo, llm, schema
+from . import boxes, demo, llm, schema
 from .maps import ROOT, QuestionMap
 
 PROMPT_DIR = os.path.join(ROOT, "prompts")
@@ -33,10 +34,11 @@ def analyse(qmap: QuestionMap, decode_text: str, text: str, hints_shown: list[st
     hints_shown = hints_shown or []
     if not llm.is_live():
         analysis = demo.demo_analyse(qmap, decode_text, text)
-        errs = schema.validate_analysis(analysis, qmap)
+        errs = schema.validate_analysis(analysis, qmap, require_checks=True)
         if errs:  # a bug in the demo labeller, not a user problem
             raise AnalysisFailed("demo labeller produced invalid output: " + "; ".join(errs[:3]))
-        return schema.normalize_analysis(analysis), {
+        analysis = boxes.finalize(qmap, schema.normalize_analysis(analysis), text, trust_sections=True)
+        return analysis, {
             "mode": "demo", "model": "demo-keyword-matcher", "tokens_in": 0, "tokens_out": 0, "tokens_cached": 0,
             "latency_ms": 0, "retries": 0, "prompt_version": "demo"}
 
@@ -44,7 +46,9 @@ def analyse(qmap: QuestionMap, decode_text: str, text: str, hints_shown: list[st
     map_block = {"type": "text", "text": f"<question_map>\n{qmap.raw_text}\n</question_map>",
                  "cache_control": {"type": "ephemeral"}}  # map first so repeat attempts reuse the cached prefix
     hints_txt = "\n".join(f"- {h}" for h in hints_shown) if hints_shown else "none"
-    task = (f"<student_decode>\n{decode_text.strip() or '(empty)'}\n</student_decode>\n\n"
+    expect = {sec: [{"id": i["id"], "met_only_if": i["judge"]} for i in qmap.section_items[sec]] for sec in ("intro", "conclusion")}
+    task = (f"<section_expectations>\n{json.dumps(expect, ensure_ascii=False, indent=1)}\n</section_expectations>\n\n"
+            f"<student_decode>\n{decode_text.strip() or '(empty)'}\n</student_decode>\n\n"
             f"<student_brainstorm>\n{text.strip()}\n</student_brainstorm>\n\n"
             f"<hints_given_before_this_attempt>\n{hints_txt}\n</hints_given_before_this_attempt>\n\n"
             "Return the JSON object now.")
@@ -58,7 +62,7 @@ def analyse(qmap: QuestionMap, decode_text: str, text: str, hints_shown: list[st
             "Your previous reply was invalid: " + "; ".join(last_errors[:6]) +
             ". Return ONLY the corrected JSON object."}]
         try:
-            r = llm.call(system, use, max_tokens=3000, temperature=0.0)
+            r = llm.call(system, use, max_tokens=4000, temperature=0.0)
         except llm.LLMError as e:
             raise AnalysisFailed(str(e))
         for k in ("tokens_in", "tokens_out", "tokens_cached", "latency_ms"):
@@ -70,9 +74,9 @@ def analyse(qmap: QuestionMap, decode_text: str, text: str, hints_shown: list[st
             last_errors = [f"not valid JSON ({e})"]
             meta["retries"] += 1
             continue
-        errs = schema.validate_analysis(obj, qmap)
+        errs = schema.validate_analysis(obj, qmap, require_checks=True)
         if not errs:
-            return schema.normalize_analysis(obj), meta
+            return boxes.finalize(qmap, schema.normalize_analysis(obj), text), meta
         last_errors = errs
         meta["retries"] += 1
     raise AnalysisFailed("the model's reply did not match the required format twice: " + "; ".join(last_errors[:3]))

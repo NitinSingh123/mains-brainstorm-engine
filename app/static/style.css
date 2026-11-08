@@ -35,7 +35,7 @@ button.ghost { background: none; border: 1px solid var(--line); color: var(--ink
 button.link { background: none; border: 0; color: var(--muted); cursor: pointer; font: inherit; text-decoration: underline; padding: 0; }
 input[type=text], textarea { width: 100%; font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 9px; padding: 10px 12px; }
 textarea { min-height: 220px; resize: vertical; line-height: 1.5; }
-textarea.big { min-height: 300px; }
+textarea.big { min-height: 240px; } textarea.short { min-height: 90px; }
 label { display: block; font-weight: 600; font-size: 14px; margin: 14px 0 6px; }
 .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
 .spacer { flex: 1; }
@@ -70,3 +70,11 @@ details summary { cursor: pointer; color: var(--muted); }
 .mini i { display: block; height: 100%; }
 .c-no { background: var(--line); } .c-studied { background: #d6b25e; } .c-recalled { background: #6bb38a; } .c-applied { background: var(--accent); }
 @media (max-width: 600px) { .top { padding: 10px 14px; gap: 10px; flex-wrap: wrap; } main { padding: 18px 14px 60px; } }
+.clockwrap { text-align: right; } .timer.warn { color: var(--warn); }
+.box { margin: 12px 0; } .box textarea { margin-top: 0; }
+.miss { border-left: 4px solid var(--warn); background: var(--warn-bg); padding: 10px 14px; border-radius: 0 9px 9px 0; margin: 8px 0; }
+.habit { margin-top: 6px; font-weight: 600; color: var(--bad); font-size: 14px; }
+h4 { font-size: 14px; margin: 14px 0 4px; color: var(--muted); text-transform: uppercase; letter-spacing: .5px; }
+.pyq { padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+code { background: var(--soft); padding: 1px 5px; border-radius: 5px; font-size: 13px; }
+@media (max-width: 600px) { .timer { font-size: 26px; } .top { flex-wrap: wrap; } nav { order: 3; flex: 1 0 100%; overflow-x: auto; } nav button { white-space: nowrap; padding: 6px 10px; } .who { order: 2; } }

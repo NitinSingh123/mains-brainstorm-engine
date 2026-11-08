@@ -37,6 +37,9 @@ CREATE TABLE IF NOT EXISTS llm_calls (
   id INTEGER PRIMARY KEY, session_id INTEGER, purpose TEXT, mode TEXT, model TEXT, prompt_version TEXT,
   tokens_in INTEGER, tokens_out INTEGER, tokens_cached INTEGER, latency_ms INTEGER, retries INTEGER, error TEXT,
   created_at REAL NOT NULL);
+CREATE TABLE IF NOT EXISTS user_pyqs (
+  id INTEGER PRIMARY KEY, user_id INTEGER NOT NULL, year INTEGER, marks INTEGER, word_limit INTEGER,
+  question TEXT NOT NULL, topic TEXT, created_at REAL NOT NULL);
 CREATE INDEX IF NOT EXISTS ev_user ON evidence_events(user_id, dimension_id);
 """
 
@@ -210,3 +213,45 @@ def usage_summary(user_id: int) -> dict:
             "FROM llm_calls WHERE mode='live' AND session_id IN (SELECT id FROM sessions WHERE user_id=?)", (user_id,)).fetchone()
         return {"live_calls": r["calls"], "tokens_in": r["tin"], "tokens_out": r["tout"], "tokens_cached": r["tcached"],
                 "avg_latency_ms": int(r["lat"])}
+
+
+def section_history(user_id: int, exclude_session: int) -> dict[str, dict]:
+    """{'sec.intro.anchor': {'missed': n, 'met': n}} from earlier sessions' attempt-1 checks."""
+    out: dict[str, dict] = {}
+    with db() as c:
+        for r in c.execute(
+                "SELECT dimension_id, event_type, COUNT(*) n FROM evidence_events WHERE user_id=? AND dimension_id LIKE 'sec.%' "
+                "AND session_id<>? AND event_type IN ('missed','recalled_independent') GROUP BY dimension_id, event_type",
+                (user_id, exclude_session)):
+            d = out.setdefault(r["dimension_id"], {"missed": 0, "met": 0})
+            d["missed" if r["event_type"] == "missed" else "met"] += r["n"]
+    return out
+
+
+# ---- PYQs the student pasted or uploaded ----
+def add_user_pyqs(user_id: int, items: list[dict]) -> int:
+    with db() as c:
+        have = {" ".join(r["question"].lower().split()) for r in c.execute("SELECT question FROM user_pyqs WHERE user_id=?", (user_id,))}
+        n = 0
+        for it in items:
+            key = " ".join(it["question"].lower().split())
+            if key in have:
+                continue
+            have.add(key)
+            c.execute("INSERT INTO user_pyqs(user_id, year, marks, word_limit, question, topic, created_at) VALUES (?,?,?,?,?,?,?)",
+                      (user_id, it.get("year") or 0, it.get("marks"), it.get("word_limit"), it["question"], it.get("topic"), _now()))
+            n += 1
+        return n
+
+
+def list_user_pyqs(user_id: int) -> list[dict]:
+    with db() as c:
+        return rows(c.execute("SELECT * FROM user_pyqs WHERE user_id=? ORDER BY year DESC, id", (user_id,)))
+
+
+def delete_user_pyqs(user_id: int, pyq_id: int | None = None) -> None:
+    with db() as c:
+        if pyq_id is None:
+            c.execute("DELETE FROM user_pyqs WHERE user_id=?", (user_id,))
+        else:
+            c.execute("DELETE FROM user_pyqs WHERE user_id=? AND id=?", (user_id, pyq_id))

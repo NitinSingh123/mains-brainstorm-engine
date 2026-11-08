@@ -17,7 +17,8 @@ if ROOT not in sys.path:
 from engine.service import Service, ServiceError  # noqa: E402
 
 STATIC = os.path.join(os.path.dirname(os.path.abspath(__file__)), "static")
-MAX_BODY = 200_000
+MAX_BODY = 600_000
+MAX_UPLOAD_BODY = 9_000_000  # base64 of a 6 MB file
 
 
 def make_handler(svc: Service):
@@ -36,9 +37,9 @@ def make_handler(svc: Service):
         def _json(self, code: int, obj):
             self._send(code, json.dumps(obj, ensure_ascii=False).encode("utf-8"), "application/json; charset=utf-8")
 
-        def _body(self) -> dict:
+        def _body(self, limit: int = MAX_BODY) -> dict:
             n = int(self.headers.get("Content-Length") or 0)
-            if n > MAX_BODY:
+            if n > limit:
                 raise ServiceError("Request too large.", 413)
             if n == 0:
                 return {}
@@ -64,6 +65,8 @@ def make_handler(svc: Service):
                     return self._json(200, svc.knowledge(int(q.get("user_id", 0))))
                 if url.path == "/api/questions":
                     return self._json(200, svc.questions(int(q.get("user_id", 0))))
+                if url.path == "/api/coverage":
+                    return self._json(200, svc.coverage(int(q.get("user_id", 0))))
                 if url.path == "/api/profile":
                     return self._json(200, svc.profile(int(q.get("user_id", 0))))
                 if url.path.startswith("/api/"):
@@ -80,11 +83,18 @@ def make_handler(svc: Service):
         def do_POST(self):
             path = urlparse(self.path).path
             try:
-                b = self._body()
+                b = self._body(MAX_UPLOAD_BODY if path == "/api/notes/upload" else MAX_BODY)
                 if path == "/api/login":
                     return self._json(200, svc.login(b.get("name")))
                 if path == "/api/notes":
                     svc.add_note(int(b["user_id"]), b.get("title"), b.get("body"))
+                    return self._json(200, {"ok": True})
+                if path == "/api/notes/upload":
+                    return self._json(200, svc.add_note_file(int(b["user_id"]), b.get("filename"), b.get("data_b64"), b.get("title")))
+                if path == "/api/pyqs":
+                    return self._json(200, svc.add_pyqs(int(b["user_id"]), b.get("text")))
+                if path == "/api/pyqs/delete":
+                    svc.delete_pyqs(int(b["user_id"]), b.get("pyq_id"))
                     return self._json(200, {"ok": True})
                 if path == "/api/notes/delete":
                     from engine import store
@@ -96,9 +106,11 @@ def make_handler(svc: Service):
                 if path == "/api/start":
                     return self._json(200, svc.start(int(b["user_id"]), b.get("question_id")))
                 if path == "/api/attempt1":
-                    return self._json(200, svc.attempt1(b.get("session_id"), b.get("decode_text"), b.get("text"), b.get("elapsed")))
+                    return self._json(200, svc.attempt1(b.get("session_id"), b.get("decode_text"),
+                                                              b.get("sections", b.get("text")), b.get("elapsed"), b.get("timing")))
                 if path == "/api/attempt2":
-                    return self._json(200, svc.attempt2(b.get("session_id"), b.get("added_text"), b.get("elapsed")))
+                    return self._json(200, svc.attempt2(b.get("session_id"), b.get("added", b.get("added_text")),
+                                                              b.get("elapsed"), b.get("timing")))
                 if path == "/api/self_report":
                     svc.self_report(b.get("session_id"), b.get("answers"))
                     return self._json(200, {"ok": True})

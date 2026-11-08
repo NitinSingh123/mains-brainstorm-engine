@@ -51,3 +51,8 @@ Student history → pick a PYQ → student brainstorms (2 min) → feedback (hit
 - Coaching PDFs and books stay **outside** this repo (`sources/` is ignored).
 - Student data never goes in git.
 - Every fact in the knowledge pack starts `verified: false` until checked against a primary source.
+
+## Governance pack and three-box brainstorm
+Intro / Body / Conclusion boxes, a running clock, per-box feedback, notes upload and a Syllabus coverage view
+(PYQs vs your notes) are described in [docs/04-governance-and-three-boxes.md](docs/04-governance-and-three-boxes.md).
+PYQs for the repo go in `knowledge/governance/pyqs.csv`; or paste them in the app's Syllabus screen.

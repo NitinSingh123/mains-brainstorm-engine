@@ -10,18 +10,20 @@ from __future__ import annotations
 
 import time
 
+from . import sections as S
 from .maps import QuestionMap
 
 HALF_LIFE_DAYS = 30.0
 INDEPENDENT_EVENTS = ("recalled_independent", "applied")
-TIMED_SECS = 150  # an attempt finished within 2.5 minutes counts as timed
+TIMED_SECS = 150  # default 'timed' limit; a session may pass its own target
 
 
-def events_attempt1(qmap: QuestionMap, sc: dict, question_seen_before: bool, elapsed_secs: int) -> list[dict]:
+def events_attempt1(qmap: QuestionMap, sc: dict, question_seen_before: bool, elapsed_secs: int,
+                    limit: int = TIMED_SECS) -> list[dict]:
     """Independent first attempt. A gate-0 (misread) attempt is not evidence about recall: no events."""
     if sc["gate"] == 0:
         return []
-    timed = 1 if elapsed_secs <= TIMED_SECS else 0
+    timed = 1 if elapsed_secs <= limit else 0
     evs = []
     for tier in ("core", "strong"):
         for did in qmap.tier_ids(tier):
@@ -112,3 +114,55 @@ def question_need(qmap: QuestionMap, states: dict[str, dict]) -> float:
             elif s["state"] == "recalled":
                 need += w * 0.3
     return need
+
+
+def events_sections(qmap: QuestionMap, analysis: dict) -> list[dict]:
+    """Attempt-1 Intro/Conclusion checklist results as events (ids look like 'sec.intro.anchor'). An empty box
+    counts as missed on every item: skipping the Intro or Conclusion is exactly the habit we want to see."""
+    evs = []
+    checks = analysis.get("section_checks", {})
+    for sec in S.CHECKED:
+        for it in qmap.section_items[sec]:
+            met = (checks.get(sec, {}).get(it["id"]) or {}).get("met", False)
+            evs.append({"dimension_id": S.event_id(sec, it["id"]), "event_type": "recalled_independent" if met else "missed",
+                        "hint_level": None, "timed": None, "detail": it["tier"]})
+    return evs
+
+
+def events_sections_attempt2(qmap: QuestionMap, a1: dict, a2: dict) -> list[dict]:
+    evs = []
+    for sec in S.CHECKED:
+        for it in qmap.section_items[sec]:
+            m1 = (a1.get("section_checks", {}).get(sec, {}).get(it["id"]) or {}).get("met", False)
+            m2 = (a2.get("section_checks", {}).get(sec, {}).get(it["id"]) or {}).get("met", False)
+            if m2 and not m1:  # fixed after we named it: prompted, not independent
+                evs.append({"dimension_id": S.event_id(sec, it["id"]), "event_type": "recalled_prompted", "hint_level": 1,
+                            "timed": 0, "detail": it["tier"]})
+    return evs
+
+
+def writing_habits(events: list[dict]) -> list[dict]:
+    """Intro/Conclusion habits across all sessions: for each checklist item, how often it was met on the first attempt."""
+    agg: dict[str, dict] = {}
+    for e in events:
+        if not S.is_section_event(e["dimension_id"]):
+            continue
+        a = agg.setdefault(e["dimension_id"], {"missed": 0, "met": 0, "fixed_after_hint": 0, "recent": []})
+        if e["event_type"] == "missed":
+            a["missed"] += 1
+            a["recent"].append(0)
+        elif e["event_type"] == "recalled_independent":
+            a["met"] += 1
+            a["recent"].append(1)
+        elif e["event_type"] == "recalled_prompted":
+            a["fixed_after_hint"] += 1
+    out = []
+    for eid, a in agg.items():
+        n = a["missed"] + a["met"]
+        last = a["recent"][-3:]
+        out.append({"id": eid, "label": S.event_label(eid), "missed": a["missed"], "met": a["met"], "attempts": n,
+                    "fixed_after_hint": a["fixed_after_hint"], "recent": last,
+                    "status": "habit" if a["missed"] >= 2 and a["missed"] / max(1, n) >= 0.5 else
+                              "improving" if last and last[-1] == 1 and a["missed"] else "ok"})
+    out.sort(key=lambda r: (-(r["status"] == "habit"), -r["missed"]))
+    return out

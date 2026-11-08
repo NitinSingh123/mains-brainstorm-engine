@@ -9,10 +9,12 @@ from __future__ import annotations
 
 import re
 
+from . import boxes as B
+from . import sections as S
 from . import text as T
 from .maps import QuestionMap
 
-MARK = "--- ADDED IN ATTEMPT 2 ---"
+MARK = B.MARK
 LINK_RE = re.compile(r"(→|->|=>|\bbecause\b|\bleads? to\b|\bhence\b|\btherefore\b|\bso that\b)", re.I)
 BULLET_RE = re.compile(r"^\s*(?:[-*•–]+|\d+[.)])\s*")
 TIER_RANK = {"core": 2, "strong": 1, "bonus": 0}
@@ -54,6 +56,49 @@ def _decode_check(qmap: QuestionMap, decode_text: str) -> dict:
             "drifts": False, "comment": comment}
 
 
+_WAY = re.compile(r"\b(should|must|need(?:s|ed)? to|ensure|reform|recommend|adopt|strengthen|codify|establish|set up|amend|make|introduce|frame|mandate|bring|enact|fix|clarify|limit|guideline|protocol|mechanism)", re.I)
+_BAL = re.compile(r"\b(however|but|although|though|while|whereas|yet|on the other hand|trade-?off|balance|both|at the same time|without)\b", re.I)
+_VAL = re.compile(r"\b(constitution\w*|democra\w*|federal\w*|cooperative|sdg\w*|ethic\w*|justice|dignity|vision|spirit|trust|values?|principle\w*|rule of law|welfare state)\b", re.I)
+_ANCHOR = re.compile(r"(\bart(?:icle)?\.?\s*\d+|\b(?:19|20)\d{2}\b|\bcommittee\b|\bcommission\b|\breport\b|\bv\.?\s|\bact\b|\bscheme\b|\bmission\b|\d+\s*%|\bcase\b|\bjudgment\b)", re.I)
+_DEF = re.compile(r"\b(is|are|means|refers? to|defined|denotes|implies|constitutes|stands for|essentially)\b", re.I)
+
+
+def _demo_checks(qmap: QuestionMap, boxes: dict[str, str]) -> dict:
+    """Crude keyword stand-ins for the model's judgement of the Intro and Conclusion checklists."""
+    q = T.stems(qmap.question)
+    out = {}
+    for sec in S.CHECKED:
+        lines = [l for l, _n in _lines(boxes[sec])]
+        res = {}
+        for it in qmap.section_items[sec]:
+            quote, met = "", False
+            for line in lines:
+                ws = len(line.split())
+                ov = len(T.stems(line) & q)
+                ok = False
+                iid = it["id"]
+                if iid == "frames_question":
+                    ok = ws >= 6 and ov >= 1
+                elif iid == "anchor":
+                    ok = bool(_ANCHOR.search(line)) or bool(T.proper_nouns(line))
+                elif iid == "way_forward":
+                    ok = ws >= 6 and bool(_WAY.search(line))
+                elif iid == "balanced":
+                    ok = ws >= 5 and bool(_BAL.search(line))
+                elif iid == "links_back":
+                    ok = ws >= 5 and ov >= 2
+                elif iid == "value_add":
+                    ok = bool(_VAL.search(line))
+                else:  # a map-defined item: generic word overlap with the item's own wording
+                    ok = ws >= 5 and len(T.stems(line) & T.stems(it["label"] + " " + it.get("judge", ""))) >= 2
+                if ok:
+                    quote, met = line, True
+                    break
+            res[it["id"]] = {"met": met, "quote": quote}
+        out[sec] = res
+    return out
+
+
 def demo_analyse(qmap: QuestionMap, decode_text: str, raw: str) -> dict:
     dims = qmap.dimensions
     dim_stems = {d: T.stems(" ".join([dims[d]["label"], dims[d]["trigger"]] + [e["text"] for e in dims[d].get("evidence", [])]))
@@ -65,9 +110,11 @@ def demo_analyse(qmap: QuestionMap, decode_text: str, raw: str) -> dict:
     all_articles = set().union(*dim_articles.values()) if dim_articles else set()
     all_proper = set().union(*dim_proper.values()) if dim_proper else set()
     anti_stems = T.stems(" ".join(a.get("pattern", "") for a in qmap.anti_patterns))
+    boxes = B.parse(raw)
 
     points, kept_stems = [], []
-    for i, (line, is_new) in enumerate(_lines(raw), start=1):
+    for sec in S.SECTIONS:
+      for line, is_new in _lines(boxes[sec]):
         lt = T.stems(line)
         arts = T.article_refs(line)
         # Weighted overlap: shared words 1 each, article numbers and case/place names +1 extra.
@@ -115,16 +162,18 @@ def demo_analyse(qmap: QuestionMap, decode_text: str, raw: str) -> dict:
                 dup = prev["id"]
                 break
         pid = f"p{len(points) + 1}"
-        points.append({"id": pid, "text": line, "maps_to": maps_to, "relevance": relevance, "quality": quality,
-                       "evidence": evidence, "duplicate_of": dup, "parroted": False, "new_in_attempt2": is_new})
+        points.append({"id": pid, "text": line, "section": sec, "maps_to": maps_to, "relevance": relevance,
+                       "quality": quality, "evidence": evidence, "duplicate_of": dup, "parroted": False,
+                       "new_in_attempt2": is_new})
 
-    raw_lines = [l.strip() for l in raw.splitlines() if l.strip() and l.strip() != MARK]
+    raw_lines = [l.strip() for l in boxes["body"].splitlines() if l.strip() and l.strip() != MARK]
     headings = sum(1 for l in raw_lines if l.endswith(":"))
     structure = {
         "grouped": headings >= 2,
         "ordered": sum(1 for l in raw_lines if re.match(r"^\d+[.)]", l)) >= 3,
         "top_marked": any(("★" in l or "*" in l.strip("-* ").replace("* ", "")) or re.search(r"\bimp\b", l, re.I) for l in raw_lines),
-        "has_intro_seed": any(re.match(r"^intro\b", l, re.I) for l in raw_lines),
-        "has_conclusion_seed": any(re.search(r"way\s*(fwd|forward)|conclusion|\bconcl\b", l, re.I) for l in raw_lines),
+        "has_intro_seed": bool(boxes["intro"].strip()),
+        "has_conclusion_seed": bool(boxes["conclusion"].strip()),
     }
-    return {"decode_check": _decode_check(qmap, decode_text), "points": points, "structure": structure}
+    return {"decode_check": _decode_check(qmap, decode_text), "points": points, "structure": structure,
+            "section_checks": _demo_checks(qmap, boxes)}
