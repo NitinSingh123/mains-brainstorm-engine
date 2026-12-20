@@ -6,6 +6,8 @@ feedback based on what *you* missed.
 
 **Status:** local prototype runs end to end. First topic: GS2 – Federalism / Centre-State Relations.
 
+The current product requirements are in the [Prototype PRD](docs/05-prototype-prd.md). It describes the agreed direction for the next version; the status and run instructions here describe the existing implementation.
+
 ## Run it (needs Python 3.10+ and `pip install pyyaml`)
 
 ```

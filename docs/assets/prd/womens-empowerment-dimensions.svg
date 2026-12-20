@@ -1,0 +1,65 @@
+<svg role="img" aria-labelledby="womens-empowerment-dimensions-title" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 726.719 493.90000000000003" width="726.719" height="493.90000000000003" style="--bg:#ffffff;--fg:#243346;--accent:#526d9b;background:#ffffff">
+<title id="womens-empowerment-dimensions-title">Breaking women's empowerment into dimensions</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;}</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="#526d9b" stroke="#526d9b" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto">
+    <polygon points="8 0, 0 2.5, 8 5" fill="#526d9b" stroke="#526d9b" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="capital" data-to="empowerment" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Can support" points="175.618,242.725 338.886,242.725" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="empowerment" data-to="financial" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="515.698,242.725 533.6980000000001,242.725 533.6980000000001,50.900000000000006 551.6980000000001,50.900000000000006" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="empowerment" data-to="reproductive" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="515.698,242.725 533.6980000000001,242.725 533.6980000000001,132.70000000000002 551.6980000000001,132.70000000000002" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="empowerment" data-to="agency" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="515.698,242.725 533.6980000000001,242.725 533.6980000000001,206.05 551.6980000000001,206.05" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="empowerment" data-to="decisions" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="515.698,242.725 533.6980000000001,242.725 533.6980000000001,279.40000000000003 551.6980000000001,279.40000000000003" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="empowerment" data-to="generations" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="515.698,242.725 533.6980000000001,242.725 533.6980000000001,361.2 551.6980000000001,361.2" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="empowerment" data-to="bargaining" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="515.698,242.725 533.6980000000001,242.725 533.6980000000001,443 551.6980000000001,443" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="capital" data-to="empowerment" data-label="Can support">
+  <rect x="219.618" y="226.72500000000002" width="75.26800000000001" height="30.3" rx="2" ry="2" fill="#ffffff" stroke="#d4deeb" stroke-width="1" />
+  <text x="257.252" y="241.87500000000003" text-anchor="middle" font-size="11" font-weight="400" fill="#536176" dy="3.8499999999999996">Can support</text>
+</g>
+<g class="node" data-id="capital" data-label="Social capital
+Networks, trust
+and mutual support" data-shape="rectangle">
+  <rect x="24" y="207.375" width="151.618" height="70.7" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="99.809" y="242.725" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="99.809" dy="-12.350000000000001">Social capital</tspan><tspan x="99.809" dy="16.900000000000002">Networks, trust</tspan><tspan x="99.809" dy="16.900000000000002">and mutual support</tspan></text>
+</g>
+<g class="node" data-id="empowerment" data-label="Women's empowerment
+What changes
+in her life?" data-shape="rectangle">
+  <rect x="338.886" y="207.375" width="176.81199999999995" height="70.7" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="427.29200000000003" y="242.725" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="427.29200000000003" dy="-12.350000000000001">Women&#39;s empowerment</tspan><tspan x="427.29200000000003" dy="16.900000000000002">What changes</tspan><tspan x="427.29200000000003" dy="16.900000000000002">in her life?</tspan></text>
+</g>
+<g class="node" data-id="financial" data-label="Financial
+independence" data-shape="rectangle">
+  <rect x="551.6980000000001" y="24" width="126.424" height="53.800000000000004" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="614.9100000000001" y="50.900000000000006" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="614.9100000000001" dy="-3.9000000000000012">Financial</tspan><tspan x="614.9100000000001" dy="16.900000000000002">independence</tspan></text>
+</g>
+<g class="node" data-id="reproductive" data-label="Reproductive
+autonomy" data-shape="rectangle">
+  <rect x="551.6980000000001" y="105.80000000000001" width="121.978" height="53.800000000000004" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="612.6870000000001" y="132.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="612.6870000000001" dy="-3.9000000000000012">Reproductive</tspan><tspan x="612.6870000000001" dy="16.900000000000002">autonomy</tspan></text>
+</g>
+<g class="node" data-id="agency" data-label="Agency" data-shape="rectangle">
+  <rect x="551.6980000000001" y="187.60000000000002" width="87.892" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="595.6440000000001" y="206.05" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Agency</text>
+</g>
+<g class="node" data-id="decisions" data-label="Decision-making
+ability" data-shape="rectangle">
+  <rect x="551.6980000000001" y="252.50000000000003" width="139.021" height="53.800000000000004" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="621.2085000000001" y="279.40000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="621.2085000000001" dy="-3.9000000000000012">Decision-making</tspan><tspan x="621.2085000000001" dy="16.900000000000002">ability</tspan></text>
+</g>
+<g class="node" data-id="generations" data-label="Influence on
+future generations" data-shape="rectangle">
+  <rect x="551.6980000000001" y="334.3" width="149.39499999999998" height="53.800000000000004" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="626.3955000000001" y="361.2" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="626.3955000000001" dy="-3.9000000000000012">Influence on</tspan><tspan x="626.3955000000001" dy="16.900000000000002">future generations</tspan></text>
+</g>
+<g class="node" data-id="bargaining" data-label="Collective
+bargaining power" data-shape="rectangle">
+  <rect x="551.6980000000001" y="416.1" width="144.949" height="53.800000000000004" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="624.1725000000001" y="443" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="624.1725000000001" dy="-3.9000000000000012">Collective</tspan><tspan x="624.1725000000001" dy="16.900000000000002">bargaining power</tspan></text>
+</g>
+</svg>

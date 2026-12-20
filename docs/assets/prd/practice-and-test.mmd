@@ -1,0 +1,11 @@
+flowchart TD
+    mode{"Choose mode"} --> practice["Practice"]
+    mode --> test["Test"]
+    practice --> one["Brainstorm one question"]
+    one --> questionReview["Hints, retry and full feedback"]
+    questionReview --> more{"More questions?"}
+    more -->|Yes| one
+    more -->|No| finish["Session complete"]
+    test --> set["Work through the set on one clock"]
+    set --> close["Submit the set or reach the deadline"]
+    close --> setReview["Feedback becomes available for the set"]

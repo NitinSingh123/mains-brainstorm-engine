@@ -1,0 +1,7 @@
+flowchart TD
+    attempt["Student practises<br/>a question"] --> knowledge["What could they recall?<br/>Update concept strengths"]
+    attempt --> thinking["How did they approach it?<br/>Update thinking patterns"]
+    knowledge --> coaching["Give personalised<br/>hints and feedback"]
+    thinking --> coaching
+    coaching --> next["Practise another<br/>useful question"]
+    next --> attempt

@@ -1,0 +1,46 @@
+<svg role="img" aria-labelledby="shared-and-personal-knowledge-title" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 795.5304999999998 424.5" width="795.5304999999998" height="424.5" style="--bg:#ffffff;--fg:#243346;--accent:#526d9b;background:#ffffff">
+<title id="shared-and-personal-knowledge-title">What becomes shared knowledge</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;}</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="#526d9b" stroke="#526d9b" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="#526d9b" stroke="#526d9b" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="materials" data-to="review" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="379.75949999999995,242.70000000000002 379.75949999999995,278.70000000000005" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="proposed" data-to="review" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="654.9664999999999,242.70000000000002 654.9664999999999,266.70000000000005 431.92824999999993,266.70000000000005 431.92824999999993,278.70000000000005" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="review" data-to="shared" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="379.75949999999995,315.6 379.75949999999995,363.6" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="original" data-to="personal" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="160.20049999999998,60.900000000000006 160.20049999999998,108.9" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="personal" data-to="review" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="Propose for shared use" points="160.20049999999998,145.8 160.20049999999998,266.70000000000005 327.59074999999996,266.70000000000005 327.59074999999996,278.70000000000005" fill="none" stroke="#7a8da8" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="personal" data-to="review" data-label="Propose for shared use">
+  <rect x="95.20049999999999" y="229.4" width="129.91600000000003" height="30.3" rx="2" ry="2" fill="#ffffff" stroke="#d4deeb" stroke-width="1" />
+  <text x="160.1585" y="244.55" text-anchor="middle" font-size="11" font-weight="400" fill="#536176" dy="3.8499999999999996">Propose for shared use</text>
+</g>
+<g class="node" data-id="materials" data-label="Uploaded material and online sources" data-shape="rectangle">
+  <rect x="249.11649999999997" y="205.8" width="261.28599999999994" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="379.75949999999995" y="224.25" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Uploaded material and online sources</text>
+</g>
+<g class="node" data-id="review" data-label="Team reviews and approves" data-shape="rectangle">
+  <rect x="275.4219999999999" y="278.70000000000005" width="208.675" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="379.7594999999999" y="297.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Team reviews and approves</text>
+</g>
+<g class="node" data-id="proposed" data-label="GPT proposes a shared concept" data-shape="rectangle">
+  <rect x="538.4024999999999" y="205.8" width="233.128" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="654.9664999999999" y="224.25" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">GPT proposes a shared concept</text>
+</g>
+<g class="node" data-id="shared" data-label="Shared UPSC knowledge and concept map" data-shape="rectangle">
+  <rect x="234.66699999999997" y="363.6" width="290.18499999999995" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="379.75949999999995" y="382.05" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Shared UPSC knowledge and concept map</text>
+</g>
+<g class="node" data-id="original" data-label="Student gives valid original reasoning" data-shape="rectangle">
+  <rect x="29.557500000000005" y="24" width="261.28599999999994" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="160.20049999999998" y="42.45" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Student gives valid original reasoning</text>
+</g>
+<g class="node" data-id="personal" data-label="Add relevant concept to personal graph" data-shape="rectangle">
+  <rect x="24" y="108.9" width="272.40099999999995" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="160.20049999999998" y="127.35000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Add relevant concept to personal graph</text>
+</g>
+</svg>

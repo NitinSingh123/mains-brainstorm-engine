@@ -1,0 +1,6 @@
+flowchart TD
+    materials["Uploaded material and online sources"] --> review["Team reviews and approves"]
+    proposed["GPT proposes a shared concept"] --> review
+    review --> shared["Shared UPSC knowledge and concept map"]
+    original["Student gives valid original reasoning"] --> personal["Add relevant concept to personal graph"]
+    personal -. "Propose for shared use" .-> review

@@ -1,0 +1,67 @@
+<svg role="img" aria-labelledby="question-journey-title" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 497.6449999999999 662.3" width="497.6449999999999" height="662.3" style="--bg:#ffffff;--fg:#243346;--accent:#526d9b;background:#ffffff">
+<title id="question-journey-title">One question from start to submission</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text { font-family: Arial, Helvetica, sans-serif; }</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="#526d9b" stroke="#526d9b" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto">
+    <polygon points="8 0, 0 2.5, 8 5" fill="#526d9b" stroke="#526d9b" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<g class="subgraph" data-id="workspace" data-label="Brainstorm without hints">
+  <rect x="47.241749999999975" y="282.70000000000005" width="378.33799999999997" height="96.9" rx="0" ry="0" fill="#ffffff" stroke="#afbed3" stroke-width="1" />
+  <rect x="47.241749999999975" y="282.70000000000005" width="378.33799999999997" height="28" rx="0" ry="0" fill="#e9eef6" stroke="#afbed3" stroke-width="1" />
+  <text x="59.241749999999975" y="296.70000000000005" font-size="12" font-weight="600" fill="#536176" dy="4.199999999999999">Brainstorm without hints</text>
+</g>
+<polyline class="edge" data-from="profile" data-to="session" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="118.99949999999998,64.9 118.99949999999998,100.9 204.3485833333333,100.9 204.3485833333333,112.9" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="preparation" data-to="session" data-style="dotted" data-arrow-start="false" data-arrow-end="true" points="353.82199999999995,64.9 353.82199999999995,100.9 268.4729166666666,100.9 268.4729166666666,112.9" fill="none" stroke="#7a8da8" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="session" data-to="question" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="236.41074999999995,149.8 236.41074999999995,197.8" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="question" data-to="workspace" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="236.41074999999995,234.70000000000002 236.41074999999995,282.70000000000005" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="workspace" data-to="submit" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="236.41074999999995,379.6 236.41074999999995,427.6" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="submit" data-to="confirm" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="236.41074999999995,464.5 236.41074999999995,512.5" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="confirm" data-to="ready" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="236.41074999999995,549.4 236.41074999999995,597.4" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="intro" data-to="body" data-style="solid" data-arrow-start="true" data-arrow-end="true" points="131.86774999999997,345.15000000000003 179.86774999999994,345.15000000000003" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="body" data-to="conclusion" data-style="solid" data-arrow-start="true" data-arrow-end="true" points="252.93974999999995,345.15000000000003 300.93974999999995,345.15000000000003" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<g class="node" data-id="profile" data-label="Choose a student profile" data-shape="rectangle">
+  <rect x="28" y="28" width="181.99899999999997" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="118.99949999999998" y="46.45" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Choose a student profile</text>
+</g>
+<g class="node" data-id="session" data-label="Choose topic and session" data-shape="rectangle">
+  <rect x="140.22424999999996" y="112.9" width="192.373" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="236.41074999999995" y="131.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Choose topic and session</text>
+</g>
+<g class="node" data-id="preparation" data-label="Optional: add notes or take a quiz" data-shape="rectangle">
+  <rect x="237.99899999999994" y="28" width="231.646" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="353.82199999999995" y="46.45" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Optional: add notes or take a quiz</text>
+</g>
+<g class="node" data-id="question" data-label="Read question and identify keywords" data-shape="rectangle">
+  <rect x="108.73174999999998" y="197.8" width="255.35799999999998" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="236.41074999999995" y="216.25" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Read question and identify keywords</text>
+</g>
+<g class="node" data-id="submit" data-label="Submit complete brainstorm" data-shape="rectangle">
+  <rect x="136.14874999999995" y="427.6" width="200.524" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="236.41074999999995" y="446.05" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Submit complete brainstorm</text>
+</g>
+<g class="node" data-id="confirm" data-label="Check voice or photo text if needed" data-shape="rectangle">
+  <rect x="114.65974999999997" y="512.5" width="243.50199999999995" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="236.41074999999995" y="530.95" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Check voice or photo text if needed</text>
+</g>
+<g class="node" data-id="ready" data-label="Ready for feedback when the mode allows" data-shape="rectangle">
+  <rect x="95.39374999999995" y="597.4" width="282.034" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="236.41074999999995" y="615.85" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Ready for feedback when the mode allows</text>
+</g>
+<g class="node" data-id="intro" data-label="Intro" data-shape="rectangle">
+  <rect x="63.241749999999975" y="326.70000000000005" width="68.62599999999999" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="97.55474999999997" y="345.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Intro</text>
+</g>
+<g class="node" data-id="body" data-label="Body" data-shape="rectangle">
+  <rect x="179.86774999999994" y="326.70000000000005" width="73.072" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="216.40374999999995" y="345.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Body</text>
+</g>
+<g class="node" data-id="conclusion" data-label="Conclusion" data-shape="rectangle">
+  <rect x="300.93974999999995" y="326.70000000000005" width="108.64" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="355.25974999999994" y="345.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Conclusion</text>
+</g>
+</svg>

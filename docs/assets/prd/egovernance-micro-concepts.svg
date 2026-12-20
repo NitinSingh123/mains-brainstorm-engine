@@ -1,0 +1,72 @@
+<svg role="img" aria-labelledby="egovernance-micro-concepts-title" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 519.567 510.80000000000007" width="519.567" height="510.80000000000007" style="--bg:#ffffff;--fg:#243346;--accent:#526d9b;background:#ffffff">
+<title id="egovernance-micro-concepts-title">Breaking e-governance into topics and micro-concepts</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;}</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="#526d9b" stroke="#526d9b" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto">
+    <polygon points="8 0, 0 2.5, 8 5" fill="#526d9b" stroke="#526d9b" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="topic" data-to="access" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="165.244,255.40000000000003 183.24400000000003,255.40000000000003 183.24400000000003,91.80000000000003 201.24400000000003,91.80000000000003" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="topic" data-to="services" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="165.244,255.40000000000003 183.24400000000003,255.40000000000003 183.24400000000003,255.4 201.24400000000003,255.4" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="topic" data-to="accountability" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="165.244,255.40000000000003 183.24400000000003,255.40000000000003 183.24400000000003,419.00000000000006 201.24400000000003,419.00000000000006" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="access" data-to="literacy" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="313.58900000000006,91.80000000000003 341.29400000000004,91.80000000000003 341.29400000000004,50.900000000000006 368.999,50.900000000000006" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="access" data-to="internet" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="313.58900000000006,91.80000000000003 341.29400000000004,91.80000000000003 341.29400000000004,132.70000000000002 368.999,132.70000000000002" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="services" data-to="tracking" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="328.409,255.4 348.704,255.4 348.704,214.50000000000003 368.999,214.50000000000003" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="services" data-to="grievances" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="328.409,255.4 348.704,255.4 348.704,296.3 368.999,296.3" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="accountability" data-to="audit" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="326.18600000000004,419.00000000000006 347.59250000000003,419.00000000000006 347.59250000000003,378.1 368.999,378.1" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="accountability" data-to="feedback" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="326.18600000000004,419.00000000000006 347.59250000000003,419.00000000000006 347.59250000000003,459.90000000000003 368.999,459.90000000000003" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="node" data-id="topic" data-label="e-Governance
+Digital systems in
+public services" data-shape="rectangle">
+  <rect x="24" y="220.05000000000004" width="141.244" height="70.7" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="94.622" y="255.40000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="94.622" dy="-12.350000000000001">e-Governance</tspan><tspan x="94.622" dy="16.900000000000002">Digital systems in</tspan><tspan x="94.622" dy="16.900000000000002">public services</tspan></text>
+</g>
+<g class="node" data-id="access" data-label="Access and
+inclusion" data-shape="rectangle">
+  <rect x="201.24400000000003" y="64.90000000000002" width="112.345" height="53.800000000000004" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="257.41650000000004" y="91.80000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="257.41650000000004" dy="-3.9000000000000012">Access and</tspan><tspan x="257.41650000000004" dy="16.900000000000002">inclusion</tspan></text>
+</g>
+<g class="node" data-id="services" data-label="Public service
+delivery" data-shape="rectangle">
+  <rect x="201.24400000000003" y="228.5" width="127.16499999999999" height="53.800000000000004" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="264.8265" y="255.4" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="264.8265" dy="-3.9000000000000012">Public service</tspan><tspan x="264.8265" dy="16.900000000000002">delivery</tspan></text>
+</g>
+<g class="node" data-id="accountability" data-label="Accountability" data-shape="rectangle">
+  <rect x="201.24400000000003" y="400.55000000000007" width="124.94200000000001" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="263.71500000000003" y="419.00000000000006" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Accountability</text>
+</g>
+<g class="node" data-id="literacy" data-label="Digital
+literacy" data-shape="rectangle">
+  <rect x="368.999" y="24" width="86.41" height="53.800000000000004" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="412.204" y="50.900000000000006" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="412.204" dy="-3.9000000000000012">Digital</tspan><tspan x="412.204" dy="16.900000000000002">literacy</tspan></text>
+</g>
+<g class="node" data-id="internet" data-label="Internet
+access" data-shape="rectangle">
+  <rect x="368.999" y="105.80000000000001" width="86.41" height="53.800000000000004" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="412.204" y="132.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="412.204" dy="-3.9000000000000012">Internet</tspan><tspan x="412.204" dy="16.900000000000002">access</tspan></text>
+</g>
+<g class="node" data-id="tracking" data-label="Application
+tracking" data-shape="rectangle">
+  <rect x="368.999" y="187.60000000000002" width="107.158" height="53.800000000000004" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="422.57800000000003" y="214.50000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="422.57800000000003" dy="-3.9000000000000012">Application</tspan><tspan x="422.57800000000003" dy="16.900000000000002">tracking</tspan></text>
+</g>
+<g class="node" data-id="grievances" data-label="Grievance
+tracking" data-shape="rectangle">
+  <rect x="368.999" y="269.40000000000003" width="104.194" height="53.800000000000004" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="421.096" y="296.3" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="421.096" dy="-3.9000000000000012">Grievance</tspan><tspan x="421.096" dy="16.900000000000002">tracking</tspan></text>
+</g>
+<g class="node" data-id="audit" data-label="Digital
+audit trails" data-shape="rectangle">
+  <rect x="368.999" y="351.20000000000005" width="101.971" height="53.800000000000004" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="419.9845" y="378.1" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="419.9845" dy="-3.9000000000000012">Digital</tspan><tspan x="419.9845" dy="16.900000000000002">audit trails</tspan></text>
+</g>
+<g class="node" data-id="feedback" data-label="Citizen
+feedback" data-shape="rectangle">
+  <rect x="368.999" y="433.00000000000006" width="96.78399999999999" height="53.800000000000004" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="417.391" y="459.90000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="417.391" dy="-3.9000000000000012">Citizen</tspan><tspan x="417.391" dy="16.900000000000002">feedback</tspan></text>
+</g>
+</svg>

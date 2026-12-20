@@ -1,0 +1,44 @@
+<svg role="img" aria-labelledby="student-profile-learning-title" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 491.7819999999999 407.20000000000005" width="491.7819999999999" height="407.20000000000005" style="--bg:#ffffff;--fg:#243346;--accent:#526d9b;background:#ffffff">
+<title id="student-profile-learning-title">How the student profile learns</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;}</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="#526d9b" stroke="#526d9b" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto">
+    <polygon points="8 0, 0 2.5, 8 5" fill="#526d9b" stroke="#526d9b" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="attempt" data-to="knowledge" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="338.707,77.80000000000001 338.707,101.80000000000001 119.81599999999999,101.80000000000001 119.81599999999999,125.80000000000001" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="attempt" data-to="thinking" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="338.707,77.80000000000001 338.707,101.80000000000001 338.70699999999994,101.80000000000001 338.70699999999994,125.80000000000001" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="knowledge" data-to="coaching" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="119.81599999999999,179.60000000000002 119.81599999999999,203.60000000000002 229.26149999999998,203.60000000000002 229.26149999999998,227.60000000000002" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="thinking" data-to="coaching" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="338.70699999999994,179.60000000000002 338.70699999999994,203.60000000000002 229.26149999999998,203.60000000000002 229.26149999999998,227.60000000000002" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="coaching" data-to="next" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="229.26149999999996,281.40000000000003 229.26149999999996,317.40000000000003 271.01666666666665,317.40000000000003 271.01666666666665,329.40000000000003" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="next" data-to="attempt" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="317.85099999999994,329.40000000000003 317.85099999999994,317.40000000000003 443.7819999999999,317.40000000000003 443.7819999999999,113.80000000000001 374.94424999999995,113.80000000000001 374.94424999999995,77.80000000000001" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="node" data-id="attempt" data-label="Student practises
+a question" data-shape="rectangle">
+  <rect x="266.23249999999996" y="24" width="144.949" height="53.800000000000004" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="338.707" y="50.900000000000006" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="338.707" dy="-3.9000000000000012">Student practises</tspan><tspan x="338.707" dy="16.900000000000002">a question</tspan></text>
+</g>
+<g class="node" data-id="knowledge" data-label="What could they recall?
+Update concept strengths" data-shape="rectangle">
+  <rect x="24" y="125.80000000000001" width="191.63199999999998" height="53.800000000000004" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="119.81599999999999" y="152.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="119.81599999999999" dy="-3.9000000000000012">What could they recall?</tspan><tspan x="119.81599999999999" dy="16.900000000000002">Update concept strengths</tspan></text>
+</g>
+<g class="node" data-id="thinking" data-label="How did they approach it?
+Update thinking patterns" data-shape="rectangle">
+  <rect x="243.63199999999995" y="125.80000000000001" width="190.14999999999998" height="53.800000000000004" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="338.70699999999994" y="152.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="338.70699999999994" dy="-3.9000000000000012">How did they approach it?</tspan><tspan x="338.70699999999994" dy="16.900000000000002">Update thinking patterns</tspan></text>
+</g>
+<g class="node" data-id="coaching" data-label="Give personalised
+hints and feedback" data-shape="rectangle">
+  <rect x="153.4525" y="227.60000000000002" width="151.618" height="53.800000000000004" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="229.26149999999998" y="254.50000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="229.26149999999998" dy="-3.9000000000000012">Give personalised</tspan><tspan x="229.26149999999998" dy="16.900000000000002">hints and feedback</tspan></text>
+</g>
+<g class="node" data-id="next" data-label="Practise another
+useful question" data-shape="rectangle">
+  <rect x="224.18233333333328" y="329.40000000000003" width="140.50300000000001" height="53.800000000000004" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="294.43383333333327" y="356.3" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="294.43383333333327" dy="-3.9000000000000012">Practise another</tspan><tspan x="294.43383333333327" dy="16.900000000000002">useful question</tspan></text>
+</g>
+</svg>

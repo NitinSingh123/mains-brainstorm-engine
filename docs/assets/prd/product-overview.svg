@@ -1,0 +1,48 @@
+<svg role="img" aria-labelledby="product-overview-title" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 465.0409999999999 517.4" width="465.0409999999999" height="517.4" style="--bg:#ffffff;--fg:#243346;--accent:#526d9b;background:#ffffff">
+<title id="product-overview-title">The whole idea at a glance</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text { font-family: Arial, Helvetica, sans-serif; }</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="#526d9b" stroke="#526d9b" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto">
+    <polygon points="8 0, 0 2.5, 8 5" fill="#526d9b" stroke="#526d9b" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="shared" data-to="coach" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="130.48499999999996,64.9 130.48499999999996,88.9 239.74524999999994,88.9 239.74524999999994,112.9" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="student" data-to="coach" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="202.99008333333327,452.5 202.99008333333327,440.5 175.77799999999993,440.5 175.77799999999993,185.8 211.7585833333333,185.8 211.7585833333333,149.8" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="methods" data-to="coach" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="349.00549999999987,64.9 349.00549999999987,88.9 239.74524999999994,88.9 239.74524999999994,112.9" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="coach" data-to="practice" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="267.7319166666666,149.8 267.7319166666666,185.8 303.7125,185.8 303.7125,197.8" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="practice" data-to="feedback" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="303.7125,234.70000000000002 303.7124999999999,282.70000000000005" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="feedback" data-to="update" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="303.7124999999999,319.6 303.7125,367.6" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="update" data-to="student" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="303.7125,404.5 303.7125,440.5 276.50041666666664,440.5 276.50041666666664,452.5" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="node" data-id="shared" data-label="Approved UPSC knowledge" data-shape="rectangle">
+  <rect x="28" y="28" width="204.96999999999994" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="130.48499999999996" y="46.45" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Approved UPSC knowledge</text>
+</g>
+<g class="node" data-id="coach" data-label="GPT coaching engine" data-shape="rectangle">
+  <rect x="155.78524999999996" y="112.9" width="167.92" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="239.74524999999994" y="131.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">GPT coaching engine</text>
+</g>
+<g class="node" data-id="student" data-label="Student knowledge and history" data-shape="rectangle">
+  <rect x="129.47974999999994" y="452.5" width="220.53099999999998" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="239.74524999999994" y="470.95" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Student knowledge and history</text>
+</g>
+<g class="node" data-id="methods" data-label="Brainstorming methods" data-shape="rectangle">
+  <rect x="260.9699999999999" y="28" width="176.07099999999997" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="349.00549999999987" y="46.45" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Brainstorming methods</text>
+</g>
+<g class="node" data-id="practice" data-label="Questions and timed practice" data-shape="rectangle">
+  <rect x="199.37499999999997" y="197.8" width="208.67499999999998" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="303.7125" y="216.25" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Questions and timed practice</text>
+</g>
+<g class="node" data-id="feedback" data-label="Personalised hints and feedback" data-shape="rectangle">
+  <rect x="186.77799999999993" y="282.70000000000005" width="233.869" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="303.7124999999999" y="301.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Personalised hints and feedback</text>
+</g>
+<g class="node" data-id="update" data-label="Update the student's profile" data-shape="rectangle">
+  <rect x="204.56199999999998" y="367.6" width="198.30099999999996" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="303.7125" y="386.05" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Update the student&#39;s profile</text>
+</g>
+</svg>

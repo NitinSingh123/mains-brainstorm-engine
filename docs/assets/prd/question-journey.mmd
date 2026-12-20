@@ -1,0 +1,13 @@
+flowchart TD
+    profile["Choose a student profile"] --> session["Choose topic and session"]
+    preparation["Optional: add notes or take a quiz"] -.-> session
+    session --> question["Read question and identify keywords"]
+    question --> workspace
+    subgraph workspace["Brainstorm without hints"]
+        direction LR
+        intro["Intro"] <--> body["Body"]
+        body <--> conclusion["Conclusion"]
+    end
+    workspace --> submit["Submit complete brainstorm"]
+    submit --> confirm["Check voice or photo text if needed"]
+    confirm --> ready["Ready for feedback when the mode allows"]

@@ -1,0 +1,71 @@
+<svg role="img" aria-labelledby="practice-and-test-title" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 633.4889166666667 822.381" width="633.4889166666667" height="822.381" style="--bg:#ffffff;--fg:#243346;--accent:#526d9b;background:#ffffff">
+<title id="practice-and-test-title">When feedback appears in each mode</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text { font-family: Arial, Helvetica, sans-serif; }</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="#526d9b" stroke="#526d9b" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto">
+    <polygon points="8 0, 0 2.5, 8 5" fill="#526d9b" stroke="#526d9b" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="mode" data-to="practice" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="329.08175,173.237 329.08175,191.23700000000002 204.089,191.23700000000002 204.089,209.23700000000002" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="mode" data-to="test" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="329.08175,173.237 329.08175,191.23700000000002 469.28841666666665,191.23700000000002 469.28841666666665,209.23700000000002" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="practice" data-to="one" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="204.089,246.13700000000006 204.089,294.13700000000006" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="one" data-to="questionReview" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="173.38533333333334,331.03700000000003 173.38533333333334,379.03700000000003 131.226,379.03700000000003 131.226,379.03700000000003" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="questionReview" data-to="more" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="131.226,415.937 131.226,463.937 176.54833333333332,463.937 204.089,463.937" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="more" data-to="one" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Yes" points="204.089,463.937 231.62966666666665,463.937 276.952,463.937 276.952,379.03700000000003 234.79266666666666,379.03700000000003 234.79266666666666,331.03700000000003" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="more" data-to="finish" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="No" points="204.089,629.181 204.089,757.481" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="test" data-to="set" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="469.28841666666665,246.13700000000003 469.2884166666667,294.13700000000006" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="set" data-to="close" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="469.2884166666667,331.0370000000001 469.28841666666665,379.03700000000003" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="close" data-to="setReview" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="469.28841666666665,415.937 469.28841666666665,463.937" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="more" data-to="one" data-label="Yes">
+  <rect x="258.452" y="402.63699999999994" width="36.658" height="30.3" rx="2" ry="2" fill="#ffffff" stroke="#d4deeb" stroke-width="1" />
+  <text x="276.781" y="417.7869999999999" text-anchor="middle" font-size="11" font-weight="400" fill="#536176" dy="3.8499999999999996">Yes</text>
+</g>
+<g class="edge-label" data-from="more" data-to="finish" data-label="No">
+  <rect x="188.58899999999997" y="684.181" width="30.718000000000004" height="30.3" rx="2" ry="2" fill="#ffffff" stroke="#d4deeb" stroke-width="1" />
+  <text x="203.94799999999998" y="699.331" text-anchor="middle" font-size="11" font-weight="400" fill="#536176" dy="3.8499999999999996">No</text>
+</g>
+<g class="node" data-id="mode" data-label="Choose mode" data-shape="diamond">
+  <polygon points="329.08175,28 401.70025,100.6185 329.08175,173.237 256.46325,100.6185" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="329.08175" y="100.6185" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Choose mode</text>
+</g>
+<g class="node" data-id="practice" data-label="Practice" data-shape="rectangle">
+  <rect x="157.92" y="209.23700000000002" width="92.338" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="204.089" y="227.687" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Practice</text>
+</g>
+<g class="node" data-id="test" data-label="Test" data-shape="rectangle">
+  <rect x="434.97541666666666" y="209.23700000000002" width="68.626" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="469.28841666666665" y="227.687" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Test</text>
+</g>
+<g class="node" data-id="one" data-label="Brainstorm one question" data-shape="rectangle">
+  <rect x="111.978" y="294.13700000000006" width="184.22199999999998" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="204.089" y="312.58700000000005" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Brainstorm one question</text>
+</g>
+<g class="node" data-id="questionReview" data-label="Hints, retry and full feedback" data-shape="rectangle">
+  <rect x="28" y="379.03700000000003" width="206.452" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="131.226" y="397.487" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Hints, retry and full feedback</text>
+</g>
+<g class="node" data-id="more" data-label="More questions?" data-shape="diamond">
+  <polygon points="204.089,463.93699999999995 286.711,546.559 204.089,629.1809999999999 121.467,546.559" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="204.089" y="546.559" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">More questions?</text>
+</g>
+<g class="node" data-id="finish" data-label="Session complete" data-shape="rectangle">
+  <rect x="131.6145" y="757.481" width="144.949" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="204.089" y="775.931" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Session complete</text>
+</g>
+<g class="node" data-id="set" data-label="Work through the set on one clock" data-shape="rectangle">
+  <rect x="350.1309166666667" y="294.13700000000006" width="238.315" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="469.28841666666665" y="312.58700000000005" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Work through the set on one clock</text>
+</g>
+<g class="node" data-id="close" data-label="Submit the set or reach the deadline" data-shape="rectangle">
+  <rect x="346.05541666666664" y="379.03700000000003" width="246.46599999999998" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="469.28841666666665" y="397.487" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Submit the set or reach the deadline</text>
+</g>
+<g class="node" data-id="setReview" data-label="Feedback becomes available for the set" data-shape="rectangle">
+  <rect x="333.0879166666667" y="463.937" width="272.40099999999995" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="469.28841666666665" y="482.387" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Feedback becomes available for the set</text>
+</g>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 596.7194999999999 875.1029999999998" width="596.7194999999999" height="875.1029999999998" style="--bg:#ffffff;--fg:#243346;--accent:#526d9b;background:#ffffff" role="img" aria-labelledby="diagram-title"><title id="diagram-title">Hints, retry, and full feedback</title><rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;}</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="#526d9b" stroke="#526d9b" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="#526d9b" stroke="#526d9b" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="submitted" data-to="hints" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="300.02699999999993,60.900000000000006 300.02699999999993,108.9" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="hints" data-to="choice" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="300.02699999999993,145.8 300.02699999999993,193.8" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="choice" data-to="retry" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Try again" points="272.6098333333333,330.8858333333334 272.6098333333333,394.303 249.68683333333328,394.303 249.68683333333328,474.603" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="choice" data-to="full" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Reveal directly" points="327.4441666666666,330.8858333333333 327.4441666666666,394.303 350.36716666666655,394.303 350.3671666666666,559.5029999999999" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="retry" data-to="full" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="249.68683333333328,511.503 249.6868333333333,559.5029999999999" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="full" data-to="familiar" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="300.02699999999993,596.4029999999999 300.02699999999993,620.403 157.23649999999998,620.403 157.23649999999998,644.403" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="full" data-to="new" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="300.02699999999993,596.4029999999999 300.02699999999993,620.403 442.81749999999994,620.403 442.81749999999994,644.403" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="familiar" data-to="progress" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="157.23649999999998,681.3029999999999 157.23649999999998,729.3029999999999" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="new" data-to="lowest" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="442.81749999999994,681.3029999999999 442.81749999999994,729.3029999999999" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="progress" data-to="revisit" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="157.23649999999998,766.2029999999999 157.23649999999998,790.203 300.02699999999993,790.203 300.02699999999993,814.203" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="lowest" data-to="revisit" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="442.81749999999994,766.2029999999999 442.81749999999994,790.203 300.02699999999993,790.203 300.02699999999993,814.203" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="choice" data-to="retry" data-label="Try again">
+  <rect x="217.68683333333325" y="401.303" width="63.388000000000005" height="30.3" rx="2" ry="2" fill="#ffffff" stroke="#d4deeb" stroke-width="1" />
+  <text x="249.38083333333327" y="416.453" text-anchor="middle" font-size="11" font-weight="400" fill="#536176" dy="3.8499999999999996">Try again</text>
+</g>
+<g class="edge-label" data-from="choice" data-to="full" data-label="Reveal directly">
+  <rect x="305.86716666666655" y="401.303" width="88.33600000000003" height="30.3" rx="2" ry="2" fill="#ffffff" stroke="#d4deeb" stroke-width="1" />
+  <text x="350.03516666666656" y="416.453" text-anchor="middle" font-size="11" font-weight="400" fill="#536176" dy="3.8499999999999996">Reveal directly</text>
+</g>
+<g class="node" data-id="submitted" data-label="Independent attempt is complete" data-shape="rectangle">
+  <rect x="188.27949999999996" y="24" width="223.49499999999998" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="300.02699999999993" y="42.45" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Independent attempt is complete</text>
+</g>
+<g class="node" data-id="hints" data-label="What went well and personalised hints" data-shape="rectangle">
+  <rect x="170.12499999999997" y="108.9" width="259.804" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="300.02699999999993" y="127.35000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">What went well and personalised hints</text>
+</g>
+<g class="node" data-id="choice" data-label="Student chooses" data-shape="diamond">
+  <polygon points="300.02699999999993,193.80000000000004 382.2784999999999,276.05150000000003 300.02699999999993,358.303 217.77549999999994,276.05150000000003" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="300.02699999999993" y="276.05150000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Student chooses</text>
+</g>
+<g class="node" data-id="retry" data-label="Add or improve points" data-shape="rectangle">
+  <rect x="165.35633333333328" y="474.603" width="168.661" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="249.68683333333328" y="493.053" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Add or improve points</text>
+</g>
+<g class="node" data-id="full" data-label="Full feedback and independent-attempt score" data-shape="rectangle">
+  <rect x="149.0065" y="559.5029999999999" width="302.04099999999994" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="300.02699999999993" y="577.953" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Full feedback and independent-attempt score</text>
+</g>
+<g class="node" data-id="familiar" data-label="Explain familiar points that were missed" data-shape="rectangle">
+  <rect x="24" y="644.403" width="266.47299999999996" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="157.23649999999998" y="662.8530000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Explain familiar points that were missed</text>
+</g>
+<g class="node" data-id="new" data-label="Introduce a few important new points" data-shape="rectangle">
+  <rect x="318.47299999999996" y="644.403" width="248.68899999999994" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="442.81749999999994" y="662.8530000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Introduce a few important new points</text>
+</g>
+<g class="node" data-id="progress" data-label="Update ranks using the help needed" data-shape="rectangle">
+  <rect x="32.151" y="729.3029999999999" width="250.17099999999996" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="157.23649999999998" y="747.7529999999999" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Update ranks using the help needed</text>
+</g>
+<g class="node" data-id="lowest" data-label="New concepts enter at the lowest rank" data-shape="rectangle">
+  <rect x="312.91549999999995" y="729.3029999999999" width="259.804" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="442.81749999999994" y="747.7529999999999" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">New concepts enter at the lowest rank</text>
+</g>
+<g class="node" data-id="revisit" data-label="Revisit concepts on later questions" data-shape="rectangle">
+  <rect x="177.53499999999997" y="814.203" width="244.98399999999995" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="300.02699999999993" y="832.653" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Revisit concepts on later questions</text>
+</g>
+</svg>

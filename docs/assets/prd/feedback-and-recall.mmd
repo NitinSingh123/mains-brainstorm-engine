@@ -1,0 +1,12 @@
+flowchart TD
+    submitted["Independent attempt is complete"] --> hints["What went well and personalised hints"]
+    hints --> choice{"Student chooses"}
+    choice -->|Try again| retry["Add or improve points"]
+    choice -->|Reveal directly| full["Full feedback and independent-attempt score"]
+    retry --> full
+    full --> familiar["Explain familiar points that were missed"]
+    full --> new["Introduce a few important new points"]
+    familiar --> progress["Update ranks using the help needed"]
+    new --> lowest["New concepts enter at the lowest rank"]
+    progress --> revisit["Revisit concepts on later questions"]
+    lowest --> revisit
