@@ -1,0 +1,6 @@
+flowchart TD
+    question["Question and its demand\nCan link to several topics"] --> context["Select context for this task"]
+    shared["Relevant approved sources\nSyllabus and PYQ patterns"] --> context
+    personal["This student's notes\nRecall evidence and thinking patterns"] --> context
+    context --> task["GPT task\nQuestion, selected context and confirmed work"]
+    task --> check["Check evidence and references\nSave the assessment for review"]

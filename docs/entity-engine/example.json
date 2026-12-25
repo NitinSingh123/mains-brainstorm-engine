@@ -1,0 +1,138 @@
+{
+  "purpose": "Illustrative exchange format for discussion. All records are synthetic and outside the approved graph.",
+  "sources": [
+    {
+      "id": "example-passage",
+      "document": "Anviksha entity engine README",
+      "section": "What we want to recognise",
+      "kind": "illustration"
+    }
+  ],
+  "entities": [
+    {
+      "id": "shg",
+      "name": "Self-help group",
+      "type": "organisation",
+      "definition": "A group whose members work together to meet shared needs.",
+      "aliases": ["SHG", "SHGs", "self-help groups"],
+      "origins": ["manual"],
+      "source_ids": ["example-passage"],
+      "review": "pending"
+    },
+    {
+      "id": "credit-access",
+      "name": "Access to credit",
+      "type": "concept",
+      "definition": "The ability to obtain a loan.",
+      "aliases": ["access to loans"],
+      "origins": ["manual"],
+      "source_ids": ["example-passage"],
+      "review": "pending"
+    },
+    {
+      "id": "own-income",
+      "name": "Independent income",
+      "type": "concept",
+      "definition": "Income a person earns in their own right.",
+      "aliases": ["own income"],
+      "origins": ["manual"],
+      "source_ids": ["example-passage"],
+      "review": "pending"
+    },
+    {
+      "id": "income-control",
+      "name": "Control over income",
+      "type": "concept",
+      "definition": "The ability to decide how one's income is used.",
+      "aliases": [],
+      "origins": ["independent_ai", "manual"],
+      "source_ids": ["example-passage"],
+      "review": "pending"
+    },
+    {
+      "id": "financial-independence",
+      "name": "Financial independence",
+      "type": "concept",
+      "definition": "The ability to meet financial needs and make financial choices independently.",
+      "aliases": [],
+      "origins": ["manual"],
+      "source_ids": ["example-passage"],
+      "review": "pending"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "from": "shg",
+      "relation": "can facilitate",
+      "to": "credit-access",
+      "origins": ["manual"],
+      "source_ids": ["example-passage"],
+      "review": "pending"
+    },
+    {
+      "id": "r2",
+      "from": "credit-access",
+      "relation": "can help generate",
+      "to": "own-income",
+      "condition": "The borrower uses the loan for a viable income-generating activity.",
+      "origins": ["manual"],
+      "source_ids": ["example-passage"],
+      "review": "pending"
+    },
+    {
+      "id": "r3",
+      "from": "own-income",
+      "relation": "can support",
+      "to": "financial-independence",
+      "origins": ["manual"],
+      "source_ids": ["example-passage"],
+      "review": "pending"
+    },
+    {
+      "id": "r4",
+      "from": "income-control",
+      "relation": "can strengthen",
+      "to": "financial-independence",
+      "origins": ["independent_ai"],
+      "source_ids": [],
+      "review": "pending"
+    }
+  ],
+  "arguments": [
+    {
+      "id": "argument-1",
+      "claim": "An SHG loan can help a woman earn her own income and become more financially independent.",
+      "relationship_ids": ["r1", "r2", "r3"],
+      "counterargument": "She may earn money while someone else controls how it is spent.",
+      "counterargument_entity_ids": ["own-income", "income-control"],
+      "origins": ["manual"],
+      "source_ids": ["example-passage"],
+      "review": "pending"
+    }
+  ],
+  "question": {
+    "id": "illustration-1",
+    "type": "illustrative_question",
+    "text": "How can self-help groups (SHGs) strengthen women's financial independence?",
+    "demand": "Explain how group participation could contribute to financial independence.",
+    "mentions": ["shg", "financial-independence"],
+    "possible_connections": ["credit-access", "own-income", "income-control"]
+  },
+  "example_attempt": {
+    "question_id": "illustration-1",
+    "stage": "independent",
+    "text": "SHGs → credit → own income",
+    "matches": [
+      {"phrase": "SHGs", "entity_id": "shg", "evidence": "already in question"},
+      {"phrase": "credit", "entity_id": "credit-access", "evidence": "inferred from context"},
+      {"phrase": "own income", "entity_id": "own-income", "evidence": "alias"}
+    ],
+    "expressed_links": [
+      {"phrase": "SHGs → credit", "relationship_id": "r1"},
+      {"phrase": "credit → own income", "relationship_id": "r2"}
+    ],
+    "unresolved": "The response does not say who controls the income. Prior knowledge of this distinction is unknown.",
+    "hint": "You showed how she could earn money. Who decides what happens to it?"
+  }
+}

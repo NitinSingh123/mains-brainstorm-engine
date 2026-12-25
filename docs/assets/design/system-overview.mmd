@@ -1,0 +1,6 @@
+flowchart TD
+    browser["Browser screens\nStudent work and feedback"] <--> app["Local application\nSessions and context\nSaved progress"]
+    app <--> gpt["GPT API\nInterpret and coach"]
+    app <--> shared["Approved shared material\nSyllabus and PYQs\nConcept connections"]
+    app <--> personal["Selected student's records\nNotes and attempts\nRecall evidence"]
+    team["Team review\nShared sources\nand concepts"] --> shared

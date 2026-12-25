@@ -8,6 +8,15 @@ feedback based on what *you* missed.
 
 The current product requirements are in the [Prototype PRD](docs/05-prototype-prd.md). It describes the agreed direction for the next version; the status and run instructions here describe the existing implementation.
 
+The [working prototype design](docs/06-prototype-design.md) develops the screen flows, a worked student journey, and system diagrams. Design proposals and pending decisions are marked for discussion.
+
+## Anviksha research and design
+
+Start with the [entity engine working model](docs/entity-engine/README.md) for the two-topic experiment. It includes a [worked data example](docs/entity-engine/example.json) and a plan for comparing manual and AI extraction. Topic selection is still open.
+
+- [Student onboarding](docs/07-onboarding-discussion.md) covers the seven ways Anviksha can learn about a student's preparation, including practice without notes or quizzes.
+- Shareable copies are available for the [first PRD draft](output/pdf/mains-brainstorm-engine-prd-draft-0.1.pdf) and [onboarding discussion](output/pdf/anviksha-onboarding-discussion.pdf).
+
 ## Run it (needs Python 3.10+ and `pip install pyyaml`)
 
 ```

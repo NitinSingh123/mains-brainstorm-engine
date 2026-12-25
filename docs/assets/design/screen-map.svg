@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 779.2269999999999 543.5" width="779.2269999999999" height="543.5" style="--bg:#ffffff;--fg:#243346;--accent:#526d9b;background:#ffffff" role="img" aria-labelledby="diagram-title"><title id="diagram-title">Proposed screen map</title><rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;}</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="#526d9b" stroke="#526d9b" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto">
+    <polygon points="8 0, 0 2.5, 8 5" fill="#526d9b" stroke="#526d9b" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="profiles" data-to="home" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="379.4247499999999,60.900000000000006 379.4247499999999,108.9" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="home" data-to="material" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="379.42474999999996,179.60000000000002 379.42474999999996,197.60000000000002 112.03549999999998,197.60000000000002 112.03549999999998,389.25" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="home" data-to="setup" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="379.42474999999996,179.60000000000002 379.42474999999996,197.60000000000002 291.65349999999995,197.60000000000002 291.65349999999995,215.60000000000002" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="home" data-to="progress" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="379.42474999999996,179.60000000000002 379.42474999999996,197.60000000000002 467.19599999999997,197.60000000000002 467.19599999999997,389.25" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="home" data-to="methods" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="379.42474999999996,179.60000000000002 379.42474999999996,197.60000000000002 667.1914999999999,197.60000000000002 667.1914999999999,215.60000000000002" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="setup" data-to="work" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Start" points="291.6535,252.5 291.6535,389.25" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="work" data-to="review" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="291.6535,443.05 291.6535,482.6" fill="none" stroke="#7a8da8" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="setup" data-to="work" data-label="Start">
+  <rect x="271.1535" y="307.5" width="40.222" height="30.3" rx="2" ry="2" fill="#ffffff" stroke="#d4deeb" stroke-width="1" />
+  <text x="291.2645" y="322.65" text-anchor="middle" font-size="11" font-weight="400" fill="#536176" dy="3.8499999999999996">Start</text>
+</g>
+<g class="node" data-id="profiles" data-label="Choose a profile" data-shape="rectangle">
+  <rect x="311.0257499999999" y="24" width="136.798" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="379.4247499999999" y="42.45" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Choose a profile</text>
+</g>
+<g class="node" data-id="home" data-label="Home
+Recommended practice
+and a short reason" data-shape="rectangle">
+  <rect x="289.90725" y="108.9" width="179.03499999999997" height="70.7" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="379.42474999999996" y="144.25" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="379.42474999999996" dy="-12.350000000000001">Home</tspan><tspan x="379.42474999999996" dy="16.900000000000002">Recommended practice</tspan><tspan x="379.42474999999996" dy="16.900000000000002">and a short reason</tspan></text>
+</g>
+<g class="node" data-id="material" data-label="My material
+Notes and optional quiz" data-shape="rectangle">
+  <rect x="24" y="389.25" width="176.07099999999997" height="53.800000000000004" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="112.03549999999998" y="416.15" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="112.03549999999998" dy="-3.9000000000000012">My material</tspan><tspan x="112.03549999999998" dy="16.900000000000002">Notes and optional quiz</tspan></text>
+</g>
+<g class="node" data-id="setup" data-label="Practice setup" data-shape="rectangle">
+  <rect x="228.07099999999997" y="215.60000000000002" width="127.165" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="291.65349999999995" y="234.05" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Practice setup</text>
+</g>
+<g class="node" data-id="progress" data-label="Progress and history" data-shape="rectangle">
+  <rect x="383.236" y="389.25" width="167.92" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="467.19599999999997" y="407.7" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Progress and history</text>
+</g>
+<g class="node" data-id="methods" data-label="Methods and examples" data-shape="rectangle">
+  <rect x="579.156" y="215.60000000000002" width="176.07099999999997" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="667.1914999999999" y="234.05" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Methods and examples</text>
+</g>
+<g class="node" data-id="work" data-label="Question revealed
+Timer running" data-shape="rectangle">
+  <rect x="216.95599999999996" y="389.25" width="149.395" height="53.800000000000004" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="291.65349999999995" y="416.15" text-anchor="middle" font-size="13" font-weight="500" fill="#243346"><tspan x="291.65349999999995" dy="-3.9000000000000012">Question revealed</tspan><tspan x="291.65349999999995" dy="16.900000000000002">Timer running</tspan></text>
+</g>
+<g class="node" data-id="review" data-label="Review when the mode allows" data-shape="rectangle">
+  <rect x="186.2045" y="482.6" width="210.89799999999997" height="36.900000000000006" rx="0" ry="0" fill="#f3f6fa" stroke="#afbed3" stroke-width="0.75" />
+  <text x="291.6535" y="501.05" text-anchor="middle" font-size="13" font-weight="500" fill="#243346" dy="4.55">Review when the mode allows</text>
+</g>
+</svg>

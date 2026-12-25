@@ -1,0 +1,7 @@
+flowchart TD
+    ready["Confirmed work\nFeedback is now allowed"] --> first["Strengths and personalised hints"]
+    first --> choice{"Student chooses"}
+    choice -->|Try again| retry["Timed retry\nIndependent work stays separate"]
+    choice -->|Reveal directly| full["Full feedback\nScore for independent attempt"]
+    retry --> full
+    full --> progress["Explain evidence and rank changes\nPlan later practice"]

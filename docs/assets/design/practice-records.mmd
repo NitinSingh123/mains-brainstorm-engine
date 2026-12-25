@@ -1,0 +1,24 @@
+erDiagram
+    Student {
+        string name
+    }
+    Concept {
+        string name
+        string personal_or_shared
+    }
+    Assessment {
+        string attempt_reference
+        string revision
+    }
+    StudyMaterial {
+        string owner
+        string passage_reference
+    }
+    Evidence {
+        string observation
+        string help_used
+    }
+    Student ||--o{ Evidence : owns
+    Concept ||--o{ Evidence : concerns
+    Assessment o|--o{ Evidence : supports
+    StudyMaterial o|--o{ Evidence : seeds
