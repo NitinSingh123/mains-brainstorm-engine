@@ -2,13 +2,40 @@
 
 **Working model v0.1 for Nitin and Shashank**
 
-Can Anviksha recognise the ideas in a student's rough notes and tell when the student has connected them to the question? Our first experiment will compare a manual and an AI-generated knowledge graph for the same two UPSC syllabus topics. We will choose the topics together later.
+Can Anviksha recognise the ideas in a student's rough notes and tell when the student has connected them to the question? We will compare manual and AI-generated knowledge graphs for **Parliament and State Legislatures** and **Self-Help Groups (SHGs) in development**.
 
 **Start here.** Read the example below, then inspect the [same example as JSON](example.json). The JSON is a suggested way to exchange results. We can change the fields as we learn. Scoring, weights and ranks are outside this experiment.
 
+## How the engine uses GPT and the graph together
+
+GPT has two jobs. When [building the graph](#how-we-build-the-shared-knowledge-graph), it can propose ideas beyond the approved readings for team review. When a student submits a brainstorm, GPT should also be free to recognise valid reasoning the graph has missed.
+
+**Proposed flow for each submitted brainstorm**
+
+```mermaid
+flowchart TD
+    Q["Question and original brainstorm"] --> A["Independent GPT reasoning<br/>What works? What else could help?"]
+    Q --> B["Graph matching<br/>Which ideas and links appear?"]
+    G["Reviewed knowledge graph<br/>and source passages"] --> B
+    A --> C["Compare both readings against<br/>the question and the student's words"]
+    B --> C
+    C --> D["Choose a strength and a useful hint"]
+    P["Prior practice and notes<br/>when available"] --> D
+    D --> E["Student retries or asks<br/>for full feedback"]
+    E --> F["Explain the feedback and save<br/>what the student did with and without help"]
+    C -.->|New idea or link| R["Team review before adding<br/>to the shared graph"]
+```
+
+1. **Independent GPT reasoning.** Give GPT only the question and the original response. Ask it to identify the student's argument, quote the words that support it and flag uncertainty. Then ask GPT to suggest other ways to answer the question, including connections across subjects. Keep those suggestions separate from what the student actually wrote.
+2. **Graph matching.** Use the same question and response to find related entities, relationships and source passages. Separate ideas the student expressed from ideas the graph suggests as possible additions.
+3. **Resolve disagreements.** Check each interpretation against the student's words and the question's demand. Credit a valid original argument even if the graph has no match. If a factual claim needs verification, check the sources separately. If the evidence is ambiguous, keep the interpretation open.
+4. **Personalise the coaching.** Use prior attempts and any notes to choose a helpful cue. A first-time student can still receive a hint based on this attempt alone. Keep later improvements separate from the independent attempt.
+
+The two readings can run in parallel. The key design choice is that GPT forms its own assessment before seeing graph matches. We still need to test whether separate calls improve feedback enough to justify the cost and delay.
+
 ## What we want to recognise
 
-Imagine the question “How can self-help groups (SHGs) strengthen women's financial independence?” This is an invented example. It does not represent an actual previous year question or a selected pilot topic.
+Imagine the question “How can self-help groups (SHGs) strengthen women's financial independence?” We wrote this example to illustrate the design. It is separate from the actual previous year questions used for testing.
 
 | What the student writes | What we can reasonably infer |
 | --- | --- |
@@ -72,13 +99,13 @@ The graph is a reference for coaching. A student can make a good argument we hav
 4. **Look beyond the graph.** Consider original reasoning and new cross-topic links. Recognise valid contributions immediately. Verify uncertain facts separately. Retain personal discoveries in the student's profile and send proposed shared additions for team review.
 5. **Use evidence for feedback.** After submission, acknowledge a strength and offer a hint tied to the student's reasoning. Keep the original response, any retry and the revealed explanation distinct. An omitted idea alone cannot establish a lasting weakness.
 
-**An experiment worth trying.** Let GPT read the response independently before it sees graph suggestions. Compare that reading with the graph-assisted reading and reconcile disagreements against the student's words. Check whether the extra pass protects original reasoning enough to justify the cost and delay. This is a proposal for testing.
+**Example of a disagreement.** Suppose a student writes “Group meetings → mothers speak in public → daughters see leadership as possible.” The graph may recognise only group participation. GPT can identify the proposed link between visible role models and aspirations. On a question about intergenerational empowerment, credit that reasoning and consider the new link for review. On a question about financial independence, ask the student to explain the economic connection before treating it as an answer to that demand.
 
 ## How Nitin and Shashank can compare results
 
 | Stage | Proposed work |
 | --- | --- |
-| Prepare together | Pick two topics, agree on initial types, freeze the same source list and set aside unseen questions and brainstorm sheets. Keep those sheets out of graph creation. |
+| Prepare together | Agree on initial types, freeze the same source list for each topic and set aside unseen questions and brainstorm sheets. Keep those sheets out of graph creation. |
 | Work independently | Nitin builds a manual graph. Shashank runs AI extraction on the same material, keeping independent AI suggestions identifiable. Save each first version before comparing. |
 | Compare the graphs | Align equivalent meanings before counting differences. Review missing ideas, useful discoveries on either side, duplicates, overly broad or narrow nodes, incorrect links and missing evidence. Record disagreements and why we resolved them. |
 | Compare actual matches | Run the same matching process on both graphs using the unseen sheets. Inspect the exact phrases behind matches, overlooked paraphrases, invented connections and valid original points. |
@@ -88,7 +115,7 @@ The manual graph is a starting reference. If AI finds a useful distinction the m
 
 ## Open for the next discussion
 
-- Which two broad topics should we choose, and what material will both sides use?
+- What material will both sides use for each topic?
 - Which entity types and relationship labels should we start with?
 - Which real examples of shorthand, ambiguity and original reasoning should we reserve for testing?
 
