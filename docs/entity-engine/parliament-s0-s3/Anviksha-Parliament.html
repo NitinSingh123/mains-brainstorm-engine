@@ -1,14 +1,30 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Anviksha · Parliament in Neo4j</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f6f7;color:#192c3b;font:15px/1.45 -apple-system,BlinkMacSystemFont,Arial,sans-serif}main{max-width:1510px;margin:auto;padding:28px 4%}header,.bar,.title{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid #d3dde2;padding-bottom:16px}small,.brand{font-size:12px;letter-spacing:1.6px;font-weight:700;text-transform:uppercase;color:#466070}.brand{color:#007465}h1{font:normal 38px Georgia;margin:16px 0 5px;letter-spacing:-1px}h2,h3,p{margin:0}h2{font:normal 26px Georgia}h3{font-size:18px}p{color:#536775}button,input,select{color:inherit;font:inherit;background:white;border:1px solid #c7d3dc;border-radius:8px;padding:8px 12px}button,select{cursor:pointer}button:hover,button.active{color:white;background:#193646;border-color:#193646}a{color:#006b65} .bar{margin:20px 0 14px;justify-content:flex-start}form{display:flex;gap:6px;max-width:100%}input{width:min(340px,63vw)}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}article,.detail{background:white;border:1px solid #dae2e6;border-radius:14px;padding:17px}article{border-top:4px solid var(--c)}article h3,article b{color:var(--c)}article p{font-size:14px}svg{width:100%;display:block}circle{cursor:pointer;stroke:white;stroke-width:1}circle:hover,circle:focus{stroke:#101926;stroke-width:2}text{fill:#1c3041;font-weight:650;stroke:white;stroke-width:4;paint-order:stroke;pointer-events:none;font-size:12px}line{pointer-events:none}.note{font-size:13px;margin:10px 0 20px}.detail{padding:22px}summary{cursor:pointer}details{margin-top:16px}#t{position:fixed;background:#152937;color:white;pointer-events:none;border-radius:6px;font-size:13px;padding:6px 12px;max-width:300px}#rows{margin-top:13px}.row{display:grid;grid-template-columns:2.1fr 1fr;gap:10px;align-items:center;border-top:1px solid #e3e7ea;padding:12px 0}.row button{padding:0;background:none;color:#174e74;border:0;text-align:left;font-weight:650}.row button:hover{text-decoration:underline}.row details{margin:4px 0 0;color:#536775;font-size:13px}.tag{font-size:12px;display:inline-block;margin:2px 4px 2px 0;border:1px solid;border-radius:5px;padding:2px 6px;font-weight:600}pre{background:#eaf0f3;padding:12px;white-space:pre-wrap;font-size:13px}#unique button{margin:4px; font-size:13px}#unique{margin:10px 0}.err{color:#b2410a}footer{margin:22px 0;font-size:13px;color:#536775} @media(max-width:780px){.cards,.row{grid-template-columns:1fr}article{max-width:480px;width:100%;margin:auto}h1{font-size:30px}.bar{gap:7px}button,input{font-size:14px}.detail{padding:14px}}
+
+.origins{margin:0 0 14px;background:#fff;border:1px solid #d5dfe5;border-radius:12px;padding:12px 0 14px}
+.origins h2{font:700 12px/1.4 -apple-system,BlinkMacSystemFont,Arial,sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:#466070;margin:0 17px 8px}
+.origins .cards{gap:0}
+.origins p{padding:0 17px;color:#344c5d;font-size:14px;line-height:1.42}
+.origins p+p{border-left:1px solid #dbe4ea}
+.origins strong{color:var(--ink);margin-right:5px}
+@media(max-width:780px){.origins p+p{border:0;margin-top:9px}}
 </style>
 <main><header><div class="brand">Anviksha &nbsp; / &nbsp; Entity engine</div><small>Neo4j snapshot &nbsp; · &nbsp; S3.3c</small></header>
 <h1>Parliament across three graphs</h1>
 <p>253 distinct names. 216 appear in all three graphs. Select a dot to compare its connections in the same position across all three views.</p>
 <div class="bar"><form id="find"><input id="search" placeholder="Find an entity or choose from the list" aria-label="Find entity" list="names"><datalist id="names"></datalist><button>Find</button></form>
 <button id="diff" aria-pressed="false">Highlight differences</button><button id="reset">Reset view</button></div>
-<p id="msg" class="err" role="status"></p><div class="cards" id="cards"></div>
-<p class="note">Larger dots have more connections. A dark ring marks your selection. Choose “Highlight differences” to dim names found in all three graphs. Hybrid is the saved Combined graph. Names match exactly across views.</p>
+<p id="msg" class="err" role="status"></p><section class="origins" aria-labelledby="start-heading">
+<h2 id="start-heading">How each graph started</h2>
+<div class="cards">
+<p style="--ink:#1763C4"><strong>Guided</strong> We suggested categories like powers and procedures. GPT could add others and explore exceptions.</p>
+<p style="--ink:#A54A07"><strong>Open-ended</strong> Given the same topic and syllabus, GPT chose what to include, how to connect ideas and how deep to go.</p>
+<p style="--ink:#007461"><strong>Hybrid</strong> We merged discoveries from both approaches and kept track of where each idea and link came from.</p>
+</div>
+</section>
+<div class="cards" id="cards"></div>
+<p class="note">Larger dots have more connections. A dark ring marks your selection. Choose “Highlight differences” to dim names found in all three graphs. Names match exactly across views.</p>
 <section class="detail">
 <div class="title"><div><small>Selected entity</small><h2 id="name"></h2></div><select aria-label="Filter by graph" id="mode"><option value="all">All relationships</option><option value="different">Differences only</option><option value="guided">Guided</option><option value="open">Open-ended</option><option value="combined">Hybrid</option></select></div>
 <p class="note">Each row groups links with the same direction, wording and qualification. Select the other entity to follow a link.</p><div id="rows"></div></section>
