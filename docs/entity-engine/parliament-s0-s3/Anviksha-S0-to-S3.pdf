@@ -1,0 +1,950 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /Outlines 5 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R] /Count 12 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Outlines /First 30 0 R /Last 41 0 R /Count 12 >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4540 >>
+stream
+0.98 0.988 0.984 rg 0 0 612 792 re f
+0.0 0.431 0.392 rg 36 753 12 12 re f
+0.98 0.988 0.984 rg 40 757 4 4 re f
+BT /F2 10 Tf 0.0 0.431 0.392 rg 1 0 0 1 55.00 755.00 Tm (ANVIKSHA   /   PARLIAMENT PILOT) Tj ET
+BT /F2 10 Tf 0.263 0.369 0.427 rg 1 0 0 1 417.08 755.00 Tm (S0 TO S3   /   NITIN & SHASHANK) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 740 m 576 740 l S
+BT /F2 26 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 701.00 Tm (How much should Anviksha remember?) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 673.00 Tm (We want UPSC students to recall more relevant points under exam pressure. We used the) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 655.00 Tm (President’s legislative powers to test what a tutor needs to know.) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 51 m 576 51 l S
+BT /F1 9.2 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 33.00 Tm (Anviksha   /   First research pilot   /   For discussion) Tj ET
+BT /F2 9.5 Tf 0.0 0.431 0.392 rg 1 0 0 1 536.38 32.00 Tm (01   /   12) Tj ET
+0.075 0.184 0.255 rg 36 531 540 95 re f
+BT /F2 9.3 Tf 0.561 0.89 0.784 rg 1 0 0 1 50.00 605.00 Tm (THE QUESTION BEHIND THE EXPERIMENT) Tj ET
+BT /F1 12.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 50.00 583.00 Tm (If GPT can already read a source and reason about it, which facts and connections are worth) Tj ET
+BT /F1 12.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 50.00 566.00 Tm (storing in a shared knowledge graph?) Tj ET
+BT /F2 16 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 496.00 Tm (A student remembers part of an answer) Tj ET
+BT /F1 12.3 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 471.00 Tm (Imagine the student writes “Bihar, repeated ordinances, bypassing the House.” They remember) Tj ET
+BT /F1 12.3 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 453.30 Tm (the argument but mix up the case name. A good tutor should recognise the argument, correct the) Tj ET
+BT /F1 12.3 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 435.60 Tm (name and prompt the next step.) Tj ET
+0.075 0.184 0.255 rg 36.0 347 120.0 56 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 60.53 377.90 Tm (Start with the) Tj ET
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 53.06 364.70 Tm (student’s words) Tj ET
+0.882 0.953 0.925 rg 176.0 347 120.0 56 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 197.72 377.90 Tm (Recognise the) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 194.92 364.70 Tm (valid reasoning) Tj ET
+0.0 0.431 0.392 RG 1.6 w 159.0 375.0 m 173.0 375.0 l S
+0.0 0.431 0.392 RG 1.6 w 173.0 375.0 m 167.94859414902638 371.7622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 173.0 375.0 m 167.94859414902638 378.2377922924038 l S
+0.882 0.953 0.925 rg 316.0 347 120.0 56 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 336.17 377.90 Tm (Ask one useful) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 352.66 364.70 Tm (question) Tj ET
+0.0 0.431 0.392 RG 1.6 w 299.0 375.0 m 313.0 375.0 l S
+0.0 0.431 0.392 RG 1.6 w 313.0 375.0 m 307.9485941490264 371.7622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 313.0 375.0 m 307.9485941490264 378.2377922924038 l S
+0.0 0.431 0.392 rg 456.0 347 120.0 56 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 475.86 377.90 Tm (Let the student) Tj ET
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 492.66 364.70 Tm (try again) Tj ET
+0.0 0.431 0.392 RG 1.6 w 439.0 375.0 m 453.0 375.0 l S
+0.0 0.431 0.392 RG 1.6 w 453.0 375.0 m 447.9485941490264 371.7622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 453.0 375.0 m 447.9485941490264 378.2377922924038 l S
+BT /F2 16 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 307.00 Tm (What we tested) Tj ET
+BT /F1 12.3 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 282.00 Tm (We built three versions of the same topic, adding one source category at a time. Then we tried) Tj ET
+BT /F1 12.3 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 264.30 Tm (three ways to give feedback on the same sample brainstorms.) Tj ET
+0.882 0.953 0.925 rg 36 127 540 102 re f
+BT /F2 9.3 Tf 0.0 0.431 0.392 rg 1 0 0 1 50.00 208.00 Tm (OUR RECOMMENDATION) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 186.00 Tm (Start with relevant source passages and the student’s practice history. Keep a small shared) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 169.00 Tm (graph for distinctions that repeatedly change the feedback. We still need to test whether) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 152.00 Tm (students recall more on a new question.) Tj ET
+BT /F2 9.3 Tf 0.0 0.431 0.392 rg 1 0 0 1 36.00 93.00 Tm (READING GUIDE) Tj ET
+BT /F2 11 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 72.00 Tm (Pages 2–3    Setup and S0         4–6    S1         7    S2         8–10    S3         11–12    Results and decision) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 6015 >>
+stream
+0.98 0.988 0.984 rg 0 0 612 792 re f
+0.0 0.431 0.392 rg 36 753 12 12 re f
+0.98 0.988 0.984 rg 40 757 4 4 re f
+BT /F2 10 Tf 0.0 0.431 0.392 rg 1 0 0 1 55.00 755.00 Tm (ANVIKSHA   /   PARLIAMENT PILOT) Tj ET
+BT /F2 10 Tf 0.263 0.369 0.427 rg 1 0 0 1 469.87 755.00 Tm (EXPERIMENT DESIGN) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 740 m 576 740 l S
+BT /F2 26 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 701.00 Tm (What is a knowledge graph?) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 673.00 Tm (An entity is something a student might recall. A relationship explains how two entities) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 655.00 Tm (connect. A reasoning path links several ideas into an argument.) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 51 m 576 51 l S
+BT /F1 9.2 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 33.00 Tm (Illustrative concept map   /   The graph on this page is a teaching sketch.) Tj ET
+BT /F2 9.5 Tf 0.0 0.431 0.392 rg 1 0 0 1 536.38 32.00 Tm (02   /   12) Tj ET
+BT /F2 9.3 Tf 0.0 0.431 0.392 rg 1 0 0 1 36.00 627.00 Tm (ONE SMALL PART OF THE TOPIC) Tj ET
+0.075 0.184 0.255 rg 183 575 246 35 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 277.37 588.80 Tm (Parliament) Tj ET
+0.0 0.431 0.392 RG 1.6 w 306 575 m 306 559 l S
+0.0 0.431 0.392 RG 1.6 w 306 559 m 302.7622077075962 564.0514058509737 l S
+0.0 0.431 0.392 RG 1.6 w 306 559 m 309.2377922924038 564.0514058509737 l S
+0.0 0.431 0.392 rg 183 522 246 35 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 226.01 535.80 Tm (President’s legislative powers) Tj ET
+0.0 0.431 0.392 RG 1.6 w 306 522 m 306 506 l S
+0.0 0.431 0.392 RG 1.6 w 306 506 m 302.7622077075962 511.0514058509736 l S
+0.0 0.431 0.392 RG 1.6 w 306 506 m 309.2377922924038 511.0514058509736 l S
+0.075 0.184 0.255 rg 182 468 248 36 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 238.78 482.30 Tm (Ordinance-making power) Tj ET
+0.0 0.431 0.392 RG 1.2 w 306 468 m 306 455 l S
+0.0 0.431 0.392 RG 1.2 w 120 455 m 492 455 l S
+0.0 0.431 0.392 RG 1.6 w 120 455 m 120 441 l S
+0.0 0.431 0.392 RG 1.6 w 120 441 m 116.76220770759619 446.0514058509736 l S
+0.0 0.431 0.392 RG 1.6 w 120 441 m 123.23779229240381 446.0514058509736 l S
+0.882 0.953 0.925 rg 36 392 168 47 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 91.68 418.40 Tm (Article 123) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 79.24 405.20 Tm (What allows it?) Tj ET
+0.0 0.431 0.392 RG 1.6 w 306 455 m 306 441 l S
+0.0 0.431 0.392 RG 1.6 w 306 441 m 302.7622077075962 446.0514058509736 l S
+0.0 0.431 0.392 RG 1.6 w 306 441 m 309.2377922924038 446.0514058509736 l S
+0.918 0.945 0.969 rg 222 392 168 47 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 266.16 418.40 Tm (Judicial review) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 245.63 405.20 Tm (What can be checked?) Tj ET
+0.0 0.431 0.392 RG 1.6 w 492 455 m 492 441 l S
+0.0 0.431 0.392 RG 1.6 w 492 441 m 488.7622077075962 446.0514058509736 l S
+0.0 0.431 0.392 RG 1.6 w 492 441 m 495.2377922924038 446.0514058509736 l S
+0.882 0.953 0.925 rg 408 392 168 47 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 450.92 418.40 Tm (Repeated issue) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 436.93 405.20 Tm (What can go wrong?) Tj ET
+0.0 0.431 0.392 RG 1.6 w 492 392 m 492 376 l S
+0.0 0.431 0.392 RG 1.6 w 492 376 m 488.7622077075962 381.0514058509736 l S
+0.0 0.431 0.392 RG 1.6 w 492 376 m 495.2377922924038 381.0514058509736 l S
+1.0 0.941 0.855 rg 408 339 168 35 re f
+BT /F2 11.2 Tf 0.557 0.286 0.098 rg 1 0 0 1 456.53 352.80 Tm (D.C. Wadhwa) Tj ET
+BT /F1 11.5 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 359.00 Tm (D.C. Wadhwa concerned State ordinances. It helps explain) Tj ET
+BT /F1 11.5 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 343.00 Tm (the risk of bypassing legislative scrutiny.) Tj ET
+BT /F2 16 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 297.00 Tm (We added one kind of material at a time) Tj ET
+0.075 0.184 0.255 rg 36.0 202 120.0 73 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 89.15 241.40 Tm (S0) Tj ET
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 55.07 228.20 Tm (Syllabus + GPT) Tj ET
+0.882 0.953 0.925 rg 176.0 202 120.0 73 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 229.15 248.00 Tm (S1) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 196.17 234.80 Tm (Past questions) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 199.59 221.60 Tm (and solutions) Tj ET
+0.0 0.431 0.392 RG 1.6 w 159.0 238.5 m 173.0 238.5 l S
+0.0 0.431 0.392 RG 1.6 w 173.0 238.5 m 167.94859414902638 235.2622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 173.0 238.5 m 167.94859414902638 241.7377922924038 l S
+0.882 0.953 0.925 rg 316.0 202 120.0 73 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 369.15 248.00 Tm (S2) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 338.97 234.80 Tm (Coaching and) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 335.55 221.60 Tm (topper material) Tj ET
+0.0 0.431 0.392 RG 1.6 w 299.0 238.5 m 313.0 238.5 l S
+0.0 0.431 0.392 RG 1.6 w 313.0 238.5 m 307.9485941490264 235.2622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 313.0 238.5 m 307.9485941490264 241.7377922924038 l S
+0.0 0.431 0.392 rg 456.0 202 120.0 73 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 509.15 248.00 Tm (S3) Tj ET
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 466.53 234.80 Tm (Constitution, rules) Tj ET
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 476.17 221.60 Tm (and judgments) Tj ET
+0.0 0.431 0.392 RG 1.6 w 439.0 238.5 m 453.0 238.5 l S
+0.0 0.431 0.392 RG 1.6 w 453.0 238.5 m 447.9485941490264 235.2622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 453.0 238.5 m 447.9485941490264 241.7377922924038 l S
+0.918 0.945 0.969 rg 36 73 540 102 re f
+BT /F2 9.3 Tf 0.263 0.369 0.427 rg 1 0 0 1 50.00 154.00 Tm (TWO DIFFERENT QUESTIONS) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 132.00 Tm (S0 to S3 tested how to build shared knowledge. The final demonstration tested what) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 115.00 Tm (happened when GPT received different amounts of that knowledge. Every version saw the) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 98.00 Tm (same short learner profile.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 4640 >>
+stream
+0.98 0.988 0.984 rg 0 0 612 792 re f
+0.0 0.431 0.392 rg 36 753 12 12 re f
+0.98 0.988 0.984 rg 40 757 4 4 re f
+BT /F2 10 Tf 0.0 0.431 0.392 rg 1 0 0 1 55.00 755.00 Tm (ANVIKSHA   /   PARLIAMENT PILOT) Tj ET
+BT /F2 10 Tf 0.263 0.369 0.427 rg 1 0 0 1 459.86 755.00 Tm (S0   /   STARTING POINT) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 740 m 576 740 l S
+BT /F2 26 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 701.00 Tm (What does GPT already know?) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 673.00 Tm (We gave six independent sessions the same syllabus excerpt and topic. We kept our earlier) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 655.00 Tm (manual graph hidden so it could not steer the results.) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 51 m 576 51 l S
+BT /F1 9.2 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 33.00 Tm (S0   /   Six independent extractions   /   Counts refer to distinct ideas after matching equivalent wording.) Tj ET
+BT /F2 9.5 Tf 0.0 0.431 0.392 rg 1 0 0 1 536.38 32.00 Tm (03   /   12) Tj ET
+0.075 0.184 0.255 rg 36 600 540 28 re f
+BT /F2 10.4 Tf 1.0 1.0 1.0 rg 1 0 0 1 46.00 610.46 Tm (Graph) Tj ET
+BT /F2 10.4 Tf 1.0 1.0 1.0 rg 1 0 0 1 181.00 610.46 Tm (How we built it) Tj ET
+BT /F2 10.4 Tf 1.0 1.0 1.0 rg 1 0 0 1 425.00 610.46 Tm (Entities) Tj ET
+BT /F2 10.4 Tf 1.0 1.0 1.0 rg 1 0 0 1 505.00 610.46 Tm (Links) Tj ET
+1.0 1.0 1.0 rg 36 559.2 540 40.8 re f
+BT /F2 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 46.00 575.72 Tm (Guided) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 181.00 582.92 Tm (Three runs used suggested categories and) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 181.00 568.52 Tm (prompts to explore further.) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 425.00 575.72 Tm (127) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 505.00 575.72 Tm (213) Tj ET
+0.918 0.945 0.969 rg 36 518.4000000000001 540 40.8 re f
+BT /F2 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 46.00 534.92 Tm (Open-ended) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 181.00 542.12 Tm (Three runs chose their own structure and) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 181.00 527.72 Tm (depth.) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 425.00 534.92 Tm (154) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 505.00 534.92 Tm (230) Tj ET
+1.0 1.0 1.0 rg 36 477.59999999999997 540 40.8 re f
+BT /F2 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 46.00 494.12 Tm (Combined) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 181.00 501.32 Tm (We merged the two sets of discoveries and) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 181.00 486.92 Tm (kept their origins.) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 425.00 494.12 Tm (161) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 505.00 494.12 Tm (281) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 477.59999999999997 m 576 477.59999999999997 l S
+BT /F2 16 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 424.00 Tm (How often did all six agree?) Tj ET
+BT /F2 11.8 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 390.00 Tm (Entities in every run) Tj ET
+0.918 0.945 0.969 rg 252 388 254 13 re f
+0.0 0.431 0.392 rg 252 388 141.98757763975155 13 re f
+BT /F2 11.7 Tf 0.0 0.431 0.392 rg 1 0 0 1 533.72 390.00 Tm (90 / 161) Tj ET
+BT /F2 11.8 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 357.00 Tm (Links in every run) Tj ET
+0.918 0.945 0.969 rg 252 355 254 13 re f
+0.459 0.596 0.675 rg 252 355 86.77580071174377 13 re f
+BT /F2 11.7 Tf 0.075 0.184 0.255 rg 1 0 0 1 533.72 357.00 Tm (96 / 281) Tj ET
+BT /F1 11.7 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 325.00 Tm (Only 56% of entities and 34% of links appeared in every run. Open-ended runs found 34 concepts the) Tj ET
+BT /F1 11.7 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 308.50 Tm (guided runs missed. Guided runs contributed seven unique concepts of their own.) Tj ET
+0.882 0.953 0.925 rg 36 155 540 105 re f
+BT /F2 9.3 Tf 0.0 0.431 0.392 rg 1 0 0 1 50.00 239.00 Tm (EXAMPLE  /  MONEY BILL) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 217.00 Tm (All six knew the 14-day window for Rajya Sabha. Only the guided runs explicitly covered what) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 200.00 Tm (happens if it never returns the bill. A tutor can ask, “What happens if Rajya Sabha says) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 183.00 Tm (nothing?”) Tj ET
+BT /F2 16 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 120.00 Tm (Decision) Tj ET
+BT /F1 11.6 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 95.00 Tm (Use both approaches to find gaps. Save reliable links when missing one could change the student’s) Tj ET
+BT /F1 11.6 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 79.00 Tm (feedback. Frequency alone cannot establish accuracy.) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 6257 >>
+stream
+0.98 0.988 0.984 rg 0 0 612 792 re f
+0.0 0.431 0.392 rg 36 753 12 12 re f
+0.98 0.988 0.984 rg 40 757 4 4 re f
+BT /F2 10 Tf 0.0 0.431 0.392 rg 1 0 0 1 55.00 755.00 Tm (ANVIKSHA   /   PARLIAMENT PILOT) Tj ET
+BT /F2 10 Tf 0.263 0.369 0.427 rg 1 0 0 1 399.83 755.00 Tm (S1.1 AND S1.2   /   PAST QUESTIONS) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 740 m 576 740 l S
+BT /F2 26 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 701.00 Tm (What does UPSC expect students to do?) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 673.00 Tm (Previous year questions \(PYQs\) helped us see which facts students need to connect. We) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 655.00 Tm (screened 1,146 records from GS1–GS4 and Essay, then reviewed selected questions.) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 51 m 576 51 l S
+BT /F1 9.2 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 33.00 Tm (S1   /   Direct pilot, matched controls and indirect-question review   /   The screening was exploratory.) Tj ET
+BT /F2 9.5 Tf 0.0 0.431 0.392 rg 1 0 0 1 536.38 32.00 Tm (04   /   12) Tj ET
+BT /F2 16 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 618.00 Tm (S1.1   Direct questions) Tj ET
+BT /F1 12.3 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 593.00 Tm (We used the 2015 question on ordinances, the 2017 question on joint sittings and the 2022) Tj ET
+BT /F1 12.3 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 575.30 Tm (question on the Governor’s ordinance power. We also asked GPT to find gaps without giving it a) Tj ET
+BT /F1 12.3 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 557.60 Tm (question.) Tj ET
+0.075 0.184 0.255 rg 36.0 461 120.0 65 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 48.08 496.40 Tm (Repeated issue of) Tj ET
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 61.15 483.20 Tm (an ordinance) Tj ET
+0.882 0.953 0.925 rg 176.0 461 120.0 65 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 192.75 496.40 Tm (Potential loss of) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 195.55 483.20 Tm (House scrutiny) Tj ET
+0.0 0.431 0.392 RG 1.6 w 159.0 493.5 m 173.0 493.5 l S
+0.0 0.431 0.392 RG 1.6 w 173.0 493.5 m 167.94859414902638 490.2622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 173.0 493.5 m 167.94859414902638 496.7377922924038 l S
+0.882 0.953 0.925 rg 316.0 461 120.0 65 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 329.00 496.40 Tm (Weaker executive) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 338.35 483.20 Tm (accountability) Tj ET
+0.0 0.431 0.392 RG 1.6 w 299.0 493.5 m 313.0 493.5 l S
+0.0 0.431 0.392 RG 1.6 w 313.0 493.5 m 307.9485941490264 490.2622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 313.0 493.5 m 307.9485941490264 496.7377922924038 l S
+0.0 0.431 0.392 rg 456.0 461 120.0 65 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 497.33 503.00 Tm (Risk to) Tj ET
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 479.28 489.80 Tm (parliamentary) Tj ET
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 486.43 476.60 Tm (democracy) Tj ET
+0.0 0.431 0.392 RG 1.6 w 439.0 493.5 m 453.0 493.5 l S
+0.0 0.431 0.392 RG 1.6 w 453.0 493.5 m 447.9485941490264 490.2622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 453.0 493.5 m 447.9485941490264 496.7377922924038 l S
+BT /F1 11.8 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 435.00 Tm (For the combined graph, both exercises proposed four new entities and eleven links. The two lists had) Tj ET
+BT /F1 11.8 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 418.20 Tm (no matching additions. The exam questions changed where GPT looked, even when the counts looked) Tj ET
+BT /F1 11.8 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 401.40 Tm (identical.) Tj ET
+BT /F2 16 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 353.00 Tm (S1.2   Indirect questions) Tj ET
+BT /F1 12 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 328.00 Tm (A question about safeguards for disadvantaged groups can reveal a useful reporting route even when) Tj ET
+BT /F1 12 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 311.00 Tm (the question never mentions the President.) Tj ET
+0.075 0.184 0.255 rg 36.0 212 120.0 74 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 62.39 258.50 Tm (Commission) Tj ET
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 68.31 245.30 Tm (reports on) Tj ET
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 66.12 232.10 Tm (safeguards) Tj ET
+0.882 0.953 0.925 rg 176.0 212 120.0 74 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 185.27 258.50 Tm (President arranges) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 194.00 245.30 Tm (for the report to) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 185.59 232.10 Tm (reach both Houses) Tj ET
+0.0 0.431 0.392 RG 1.6 w 159.0 249.0 m 173.0 249.0 l S
+0.0 0.431 0.392 RG 1.6 w 173.0 249.0 m 167.94859414902638 245.7622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 173.0 249.0 m 167.94859414902638 252.2377922924038 l S
+0.882 0.953 0.925 rg 316.0 212 120.0 74 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 343.02 265.10 Tm (Government) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 353.59 251.90 Tm (explains) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 336.17 238.70 Tm (action taken or) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 350.49 225.50 Tm (proposed) Tj ET
+0.0 0.431 0.392 RG 1.6 w 299.0 249.0 m 313.0 249.0 l S
+0.0 0.431 0.392 RG 1.6 w 313.0 249.0 m 307.9485941490264 245.7622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 313.0 249.0 m 307.9485941490264 252.2377922924038 l S
+0.0 0.431 0.392 rg 456.0 212 120.0 74 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 471.49 258.50 Tm (Parliament has a) Tj ET
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 465.89 245.30 Tm (chance to examine) Tj ET
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 481.15 232.10 Tm (the response) Tj ET
+0.0 0.431 0.392 RG 1.6 w 439.0 249.0 m 453.0 249.0 l S
+0.0 0.431 0.392 RG 1.6 w 453.0 249.0 m 447.9485941490264 245.7622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 453.0 249.0 m 447.9485941490264 252.2377922924038 l S
+0.882 0.953 0.925 rg 36 75 540 108 re f
+BT /F2 9.3 Tf 0.0 0.431 0.392 rg 1 0 0 1 50.00 162.00 Tm (DECISION  /  SEPARATE TWO KINDS OF RELEVANCE) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 140.00 Tm (A connection may belong in the graph and still be optional in a particular answer. If the) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 123.00 Tm (question is about enforcement, the reporting route alone cannot show that anyone received a) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 106.00 Tm (remedy.) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 4603 >>
+stream
+0.98 0.988 0.984 rg 0 0 612 792 re f
+0.0 0.431 0.392 rg 36 753 12 12 re f
+0.98 0.988 0.984 rg 40 757 4 4 re f
+BT /F2 10 Tf 0.0 0.431 0.392 rg 1 0 0 1 55.00 755.00 Tm (ANVIKSHA   /   PARLIAMENT PILOT) Tj ET
+BT /F2 10 Tf 0.263 0.369 0.427 rg 1 0 0 1 426.51 755.00 Tm (S1.3 AND S1.4   /   RELEVANCE) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 740 m 576 740 l S
+BT /F2 26 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 701.00 Tm (When should the tutor leave a fact out?) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 673.00 Tm (We looked beyond GS2 to see when a connection across papers improves the student’s) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 655.00 Tm (argument and when it distracts from the question.) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 51 m 576 51 l S
+BT /F1 9.2 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 33.00 Tm (S1.3–S1.4   /   Six interdisciplinary review cards and five approved solution comparisons.) Tj ET
+BT /F2 9.5 Tf 0.0 0.431 0.392 rg 1 0 0 1 536.38 32.00 Tm (05   /   12) Tj ET
+BT /F2 16 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 619.00 Tm (S1.3   A poet in Parliament) Tj ET
+0.075 0.184 0.255 rg 36.0 538 120.0 61 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 64.25 571.40 Tm (Presidential) Tj ET
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 65.82 558.20 Tm (nomination) Tj ET
+0.882 0.953 0.925 rg 176.0 538 120.0 61 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 200.83 564.80 Tm (Javed Akhtar) Tj ET
+0.0 0.431 0.392 RG 1.6 w 159.0 568.5 m 173.0 568.5 l S
+0.0 0.431 0.392 RG 1.6 w 173.0 568.5 m 167.94859414902638 565.2622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 173.0 568.5 m 167.94859414902638 571.7377922924038 l S
+0.882 0.953 0.925 rg 316.0 538 120.0 61 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 337.10 571.40 Tm (A poet serving) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 338.65 558.20 Tm (as a legislator) Tj ET
+0.0 0.431 0.392 RG 1.6 w 299.0 568.5 m 313.0 568.5 l S
+0.0 0.431 0.392 RG 1.6 w 313.0 568.5 m 307.9485941490264 565.2622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 313.0 568.5 m 307.9485941490264 571.7377922924038 l S
+0.0 0.431 0.392 rg 456.0 538 120.0 61 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 473.36 571.40 Tm (Essay on poets’) Tj ET
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 491.42 558.20 Tm (influence) Tj ET
+0.0 0.431 0.392 RG 1.6 w 439.0 568.5 m 453.0 568.5 l S
+0.0 0.431 0.392 RG 1.6 w 453.0 568.5 m 447.9485941490264 565.2622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 453.0 568.5 m 447.9485941490264 571.7377922924038 l S
+BT /F1 12.3 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 512.00 Tm (Store the historical example. Let GPT decide whether the contrast between formal lawmaking and) Tj ET
+BT /F1 12.3 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 494.30 Tm (a poet’s wider influence fits the essay the student is writing.) Tj ET
+1.0 0.941 0.855 rg 36 352 540 103 re f
+BT /F2 9.3 Tf 0.557 0.286 0.098 rg 1 0 0 1 50.00 434.00 Tm (A CONNECTION WE SET ASIDE) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 412.00 Tm (All three graphs suggested commission reports for a question on affirmative action. None) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 395.00 Tm (showed how a failure to follow up caused exclusion. A better hint asks, “What stopped) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 378.00 Tm (someone from receiving the benefit?”) Tj ET
+BT /F2 16 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 314.00 Tm (S1.4   What did five approved solutions add?) Tj ET
+BT /F1 12.3 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 289.00 Tm (We compared feedback on the same brainstorms with and without each solution. The checklist) Tj ET
+BT /F1 12.3 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 271.30 Tm (totals were unchanged in all five comparisons. Some examples and hints nevertheless became) Tj ET
+BT /F1 12.3 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 253.60 Tm (more specific.) Tj ET
+BT /F1 12.3 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 220.00 Tm (For instance, President K.R. Narayanan returned Cabinet advice concerning Uttar Pradesh in) Tj ET
+BT /F1 12.3 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 202.30 Tm (1997. This can illustrate reconsideration. A student can still give a strong answer without naming) Tj ET
+BT /F1 12.3 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 184.60 Tm (him.) Tj ET
+0.882 0.953 0.925 rg 36 71 540 87 re f
+BT /F2 9.3 Tf 0.0 0.431 0.392 rg 1 0 0 1 50.00 137.00 Tm (DECISION) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 115.00 Tm (Develop the student’s own argument first. Keep examples available for enrichment and avoid) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 98.00 Tm (treating a model answer as a marking checklist.) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 4277 >>
+stream
+0.98 0.988 0.984 rg 0 0 612 792 re f
+0.0 0.431 0.392 rg 36 753 12 12 re f
+0.98 0.988 0.984 rg 40 757 4 4 re f
+BT /F2 10 Tf 0.0 0.431 0.392 rg 1 0 0 1 55.00 755.00 Tm (ANVIKSHA   /   PARLIAMENT PILOT) Tj ET
+BT /F2 10 Tf 0.263 0.369 0.427 rg 1 0 0 1 441.52 755.00 Tm (S1   /   VERIFICATION PILOT) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 740 m 576 740 l S
+BT /F2 26 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 701.00 Tm (Could a correct fact produce a bad hint?) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 673.00 Tm (We tested 32 claims across eight categories, including deliberately altered examples. Two) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 655.00 Tm (independent AI assessments per claim gave us 64 assessments.) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 51 m 576 51 l S
+BT /F1 9.2 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 33.00 Tm (Verification pilot   /   Blind review of 10 claims   /   The ambiguity example came from a separate controlled case.) Tj ET
+BT /F2 9.5 Tf 0.0 0.431 0.392 rg 1 0 0 1 536.38 32.00 Tm (06   /   12) Tj ET
+0.918 0.945 0.969 rg 36 528 540 105 re f
+BT /F2 9.3 Tf 0.263 0.369 0.427 rg 1 0 0 1 50.00 612.00 Tm (WHAT NITIN REVIEWED) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 590.00 Tm (Six reviews helped establish the reference answers. In a separate blind audit, both AI) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 573.00 Tm (reviewers agreed with Nitin on all ten claims. This small sample cannot establish accuracy) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 556.00 Tm (across the graph.) Tj ET
+BT /F2 16 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 489.00 Tm (An example of a misleading connection) Tj ET
+BT /F1 12.3 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 465.00 Tm (If one House rejects a bill, must the President wait another six months before giving notice of a) Tj ET
+BT /F1 12.3 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 447.30 Tm (joint sitting? An unclear arrow can make these two conditions look cumulative.) Tj ET
+BT /F2 9.3 Tf 0.0 0.431 0.392 rg 1 0 0 1 36.00 395.00 Tm (ARTICLE 108   /   ALTERNATIVE GROUNDS FOR AN ELIGIBLE BILL) Tj ET
+0.882 0.953 0.925 rg 36 325 273 52 re f
+BT /F2 10.7 Tf 0.075 0.184 0.255 rg 1 0 0 1 92.82 347.47 Tm (The other House rejects the bill) Tj ET
+0.0 0.431 0.392 RG 1.2 w 309 351 m 332 351 l S
+0.0 0.431 0.392 RG 1.2 w 332 351 m 332 290 l S
+0.918 0.945 0.969 rg 36 264 273 52 re f
+BT /F2 10.7 Tf 0.075 0.184 0.255 rg 1 0 0 1 59.22 286.47 Tm (The Houses finally disagree on amendments) Tj ET
+0.0 0.431 0.392 RG 1.2 w 309 290 m 332 290 l S
+0.0 0.431 0.392 RG 1.2 w 332 290 m 332 290 l S
+0.882 0.953 0.925 rg 36 203 273 52 re f
+BT /F2 10.7 Tf 0.075 0.184 0.255 rg 1 0 0 1 52.39 231.82 Tm (More than six months pass without passage by) Tj ET
+BT /F2 10.7 Tf 0.075 0.184 0.255 rg 1 0 0 1 73.80 219.12 Tm (the other House, counting eligible time) Tj ET
+0.0 0.431 0.392 RG 1.2 w 309 229 m 332 229 l S
+0.0 0.431 0.392 RG 1.2 w 332 229 m 332 290 l S
+0.0 0.431 0.392 rg 343 269 44 42 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 356.60 286.30 Tm (OR) Tj ET
+0.0 0.431 0.392 RG 1.6 w 332 290 m 342 290 l S
+0.0 0.431 0.392 RG 1.6 w 342 290 m 336.9485941490264 286.7622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 342 290 m 336.9485941490264 293.2377922924038 l S
+0.0 0.431 0.392 RG 1.6 w 387 290 m 409 290 l S
+0.0 0.431 0.392 RG 1.6 w 409 290 m 403.9485941490264 286.7622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 409 290 m 403.9485941490264 293.2377922924038 l S
+0.075 0.184 0.255 rg 411 248 165 84 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 438.42 299.50 Tm (President may notify) Tj ET
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 442.16 286.30 Tm (the intention to call) Tj ET
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 458.65 273.10 Tm (a joint sitting) Tj ET
+BT /F1 11.8 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 180.00 Tm (A rejection can be enough on its own. The six-month delay is another route. Further conditions still) Tj ET
+BT /F1 11.8 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 163.50 Tm (govern whether a joint sitting takes place.) Tj ET
+0.882 0.953 0.925 rg 36 68 540 66 re f
+BT /F2 9.3 Tf 0.0 0.431 0.392 rg 1 0 0 1 50.00 113.00 Tm (DECISION) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 91.00 Tm (Store alternatives, exceptions and triggers explicitly when they change the answer.) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 19 0 R >>
+endobj
+19 0 obj
+<< /Length 4692 >>
+stream
+0.98 0.988 0.984 rg 0 0 612 792 re f
+0.0 0.431 0.392 rg 36 753 12 12 re f
+0.98 0.988 0.984 rg 40 757 4 4 re f
+BT /F2 10 Tf 0.0 0.431 0.392 rg 1 0 0 1 55.00 755.00 Tm (ANVIKSHA   /   PARLIAMENT PILOT) Tj ET
+BT /F2 10 Tf 0.263 0.369 0.427 rg 1 0 0 1 367.09 755.00 Tm (S2   /   COACHING AND TOPPER MATERIAL) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 740 m 576 740 l S
+BT /F2 26 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 701.00 Tm (Update the graph or rebuild it?) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 673.00 Tm (We added a selected Legislature excerpt from Atish Mathur’s notes. Then we compared) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 655.00 Tm (updating each existing graph with two fresh extractions using the available material.) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 51 m 576 51 l S
+BT /F1 9.2 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 33.00 Tm (S2   /   34 selected checks   /   Separate Public Accounts Committee examples used a synthetic brainstorm.) Tj ET
+BT /F2 9.5 Tf 0.0 0.431 0.392 rg 1 0 0 1 536.38 32.00 Tm (07   /   12) Tj ET
+0.075 0.184 0.255 rg 36 588 262 40 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 87.79 604.30 Tm (Existing graph + new material) Tj ET
+0.075 0.184 0.255 rg 314 588 262 40 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 365.64 604.30 Tm (All available material together) Tj ET
+0.0 0.431 0.392 RG 1.6 w 167 588 m 167 572 l S
+0.0 0.431 0.392 RG 1.6 w 167 572 m 163.7622077075962 577.0514058509737 l S
+0.0 0.431 0.392 RG 1.6 w 167 572 m 170.2377922924038 577.0514058509737 l S
+0.0 0.431 0.392 RG 1.6 w 445 588 m 445 572 l S
+0.0 0.431 0.392 RG 1.6 w 445 572 m 441.7622077075962 577.0514058509737 l S
+0.0 0.431 0.392 RG 1.6 w 445 572 m 448.2377922924038 577.0514058509737 l S
+0.882 0.953 0.925 rg 36 533 262 37 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 95.43 547.80 Tm (Update the reviewed graph) Tj ET
+0.918 0.945 0.969 rg 314 533 262 37 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 383.69 547.80 Tm (Generate a fresh graph) Tj ET
+0.075 0.184 0.255 rg 36 485 540 28 re f
+BT /F2 10.4 Tf 1.0 1.0 1.0 rg 1 0 0 1 46.00 495.46 Tm (Complete matches) Tj ET
+BT /F2 10.4 Tf 1.0 1.0 1.0 rg 1 0 0 1 241.00 495.46 Tm (Updated graph) Tj ET
+BT /F2 10.4 Tf 1.0 1.0 1.0 rg 1 0 0 1 413.00 495.46 Tm (Fresh graph) Tj ET
+1.0 1.0 1.0 rg 36 455 540 30 re f
+BT /F2 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 46.00 466.12 Tm (Guided) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 241.00 466.12 Tm (28 of 34) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 413.00 466.12 Tm (24 of 34) Tj ET
+0.918 0.945 0.969 rg 36 425 540 30 re f
+BT /F2 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 46.00 436.12 Tm (Open-ended) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 241.00 436.12 Tm (30 of 34) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 413.00 436.12 Tm (23 of 34) Tj ET
+1.0 1.0 1.0 rg 36 395 540 30 re f
+BT /F2 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 46.00 406.12 Tm (Combined) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 241.00 406.12 Tm (29 of 34) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 413.00 406.12 Tm (No fresh merge tested) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 395 m 576 395 l S
+BT /F1 11.8 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 359.00 Tm (Each fresh run found all nine familiar ideas but only three of nine earlier links in full. Both found a) Tj ET
+BT /F1 11.8 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 342.50 Tm (missed rule too. After the President notifies the intention to call a joint sitting, neither House may) Tj ET
+BT /F1 11.8 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 326.00 Tm (proceed separately on the bill.) Tj ET
+BT /F2 16 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 283.00 Tm (What did topper answers contribute?) Tj ET
+BT /F1 11.8 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 258.00 Tm (A student connects the Public Accounts Committee \(PAC\) to a CAG audit and a spending irregularity.) Tj ET
+BT /F1 11.8 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 241.50 Tm (A useful hint asks, “Did the amount or purpose differ from what Parliament approved?”) Tj ET
+BT /F1 11.8 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 201.00 Tm (Adding Abhishek Singh’s notes left both versions at 13 of 15 checks. In a separate test, a Handbook) Tj ET
+BT /F1 11.8 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 184.50 Tm (outline prompted a concrete spending check in three of three replies, up from one of three.) Tj ET
+0.882 0.953 0.925 rg 36 67 540 75 re f
+BT /F2 9.3 Tf 0.0 0.431 0.392 rg 1 0 0 1 50.00 121.00 Tm (DECISION) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 99.00 Tm (Update the graph incrementally. Occasionally start fresh to find gaps. Keep answer-writing) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 82.00 Tm (outlines separate from verified facts.) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 21 0 R >>
+endobj
+21 0 obj
+<< /Length 4687 >>
+stream
+0.98 0.988 0.984 rg 0 0 612 792 re f
+0.0 0.431 0.392 rg 36 753 12 12 re f
+0.98 0.988 0.984 rg 40 757 4 4 re f
+BT /F2 10 Tf 0.0 0.431 0.392 rg 1 0 0 1 55.00 755.00 Tm (ANVIKSHA   /   PARLIAMENT PILOT) Tj ET
+BT /F2 10 Tf 0.263 0.369 0.427 rg 1 0 0 1 460.97 755.00 Tm (S3.1   /   CONSTITUTION) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 740 m 576 740 l S
+BT /F2 26 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 701.00 Tm (Does the way we read a source matter?) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 673.00 Tm (We examined 55 constitutional provisions. We tried a general prompt, a seven-question) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 655.00 Tm (prompt and smaller batches of connected articles.) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 51 m 576 51 l S
+BT /F1 9.2 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 33.00 Tm (S3.1   /   Twelve selected checks per graph   /   36 comparisons in total. These are coverage counts.) Tj ET
+BT /F2 9.5 Tf 0.0 0.431 0.392 rg 1 0 0 1 536.38 32.00 Tm (08   /   12) Tj ET
+BT /F2 16 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 616.00 Tm (Complete matches across the same 36 checks) Tj ET
+BT /F2 11.8 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 578.00 Tm (Before the Constitution) Tj ET
+0.918 0.945 0.969 rg 252 576 254 13 re f
+0.459 0.596 0.675 rg 252 576 70.55555555555556 13 re f
+BT /F2 11.7 Tf 0.075 0.184 0.255 rg 1 0 0 1 540.22 578.00 Tm (10 / 36) Tj ET
+BT /F2 11.8 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 540.00 Tm (General prompt) Tj ET
+0.918 0.945 0.969 rg 252 538 254 13 re f
+0.459 0.596 0.675 rg 252 538 141.11111111111111 13 re f
+BT /F2 11.7 Tf 0.075 0.184 0.255 rg 1 0 0 1 540.22 540.00 Tm (20 / 36) Tj ET
+BT /F2 11.8 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 502.00 Tm (Seven-question prompt) Tj ET
+0.918 0.945 0.969 rg 252 500 254 13 re f
+0.459 0.596 0.675 rg 252 500 148.16666666666666 13 re f
+BT /F2 11.7 Tf 0.075 0.184 0.255 rg 1 0 0 1 540.22 502.00 Tm (21 / 36) Tj ET
+BT /F2 11.8 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 464.00 Tm (Smaller batches) Tj ET
+0.918 0.945 0.969 rg 252 462 254 13 re f
+0.0 0.431 0.392 rg 252 462 239.88888888888889 13 re f
+BT /F2 11.7 Tf 0.0 0.431 0.392 rg 1 0 0 1 540.22 464.00 Tm (34 / 36) Tj ET
+BT /F1 12.3 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 420.00 Tm (Changing the prompt added one complete match. Breaking the text into smaller groups gave us) Tj ET
+BT /F1 12.3 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 402.30 Tm (the largest improvement in this sample. Two remaining misses concerned the same budget) Tj ET
+BT /F1 12.3 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 384.60 Tm (classification in Article 112\(2\).) Tj ET
+BT /F2 9.3 Tf 0.0 0.431 0.392 rg 1 0 0 1 36.00 340.00 Tm (HOW WE WOULD GROUP A FUTURE READING) Tj ET
+0.075 0.184 0.255 rg 182 286 248 36 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 251.56 300.30 Tm (Constitution of India) Tj ET
+0.0 0.431 0.392 RG 1.2 w 306 286 m 306 273 l S
+0.0 0.431 0.392 RG 1.2 w 120 273 m 492 273 l S
+0.0 0.431 0.392 RG 1.6 w 120 273 m 120 259 l S
+0.0 0.431 0.392 RG 1.6 w 120 259 m 116.76220770759619 264.05140585097365 l S
+0.0 0.431 0.392 RG 1.6 w 120 259 m 123.23779229240381 264.05140585097365 l S
+0.882 0.953 0.925 rg 36 210 168 47 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 76.11 236.40 Tm (Articles 107–111) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 62.11 223.20 Tm (How bills become law) Tj ET
+0.0 0.431 0.392 RG 1.6 w 306 273 m 306 259 l S
+0.0 0.431 0.392 RG 1.6 w 306 259 m 302.7622077075962 264.05140585097365 l S
+0.0 0.431 0.392 RG 1.6 w 306 259 m 309.2377922924038 264.05140585097365 l S
+0.918 0.945 0.969 rg 222 210 168 47 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 262.11 236.40 Tm (Articles 112–117) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 252.78 223.20 Tm (Financial procedure) Tj ET
+0.0 0.431 0.392 RG 1.6 w 492 273 m 492 259 l S
+0.0 0.431 0.392 RG 1.6 w 492 259 m 488.7622077075962 264.05140585097365 l S
+0.0 0.431 0.392 RG 1.6 w 492 259 m 495.2377922924038 264.05140585097365 l S
+0.882 0.953 0.925 rg 408 210 168 47 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 438.15 236.40 Tm (Articles 123 and 213) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 461.19 223.20 Tm (Ordinances) Tj ET
+0.882 0.953 0.925 rg 36 74 540 107 re f
+BT /F2 9.3 Tf 0.0 0.431 0.392 rg 1 0 0 1 50.00 160.00 Tm (WHY THIS MATTERS FOR THE ENGINE) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 138.00 Tm (The engine can read related provisions together and look for who acts, what triggers the action) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 121.00 Tm (and what changes the outcome. We should check the results on another topic before) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 104.00 Tm (assuming this method always wins.) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 23 0 R >>
+endobj
+23 0 obj
+<< /Length 5822 >>
+stream
+0.98 0.988 0.984 rg 0 0 612 792 re f
+0.0 0.431 0.392 rg 36 753 12 12 re f
+0.98 0.988 0.984 rg 40 757 4 4 re f
+BT /F2 10 Tf 0.0 0.431 0.392 rg 1 0 0 1 55.00 755.00 Tm (ANVIKSHA   /   PARLIAMENT PILOT) Tj ET
+BT /F2 10 Tf 0.263 0.369 0.427 rg 1 0 0 1 382.64 755.00 Tm (S3.2   /   PARLIAMENTARY PROCEDURE) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 740 m 576 740 l S
+BT /F2 26 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 701.00 Tm (The same words can mean different things) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 673.00 Tm (We compared Lok Sabha and Rajya Sabha rules separately. Then we used practice manuals) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 655.00 Tm (to see what happens when those rules are applied.) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 51 m 576 51 l S
+BT /F1 9.2 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 33.00 Tm (S3.2   /   Rajya Sabha Rules 185\(4\) and 186\(8\)   /   Practice manual review and the 2002 voting example.) Tj ET
+BT /F2 9.5 Tf 0.0 0.431 0.392 rg 1 0 0 1 536.38 32.00 Tm (09   /   12) Tj ET
+BT /F2 9.3 Tf 0.0 0.431 0.392 rg 1 0 0 1 36.00 631.00 Tm (A STUDENT WRITES) Tj ET
+0.075 0.184 0.255 rg 36.0 571 166.66666666666666 43 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 93.51 588.80 Tm (Chairman) Tj ET
+0.882 0.953 0.925 rg 222.66666666666666 571 166.66666666666666 43 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 284.21 588.80 Tm (Speaker) Tj ET
+0.0 0.431 0.392 RG 1.6 w 205.66666666666666 592.5 m 219.66666666666666 592.5 l S
+0.0 0.431 0.392 RG 1.6 w 219.66666666666666 592.5 m 214.61526081569303 589.2622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 219.66666666666666 592.5 m 214.61526081569303 595.7377922924038 l S
+0.0 0.431 0.392 rg 409.3333333333333 571 166.66666666666666 43 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 455.32 588.80 Tm (Final decision) Tj ET
+0.0 0.431 0.392 RG 1.6 w 392.3333333333333 592.5 m 406.3333333333333 592.5 l S
+0.0 0.431 0.392 RG 1.6 w 406.3333333333333 592.5 m 401.2819274823597 589.2622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 406.3333333333333 592.5 m 401.2819274823597 595.7377922924038 l S
+BT /F2 16 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 534.00 Tm (First ask what the objection was) Tj ET
+0.075 0.184 0.255 rg 36 485 540 28 re f
+BT /F2 10.4 Tf 1.0 1.0 1.0 rg 1 0 0 1 46.00 495.46 Tm (Issue) Tj ET
+BT /F2 10.4 Tf 1.0 1.0 1.0 rg 1 0 0 1 231.00 495.46 Tm (How the tutor should respond) Tj ET
+1.0 1.0 1.0 rg 36 438 540 47 re f
+BT /F2 11.5 Tf 0.075 0.184 0.255 rg 1 0 0 1 46.00 457.59 Tm (Money Bill classification) Tj ET
+BT /F1 11.5 Tf 0.075 0.184 0.255 rg 1 0 0 1 231.00 457.59 Tm (Credit the conclusion. The Speaker decides the classification.) Tj ET
+0.918 0.945 0.969 rg 36 382.5 540 55.5 re f
+BT /F2 11.5 Tf 0.075 0.184 0.255 rg 1 0 0 1 46.00 413.59 Tm (An objection under Article) Tj ET
+BT /F2 11.5 Tf 0.075 0.184 0.255 rg 1 0 0 1 46.00 399.09 Tm (117\(1\)) Tj ET
+BT /F1 11.5 Tf 0.075 0.184 0.255 rg 1 0 0 1 231.00 420.84 Tm (Credit the referral. If the officers disagree, the Chairman reports) Tj ET
+BT /F1 11.5 Tf 0.075 0.184 0.255 rg 1 0 0 1 231.00 406.34 Tm (back and asks whether the Council wishes to proceed. Check) Tj ET
+BT /F1 11.5 Tf 0.075 0.184 0.255 rg 1 0 0 1 231.00 391.84 Tm (what “final” means here.) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 382.5 m 576 382.5 l S
+BT /F2 16 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 358.00 Tm (A second example from parliamentary practice) Tj ET
+BT /F1 12 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 332.00 Tm (A student writes “Rajya Sabha disapproves the ordinance, so there is a joint sitting.” First credit the) Tj ET
+BT /F1 12 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 315.00 Tm (link to scrutiny. Then ask, “Which vote concerned the bill?”) Tj ET
+0.075 0.184 0.255 rg 36.0 221 120.0 64 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 65.51 255.90 Tm (Vote on the) Tj ET
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 69.24 242.70 Tm (ordinance) Tj ET
+0.882 0.953 0.925 rg 176.0 221 120.0 64 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 190.88 255.90 Tm (Separate vote on) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 183.40 242.70 Tm (the replacement bill) Tj ET
+0.0 0.431 0.392 RG 1.6 w 159.0 253.0 m 173.0 253.0 l S
+0.0 0.431 0.392 RG 1.6 w 173.0 253.0 m 167.94859414902638 249.7622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 173.0 253.0 m 167.94859414902638 256.2377922924038 l S
+0.882 0.953 0.925 rg 316.0 221 120.0 64 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 334.61 255.90 Tm (Check if the bill) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 324.02 242.70 Tm (reached a deadlock) Tj ET
+0.0 0.431 0.392 RG 1.6 w 299.0 253.0 m 313.0 253.0 l S
+0.0 0.431 0.392 RG 1.6 w 313.0 253.0 m 307.9485941490264 249.7622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 313.0 253.0 m 307.9485941490264 256.2377922924038 l S
+0.0 0.431 0.392 rg 456.0 221 120.0 64 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 468.39 255.90 Tm (Consider the joint) Tj ET
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 470.26 242.70 Tm (sitting procedure) Tj ET
+0.0 0.431 0.392 RG 1.6 w 439.0 253.0 m 453.0 253.0 l S
+0.0 0.431 0.392 RG 1.6 w 453.0 253.0 m 447.9485941490264 249.7622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 453.0 253.0 m 447.9485941490264 256.2377922924038 l S
+BT /F1 11.1 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 200.00 Tm (In the 2002 example, Rajya Sabha voted twice. The vote on consideration of the bill explained the deadlock.) Tj ET
+0.882 0.953 0.925 rg 36 69 540 96 re f
+BT /F2 9.3 Tf 0.0 0.431 0.392 rg 1 0 0 1 50.00 144.00 Tm (DECISION) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 122.00 Tm (We stored 86 House-specific uses in 70 relationship definitions, preserving the differences.) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 105.00 Tm (The manuals added 13 reasoning paths and 13 optional examples per graph. Four disputed) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 88.00 Tm (findings stayed out.) Tj ET
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 25 0 R >>
+endobj
+25 0 obj
+<< /Length 4206 >>
+stream
+0.98 0.988 0.984 rg 0 0 612 792 re f
+0.0 0.431 0.392 rg 36 753 12 12 re f
+0.98 0.988 0.984 rg 40 757 4 4 re f
+BT /F2 10 Tf 0.0 0.431 0.392 rg 1 0 0 1 55.00 755.00 Tm (ANVIKSHA   /   PARLIAMENT PILOT) Tj ET
+BT /F2 10 Tf 0.263 0.369 0.427 rg 1 0 0 1 390.40 755.00 Tm (S3.3   /   SUPREME COURT DECISIONS) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 740 m 576 740 l S
+BT /F2 26 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 701.00 Tm (How should the graph handle change?) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 673.00 Tm (Seven decisions and opinions helped us separate the student’s argument, the historical case) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 655.00 Tm (and the rule that applies on the date of the question.) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 51 m 576 51 l S
+BT /F1 9.2 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 33.00 Tm (S3.3   /   Assent timeline through 20 November 2025   /   The offline graph includes dated source references.) Tj ET
+BT /F2 9.5 Tf 0.0 0.431 0.392 rg 1 0 0 1 536.38 32.00 Tm (10   /   12) Tj ET
+BT /F2 16 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 622.00 Tm (S3.3a   Repeated ordinances) Tj ET
+BT /F1 12 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 598.00 Tm (D.C. Wadhwa and Krishna Kumar Singh help explain how routine reissue can undermine scrutiny. If a) Tj ET
+BT /F1 12 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 581.00 Tm (student writes “Vaman Rao, Bihar, bypassing the House”, credit the reasoning. Point them to D.C.) Tj ET
+BT /F1 12 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 564.00 Tm (Wadhwa for the Bihar example.) Tj ET
+BT /F2 16 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 520.00 Tm (S3.3b   Earlier judgments and later limits) Tj ET
+BT /F1 12 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 496.00 Tm (We read A.K. Roy and T. Venkata Reddy against later decisions. Completion alone cannot guarantee) Tj ET
+BT /F1 12 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 479.00 Tm (that an act survives expiry. Ask what undoing it would mean for the public and whether constitutional) Tj ET
+BT /F1 12 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 462.00 Tm (necessity supports preserving it.) Tj ET
+BT /F2 16 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 413.00 Tm (S3.3c   What can the Governor do after repassage?) Tj ET
+0.0 0.431 0.392 rg 41 372 10 10 re f
+BT /F2 9.3 Tf 0.0 0.431 0.392 rg 1 0 0 1 65.00 378.00 Tm (10 NOV 2023) Tj ET
+BT /F2 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 65.00 359.00 Tm (Punjab) Tj ET
+BT /F1 11.5 Tf 0.075 0.184 0.255 rg 1 0 0 1 202.00 378.00 Tm (After the Governor returns a bill and the legislature passes it again, the) Tj ET
+BT /F1 11.5 Tf 0.075 0.184 0.255 rg 1 0 0 1 202.00 362.30 Tm (Governor cannot withhold assent a second time.) Tj ET
+0.0 0.431 0.392 RG 1.7 w 46 373 m 46 303 l S
+0.0 0.431 0.392 rg 41 300 10 10 re f
+BT /F2 9.3 Tf 0.0 0.431 0.392 rg 1 0 0 1 65.00 306.00 Tm (08 APR 2025) Tj ET
+BT /F2 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 65.00 287.00 Tm (Tamil Nadu) Tj ET
+BT /F1 11.5 Tf 0.075 0.184 0.255 rg 1 0 0 1 202.00 306.00 Tm (The Court generally required assent on repassage. It allowed an) Tj ET
+BT /F1 11.5 Tf 0.075 0.184 0.255 rg 1 0 0 1 202.00 290.30 Tm (exception for a materially different bill.) Tj ET
+0.0 0.431 0.392 RG 1.7 w 46 301 m 46 231 l S
+0.0 0.431 0.392 rg 41 228 10 10 re f
+BT /F2 9.3 Tf 0.0 0.431 0.392 rg 1 0 0 1 65.00 234.00 Tm (20 NOV 2025) Tj ET
+BT /F2 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 65.00 215.00 Tm (Article 143 opinion) Tj ET
+BT /F1 11.5 Tf 0.075 0.184 0.255 rg 1 0 0 1 202.00 234.00 Tm (The Governor may assent or reserve the bill for the President, even if) Tj ET
+BT /F1 11.5 Tf 0.075 0.184 0.255 rg 1 0 0 1 202.00 218.30 Tm (unchanged. Another withholding is barred.) Tj ET
+0.882 0.953 0.925 rg 36 71 540 97 re f
+BT /F2 9.3 Tf 0.0 0.431 0.392 rg 1 0 0 1 50.00 147.00 Tm (HOW A TUTOR CAN HANDLE AN OLDER ANSWER) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 125.00 Tm (“You remembered April’s ruling. The November opinion clarified that reservation is still) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 108.00 Tm (possible.” Keep the relief for the ten Tamil Nadu bills as case history. The later opinion) Tj ET
+BT /F1 12.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 50.00 91.00 Tm (rejected deemed assent as a general remedy.) Tj ET
+endstream
+endobj
+26 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 27 0 R >>
+endobj
+27 0 obj
+<< /Length 6268 >>
+stream
+0.98 0.988 0.984 rg 0 0 612 792 re f
+0.0 0.431 0.392 rg 36 753 12 12 re f
+0.98 0.988 0.984 rg 40 757 4 4 re f
+BT /F2 10 Tf 0.0 0.431 0.392 rg 1 0 0 1 55.00 755.00 Tm (ANVIKSHA   /   PARLIAMENT PILOT) Tj ET
+BT /F2 10 Tf 0.263 0.369 0.427 rg 1 0 0 1 429.34 755.00 Tm (FEEDBACK DEMONSTRATION) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 740 m 576 740 l S
+BT /F2 26 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 701.00 Tm (Did the graph improve the feedback?) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 673.00 Tm (We gave three fresh sessions the same three synthetic brainstorms and learner profile. Each) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 655.00 Tm (reply started with a strength, offered a hint and then supplied a correction.) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 51 m 576 51 l S
+BT /F1 9.2 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 33.00 Tm (Feedback demonstration   /   One session per setup, three replies each. The review was unblinded.) Tj ET
+BT /F2 9.5 Tf 0.0 0.431 0.392 rg 1 0 0 1 536.38 32.00 Tm (11   /   12) Tj ET
+0.075 0.184 0.255 rg 182 596 248 36 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 238.48 610.30 Tm (Same student brainstorm) Tj ET
+0.0 0.431 0.392 RG 1.2 w 306 596 m 306 583 l S
+0.0 0.431 0.392 RG 1.2 w 120 583 m 492 583 l S
+0.0 0.431 0.392 RG 1.6 w 120 583 m 120 569 l S
+0.0 0.431 0.392 RG 1.6 w 120 569 m 116.76220770759619 574.0514058509737 l S
+0.0 0.431 0.392 RG 1.6 w 120 569 m 123.23779229240381 574.0514058509737 l S
+0.882 0.953 0.925 rg 36 520 168 47 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 80.48 539.80 Tm (B1 / GPT alone) Tj ET
+0.0 0.431 0.392 RG 1.6 w 306 583 m 306 569 l S
+0.0 0.431 0.392 RG 1.6 w 306 569 m 302.7622077075962 574.0514058509737 l S
+0.0 0.431 0.392 RG 1.6 w 306 569 m 309.2377922924038 574.0514058509737 l S
+0.918 0.945 0.969 rg 222 520 168 47 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 269.90 546.40 Tm (B2 / GPT with) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 256.51 533.20 Tm (selected passages) Tj ET
+0.0 0.431 0.392 RG 1.6 w 492 583 m 492 569 l S
+0.0 0.431 0.392 RG 1.6 w 492 569 m 488.7622077075962 574.0514058509737 l S
+0.0 0.431 0.392 RG 1.6 w 492 569 m 495.2377922924038 574.0514058509737 l S
+0.882 0.953 0.925 rg 408 520 168 47 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 441.26 546.40 Tm (C / Same passages) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 441.28 533.20 Tm (plus graph records) Tj ET
+0.0 0.431 0.392 RG 1.2 w 120 520 m 120 507 l S
+0.0 0.431 0.392 RG 1.2 w 306 520 m 306 507 l S
+0.0 0.431 0.392 RG 1.2 w 492 520 m 492 507 l S
+0.0 0.431 0.392 RG 1.2 w 120 507 m 492 507 l S
+0.0 0.431 0.392 RG 1.6 w 306 507 m 306 492 l S
+0.0 0.431 0.392 RG 1.6 w 306 492 m 302.7622077075962 497.0514058509736 l S
+0.0 0.431 0.392 RG 1.6 w 306 492 m 309.2377922924038 497.0514058509736 l S
+0.0 0.431 0.392 rg 188 457 236 33 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 245.94 469.80 Tm (Compare the feedback) Tj ET
+0.075 0.184 0.255 rg 36 410 540 28 re f
+BT /F2 10.4 Tf 1.0 1.0 1.0 rg 1 0 0 1 46.00 420.46 Tm (Did the reply make this point?) Tj ET
+BT /F2 10.4 Tf 1.0 1.0 1.0 rg 1 0 0 1 346.00 420.46 Tm (B1) Tj ET
+BT /F2 10.4 Tf 1.0 1.0 1.0 rg 1 0 0 1 426.00 420.46 Tm (B2) Tj ET
+BT /F2 10.4 Tf 1.0 1.0 1.0 rg 1 0 0 1 506.00 420.46 Tm (C) Tj ET
+1.0 1.0 1.0 rg 36 381 540 29 re f
+BT /F2 11.3 Tf 0.075 0.184 0.255 rg 1 0 0 1 46.00 391.66 Tm (Credited valid reasoning) Tj ET
+BT /F1 11.3 Tf 0.075 0.184 0.255 rg 1 0 0 1 346.00 391.66 Tm (Yes) Tj ET
+BT /F1 11.3 Tf 0.075 0.184 0.255 rg 1 0 0 1 426.00 391.66 Tm (Yes) Tj ET
+BT /F1 11.3 Tf 0.075 0.184 0.255 rg 1 0 0 1 506.00 391.66 Tm (Yes) Tj ET
+0.918 0.945 0.969 rg 36 352 540 29 re f
+BT /F2 11.3 Tf 0.075 0.184 0.255 rg 1 0 0 1 46.00 362.66 Tm (Explained reservation after repassage) Tj ET
+BT /F1 11.3 Tf 0.075 0.184 0.255 rg 1 0 0 1 346.00 362.66 Tm (Yes) Tj ET
+BT /F1 11.3 Tf 0.075 0.184 0.255 rg 1 0 0 1 426.00 362.66 Tm (Yes) Tj ET
+BT /F1 11.3 Tf 0.075 0.184 0.255 rg 1 0 0 1 506.00 362.66 Tm (Yes) Tj ET
+1.0 1.0 1.0 rg 36 323 540 29 re f
+BT /F2 11.3 Tf 0.075 0.184 0.255 rg 1 0 0 1 46.00 333.66 Tm (Corrected who has six months) Tj ET
+BT /F1 11.3 Tf 0.075 0.184 0.255 rg 1 0 0 1 346.00 333.66 Tm (Missed) Tj ET
+BT /F1 11.3 Tf 0.075 0.184 0.255 rg 1 0 0 1 426.00 333.66 Tm (Yes) Tj ET
+BT /F1 11.3 Tf 0.075 0.184 0.255 rg 1 0 0 1 506.00 333.66 Tm (Yes) Tj ET
+0.918 0.945 0.969 rg 36 294 540 29 re f
+BT /F2 11.3 Tf 0.075 0.184 0.255 rg 1 0 0 1 46.00 304.66 Tm (Explained Punjab Rule 16 safeguards) Tj ET
+BT /F1 11.3 Tf 0.075 0.184 0.255 rg 1 0 0 1 346.00 304.66 Tm (Missed) Tj ET
+BT /F1 11.3 Tf 0.075 0.184 0.255 rg 1 0 0 1 426.00 304.66 Tm (Yes) Tj ET
+BT /F1 11.3 Tf 0.075 0.184 0.255 rg 1 0 0 1 506.00 304.66 Tm (Yes) Tj ET
+1.0 1.0 1.0 rg 36 253.4 540 40.6 re f
+BT /F2 11.3 Tf 0.075 0.184 0.255 rg 1 0 0 1 46.00 277.01 Tm (Explicitly separated the duty to reconsider from) Tj ET
+BT /F2 11.3 Tf 0.075 0.184 0.255 rg 1 0 0 1 46.00 262.71 Tm (freedom to reject changes) Tj ET
+BT /F1 11.3 Tf 0.075 0.184 0.255 rg 1 0 0 1 346.00 269.86 Tm (Partial) Tj ET
+BT /F1 11.3 Tf 0.075 0.184 0.255 rg 1 0 0 1 426.00 269.86 Tm (Partial) Tj ET
+BT /F1 11.3 Tf 0.075 0.184 0.255 rg 1 0 0 1 506.00 269.86 Tm (Yes) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 253.39999999999998 m 576 253.39999999999998 l S
+BT /F1 10.4 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 233.00 Tm (Rule 16 / A minister requests recall in the public interest. The Speaker must agree and give notice.) Tj ET
+0.075 0.184 0.255 rg 36 127 540 90 re f
+BT /F2 9.3 Tf 0.561 0.89 0.784 rg 1 0 0 1 50.00 196.00 Tm (STUDENT  /  “THE PRESIDENT GETS SIX MONTHS.”) Tj ET
+BT /F1 12.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 50.00 174.00 Tm (Hint from C — “Whose clock starts when the President’s message arrives?” After retry,) Tj ET
+BT /F1 12.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 50.00 157.00 Tm (explain that the State legislature has six months from receipt of the message to reconsider a) Tj ET
+BT /F1 12.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 50.00 140.00 Tm (reserved non-Money Bill.) Tj ET
+BT /F1 11.6 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 110.00 Tm (Both versions with sources caught the key omissions. The graph added one explicit distinction. Its packet) Tj ET
+BT /F1 11.6 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 93.80 Tm (also contained more text, so we cannot isolate the graph’s effect or claim better student recall.) Tj ET
+endstream
+endobj
+28 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 29 0 R >>
+endobj
+29 0 obj
+<< /Length 5940 >>
+stream
+0.98 0.988 0.984 rg 0 0 612 792 re f
+0.0 0.431 0.392 rg 36 753 12 12 re f
+0.98 0.988 0.984 rg 40 757 4 4 re f
+BT /F2 10 Tf 0.0 0.431 0.392 rg 1 0 0 1 55.00 755.00 Tm (ANVIKSHA   /   PARLIAMENT PILOT) Tj ET
+BT /F2 10 Tf 0.263 0.369 0.427 rg 1 0 0 1 414.85 755.00 Tm (DECISION   /   FIRST PROTOTYPE) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 740 m 576 740 l S
+BT /F2 26 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 701.00 Tm (What should we build first?) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 673.00 Tm (Use approved passages for factual grounding. Keep a small shared graph for high-value) Tj ET
+BT /F1 13 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 655.00 Tm (distinctions and a separate personal record for each learner.) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 51 m 576 51 l S
+BT /F1 9.2 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 33.00 Tm (Pilot closed at S3.3c   /   Textbooks, broader gap searches and real-student trials remain open.) Tj ET
+BT /F2 9.5 Tf 0.0 0.431 0.392 rg 1 0 0 1 536.38 32.00 Tm (12   /   12) Tj ET
+0.075 0.184 0.255 rg 36 609 540 28 re f
+BT /F2 10.4 Tf 1.0 1.0 1.0 rg 1 0 0 1 46.00 619.46 Tm (Graph) Tj ET
+BT /F2 10.4 Tf 1.0 1.0 1.0 rg 1 0 0 1 201.00 619.46 Tm (S0 entities / links) Tj ET
+BT /F2 10.4 Tf 1.0 1.0 1.0 rg 1 0 0 1 325.00 619.46 Tm (S3 entities / links) Tj ET
+BT /F2 10.4 Tf 1.0 1.0 1.0 rg 1 0 0 1 459.00 619.46 Tm (S3 paths) Tj ET
+1.0 1.0 1.0 rg 36 579 540 30 re f
+BT /F2 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 46.00 590.12 Tm (Guided) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 201.00 590.12 Tm (127 / 213) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 325.00 590.12 Tm (226 / 442) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 459.00 590.12 Tm (56) Tj ET
+0.918 0.945 0.969 rg 36 549 540 30 re f
+BT /F2 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 46.00 560.12 Tm (Open-ended) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 201.00 560.12 Tm (154 / 230) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 325.00 560.12 Tm (239 / 449) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 459.00 560.12 Tm (56) Tj ET
+1.0 1.0 1.0 rg 36 519 540 30 re f
+BT /F2 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 46.00 530.12 Tm (Combined) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 201.00 530.12 Tm (161 / 281) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 325.00 530.12 Tm (246 / 495) Tj ET
+BT /F1 11.4 Tf 0.075 0.184 0.255 rg 1 0 0 1 459.00 530.12 Tm (56) Tj ET
+0.816 0.875 0.89 RG 1.2 w 36 519 m 576 519 l S
+BT /F1 11.5 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 497.00 Tm (The three versions overlap. The combined graph started as a merge. We then reviewed each graph) Tj ET
+BT /F1 11.5 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 481.50 Tm (separately. Counts alone cannot tell us which version teaches better.) Tj ET
+BT /F2 9.3 Tf 0.0 0.431 0.392 rg 1 0 0 1 36.00 442.00 Tm (PROPOSED PRACTICE FLOW) Tj ET
+0.918 0.945 0.969 rg 36 373 256 53 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 110.78 402.40 Tm (Approved passages) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 71.57 389.20 Tm (PYQs, books, rules and judgments) Tj ET
+0.882 0.953 0.925 rg 320 373 256 53 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 396.03 402.40 Tm (Small shared graph) Tj ET
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 360.56 389.20 Tm (Conditions, exceptions and links) Tj ET
+0.0 0.431 0.392 RG 1.2 w 164 373 m 164 359 l S
+0.0 0.431 0.392 RG 1.2 w 448 373 m 448 359 l S
+0.0 0.431 0.392 RG 1.2 w 164 359 m 448 359 l S
+0.0 0.431 0.392 RG 1.6 w 306 359 m 306 342 l S
+0.0 0.431 0.392 RG 1.6 w 306 342 m 302.7622077075962 347.0514058509736 l S
+0.0 0.431 0.392 RG 1.6 w 306 342 m 309.2377922924038 347.0514058509736 l S
+0.0 0.431 0.392 rg 210 291 192 49 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 247.18 318.40 Tm (GPT uses the relevant) Tj ET
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 249.99 305.20 Tm (context to give a hint) Tj ET
+0.075 0.184 0.255 rg 36 291 147 49 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 71.23 318.40 Tm (Student’s own) Tj ET
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 80.25 305.20 Tm (brainstorm) Tj ET
+0.0 0.431 0.392 RG 1.6 w 183 316 m 208 316 l S
+0.0 0.431 0.392 RG 1.6 w 208 316 m 202.94859414902638 312.7622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 208 316 m 202.94859414902638 319.2377922924038 l S
+0.075 0.184 0.255 rg 429 291 147 49 re f
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 458.62 318.40 Tm (Personal history) Tj ET
+BT /F2 11.2 Tf 1.0 1.0 1.0 rg 1 0 0 1 459.86 305.20 Tm (Recall and gaps) Tj ET
+0.0 0.431 0.392 RG 1.6 w 429 316 m 404 316 l S
+0.0 0.431 0.392 RG 1.6 w 404 316 m 409.0514058509736 319.2377922924038 l S
+0.0 0.431 0.392 RG 1.6 w 404 316 m 409.0514058509736 312.7622077075962 l S
+0.0 0.431 0.392 RG 1.6 w 306 291 m 306 272 l S
+0.0 0.431 0.392 RG 1.6 w 306 272 m 302.7622077075962 277.05140585097365 l S
+0.0 0.431 0.392 RG 1.6 w 306 272 m 309.2377922924038 277.05140585097365 l S
+0.882 0.953 0.925 rg 210 228 192 42 re f
+BT /F2 11.2 Tf 0.075 0.184 0.255 rg 1 0 0 1 254.34 245.30 Tm (Retry and feedback) Tj ET
+0.0 0.431 0.392 RG 1.2 w 402 249 m 502 249 l S
+0.0 0.431 0.392 RG 1.6 w 502 249 m 502 289 l S
+0.0 0.431 0.392 RG 1.6 w 502 289 m 505.2377922924038 283.9485941490264 l S
+0.0 0.431 0.392 RG 1.6 w 502 289 m 498.7622077075962 283.9485941490264 l S
+BT /F2 9.5 Tf 0.0 0.431 0.392 rg 1 0 0 1 416.75 231.00 Tm (Update history) Tj ET
+BT /F2 16 Tf 0.075 0.184 0.255 rg 1 0 0 1 36.00 188.00 Tm (The decision for Nitin and Shashank) Tj ET
+BT /F1 12 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 164.00 Tm (Build one typed practice flow. Use real student attempts to compare the same source passages with) Tj ET
+BT /F1 12 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 147.00 Tm (and without selected graph links. Check if a hint helps the student recall the idea on a different) Tj ET
+BT /F1 12 Tf 0.263 0.369 0.427 rg 1 0 0 1 36.00 130.00 Tm (question later.) Tj ET
+0.075 0.184 0.255 rg 36 65 540 34 re f
+BT /F2 12 Tf 1.0 1.0 1.0 rg 1 0 0 1 122.61 77.00 Tm (Success means the student can use the idea again without help.) Tj ET
+endstream
+endobj
+30 0 obj
+<< /Title (1. How much should Anviksha remember?) /Parent 5 0 R /Next 31 0 R /Dest [6 0 R /Fit] >>
+endobj
+31 0 obj
+<< /Title (2. What is a knowledge graph?) /Parent 5 0 R /Prev 30 0 R /Next 32 0 R /Dest [8 0 R /Fit] >>
+endobj
+32 0 obj
+<< /Title (3. What does GPT already know?) /Parent 5 0 R /Prev 31 0 R /Next 33 0 R /Dest [10 0 R /Fit] >>
+endobj
+33 0 obj
+<< /Title (4. What does UPSC expect students to do?) /Parent 5 0 R /Prev 32 0 R /Next 34 0 R /Dest [12 0 R /Fit] >>
+endobj
+34 0 obj
+<< /Title (5. When should the tutor leave a fact out?) /Parent 5 0 R /Prev 33 0 R /Next 35 0 R /Dest [14 0 R /Fit] >>
+endobj
+35 0 obj
+<< /Title (6. Could a correct fact produce a bad hint?) /Parent 5 0 R /Prev 34 0 R /Next 36 0 R /Dest [16 0 R /Fit] >>
+endobj
+36 0 obj
+<< /Title (7. Update the graph or rebuild it?) /Parent 5 0 R /Prev 35 0 R /Next 37 0 R /Dest [18 0 R /Fit] >>
+endobj
+37 0 obj
+<< /Title (8. Does the way we read a source matter?) /Parent 5 0 R /Prev 36 0 R /Next 38 0 R /Dest [20 0 R /Fit] >>
+endobj
+38 0 obj
+<< /Title (9. The same words can mean different things) /Parent 5 0 R /Prev 37 0 R /Next 39 0 R /Dest [22 0 R /Fit] >>
+endobj
+39 0 obj
+<< /Title (10. How should the graph handle change?) /Parent 5 0 R /Prev 38 0 R /Next 40 0 R /Dest [24 0 R /Fit] >>
+endobj
+40 0 obj
+<< /Title (11. Did the graph improve the feedback?) /Parent 5 0 R /Prev 39 0 R /Next 41 0 R /Dest [26 0 R /Fit] >>
+endobj
+41 0 obj
+<< /Title (12. What should we build first?) /Parent 5 0 R /Prev 40 0 R  /Dest [28 0 R /Fit] >>
+endobj
+xref
+0 42
+0000000000 65535 f 
+0000000009 00000 n 
+0000000074 00000 n 
+0000000208 00000 n 
+0000000305 00000 n 
+0000000407 00000 n 
+0000000481 00000 n 
+0000000617 00000 n 
+0000005209 00000 n 
+0000005345 00000 n 
+0000011412 00000 n 
+0000011550 00000 n 
+0000016243 00000 n 
+0000016381 00000 n 
+0000022691 00000 n 
+0000022829 00000 n 
+0000027485 00000 n 
+0000027623 00000 n 
+0000031953 00000 n 
+0000032091 00000 n 
+0000036836 00000 n 
+0000036974 00000 n 
+0000041714 00000 n 
+0000041852 00000 n 
+0000047727 00000 n 
+0000047865 00000 n 
+0000052124 00000 n 
+0000052262 00000 n 
+0000058583 00000 n 
+0000058721 00000 n 
+0000064714 00000 n 
+0000064829 00000 n 
+0000064949 00000 n 
+0000065071 00000 n 
+0000065203 00000 n 
+0000065337 00000 n 
+0000065472 00000 n 
+0000065598 00000 n 
+0000065730 00000 n 
+0000065865 00000 n 
+0000065996 00000 n 
+0000066127 00000 n 
+trailer
+<< /Size 42 /Root 1 0 R >>
+startxref
+66238
+%%EOF
