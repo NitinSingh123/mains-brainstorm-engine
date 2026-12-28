@@ -9,10 +9,46 @@
 .origins p+p{border-left:1px solid #dbe4ea}
 .origins strong{color:var(--ink);margin-right:5px}
 @media(max-width:780px){.origins p+p{border:0;margin-top:9px}}
+
+.discussion{background:#fff;border:1px solid #c2dad6;border-radius:12px;overflow:hidden;margin:16px 0}
+.discussion summary{background:#e7f4f0;color:#124d45;padding:12px 17px;font-size:16px;font-weight:650}
+.discussion summary span{font-size:12px;text-transform:uppercase;letter-spacing:1.25px;margin:0 16px 0 6px;color:#026659}
+.discussion summary:focus-visible{outline:3px solid #1763c4;outline-offset:-4px}
+.discussion .cards{gap:0;padding:18px 0}
+.discussion section{padding:0 20px}
+.discussion section+section{border-left:1px solid #dbe4ea}
+.discussion h2{font:600 18px/1.3 -apple-system,BlinkMacSystemFont,Arial,sans-serif;margin:0 0 9px}
+.discussion p{color:#344c5d}
+.discussion p+p{margin-top:10px}
+.discussion .decision{margin:0 20px;padding:13px 0;border-top:1px solid #dbe4ea;color:#174c45}
+@media(max-width:780px){.discussion summary span{display:inline-block;margin:0 0 5px;width:85%}.discussion section+section{border:0;margin-top:18px}.discussion .decision{margin:0 17px}.discussion section{padding:0 17px}}
 </style>
 <main><header><div class="brand">Anviksha &nbsp; / &nbsp; Entity engine</div><small>Neo4j snapshot &nbsp; · &nbsp; S3.3c</small></header>
 <h1>Parliament across three graphs</h1>
 <p>253 distinct names. 216 appear in all three graphs. Select a dot to compare its connections in the same position across all three views.</p>
+<details class="discussion">
+<summary><span>Tonight’s discussion</span>Does the graph help students recall more on a new question?</summary>
+<div class="cards">
+<section>
+<h2>What we learnt</h2>
+<p>Only <strong>34% of the links</strong> appeared in all six initial runs. Guided prompts caught procedural details. Open-ended runs found connections the guided runs missed.</p>
+<p>One simulated response said, “The President gets six months.” Both versions with passages caught the mistake. Only the graph version explained that the State legislature must reconsider the bill but can reject the suggested changes.</p>
+</section>
+<section>
+<h2>What remains open</h2>
+<p>We tried three simulated brainstorms on one topic. The graph version also had more text. How much did the graph itself help?</p>
+<p>Which links should we verify and store? Which can GPT infer when needed?</p>
+<p>If a student has studied a concept, how do we know they can recall it without help?</p>
+</section>
+<section>
+<h2>What to discuss next</h2>
+<p>Should we pause graph expansion and try one typed Parliament session with real student responses?</p>
+<p>Use the same question, response and practice history for GPT alone, GPT with passages, and GPT with the same passages plus selected graph links.</p>
+<p>Compare hints, false corrections, time and cost. Then test recall on a new question without help.</p>
+</section>
+</div>
+<p class="decision"><strong>Decide together</strong> &nbsp; What will we demo first, what counts as success, how will we split the work and when will we review it?</p>
+</details>
 <div class="bar"><form id="find"><input id="search" placeholder="Find an entity or choose from the list" aria-label="Find entity" list="names"><datalist id="names"></datalist><button>Find</button></form>
 <button id="diff" aria-pressed="false">Highlight differences</button><button id="reset">Reset view</button></div>
 <p id="msg" class="err" role="status"></p><section class="origins" aria-labelledby="start-heading">
