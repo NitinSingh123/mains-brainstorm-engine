@@ -43,6 +43,47 @@
 .walk td{margin-top:7px}
 .walk td:before{content:attr(data-label) "  ";font-weight:650;color:#183955}
 }
+
+#evolution{border-color:#d6d5ee;scroll-margin-top:10px}
+#evolution summary{background:#f0effb;color:#403979}
+#evolution summary span{color:#544798}
+.evo-body{padding:15px 18px 18px}
+.evo-body p{color:#364e60;font-size:14px}
+.evo-body table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;text-align:center;margin:0 0 12px}
+.evo-body th,.evo-body td{padding:6px 8px;border-bottom:1px solid #dbe4ea}
+.evo-body th[scope=row],.evo-body th:first-child{text-align:left}
+.evo-body thead th{font-size:13px;color:#526677}
+.evo-body tr>*:nth-child(4),.evo-lists>div:first-child h3{color:#1758aa}
+.evo-body tr>*:nth-child(6),.evo-lists>div:last-child h3{color:#9a4608}
+.evo-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0 7px}
+.evo-actions button{font-weight:600;font-size:14px}
+.evo-actions button[aria-pressed=true]{color:white;background:#403979;border-color:#403979}
+.evo-actions label{cursor:pointer;font-size:14px}
+.evo-actions input{width:auto;accent-color:#403979;vertical-align:middle;margin-right:6px}
+.evo-lists:not([hidden]){display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:12px}
+.evo-lists h3{font-size:16px;margin:0 0 6px}
+.evo-lists ul{list-style:none;margin:0;padding:0 12px;max-height:300px;overflow-y:auto;border:1px solid #dbe4ea;border-radius:9px}
+.evo-lists li:not([hidden]){display:flex;align-items:baseline;gap:8px;padding:8px 0;font-size:14px;border-bottom:1px solid #ecf0f4}
+.evo-lists li:last-child{border:0}
+.evo-lists a{color:#1b4666;text-underline-offset:3px;text-decoration-color:#a9becd}
+.evo-lists a:hover{color:#006b65;text-decoration-color:currentColor}
+.evo-lists .status{margin-left:auto;font-size:12px;color:#536775;white-space:nowrap}
+.evo-lists .changed{font-weight:650;color:#046859}
+.evo-lists .freq{font-size:12px;color:#536775;min-width:25px}
+#evo-info{font-size:13px;color:#536775}
+#back-evo{display:inline-block;margin-bottom:8px;font-size:14px}
+#back-evo[hidden]{display:none}
+@media(max-width:780px){
+ .evo-lists:not([hidden]){grid-template-columns:1fr}
+ .evo-body{padding:12px}
+ .evo-body table{font-size:13px;table-layout:fixed}
+ .evo-body thead th{font-size:11px;line-height:1.25}
+ .evo-body th,.evo-body td{padding:6px 1px;overflow-wrap:anywhere}
+ .evo-body th:first-child{width:12%;white-space:nowrap}
+ .evo-actions button{padding:7px 9px;font-size:13px}
+ .evo-lists li:not([hidden]){gap:5px}
+ .evo-lists .status{white-space:normal;max-width:70px;text-align:right}
+}
 </style>
 <main><header><div class="brand">Anviksha &nbsp; / &nbsp; Entity engine</div><small>Neo4j snapshot &nbsp; · &nbsp; S3.3c</small></header>
 <h1>Parliament across three graphs</h1>
@@ -74,6 +115,109 @@
 </tr>
 </tbody></table>
 <p class="foot">Select an example to see it in the three final graphs. The next question is whether these links help a student recall the idea independently.</p>
+</details>
+<details class="discussion" id="evolution">
+<summary><span>Guided vs Open-ended</span>Which entities were unique at S0 and S3?</summary>
+<div class="evo-body">
+<table aria-label="Entity counts for Guided and Open-ended, excluding Hybrid">
+<thead><tr><th scope="col">Stage</th><th scope="col">Guided total</th><th scope="col">Open-ended total</th><th scope="col">Guided only</th><th scope="col">Shared</th><th scope="col">Open-ended only</th><th scope="col">Total unique to one</th></tr></thead>
+<tbody>
+<tr><th scope="row">S0</th><td>127</td><td>154</td><td>7</td><td>120</td><td>34</td><td><strong>41</strong></td></tr>
+<tr><th scope="row">S3</th><td>226</td><td>239</td><td>9</td><td>217</td><td>22</td><td><strong>31</strong></td></tr>
+</tbody></table>
+<p>Of the <strong>41</strong> entities unique to one approach at S0, <strong>17 became shared</strong> and <strong>24 stayed unique</strong>. Seven new entities appeared in just one graph, bringing the S3 total to <strong>31</strong>. For example, “Motion of Thanks” started in Open-ended and ended up in both.</p>
+<p>This comparison excludes Hybrid. S0 groups equivalent wording across three runs per approach. S3 compares exact names in the final graphs.</p>
+<div class="evo-actions">
+<button type="button" aria-controls="evo-s0" aria-pressed="true" id="show-s0">S0 · Initial lists</button>
+<button type="button" aria-controls="evo-s3" aria-pressed="false" id="show-s3">S3 · Final lists</button>
+<label><input type="checkbox" id="changes-only"><span id="changes-label">Only show the 17 that became shared</span></label>
+</div>
+<p id="evo-info" aria-live="polite"></p>
+<div class="evo-lists" id="evo-s0">
+<div><h3>Guided only · <span>7</span></h3><ul aria-label="Guided only at S0" tabindex="0">
+<li><span class="freq" title="G1, G2, G3">3/3</span><a href="#cards" data-example="Suggested changes on return">Suggested changes on return</a><span class="status changed">Shared by S3</span></li>
+<li><span class="freq" title="G1, G2">2/3</span><a href="#cards" data-example="Change one fact">Change one fact</a><span class="status">Stayed unique</span></li>
+<li><span class="freq" title="G2, G3">2/3</span><a href="#cards" data-example="Commencement">Commencement</a><span class="status">Stayed unique</span></li>
+<li><span class="freq" title="G1, G3">2/3</span><a href="#cards" data-example="Staggered reassembly exercise">Staggered reassembly exercise</a><span class="status">Stayed unique</span></li>
+<li><span class="freq" title="G3">1/3</span><a href="#cards" data-example="Comptroller and Auditor General">Comptroller and Auditor General</a><span class="status">Stayed unique</span></li>
+<li><span class="freq" title="G3">1/3</span><a href="#cards" data-example="Confidence of the elected House">Confidence of the elected House</a><span class="status changed">Shared by S3</span></li>
+<li><span class="freq" title="G2">1/3</span><a href="#cards" data-example="Representation of States and Union territories">Representation of States and Union territories</a><span class="status">Stayed unique</span></li>
+</ul></div>
+<div><h3>Open-ended only · <span>34</span></h3><ul aria-label="Open-ended only at S0" tabindex="0">
+<li><span class="freq" title="O1, O2, O3">3/3</span><a href="#cards" data-example="Federal autonomy">Federal autonomy</a><span class="status">Stayed unique</span></li>
+<li><span class="freq" title="O1, O2, O3">3/3</span><a href="#cards" data-example="Federalism answer path">Federalism answer path</a><span class="status">Stayed unique</span></li>
+<li><span class="freq" title="O1, O2, O3">3/3</span><a href="#cards" data-example="Government programme">Government programme</a><span class="status">Stayed unique</span></li>
+<li><span class="freq" title="O1, O2, O3">3/3</span><a href="#cards" data-example="Institutional boundaries">Institutional boundaries</a><span class="status">Stayed unique</span></li>
+<li><span class="freq" title="O1, O2, O3">3/3</span><a href="#cards" data-example="Legislative cycle">Legislative cycle</a><span class="status">Stayed unique</span></li>
+<li><span class="freq" title="O1, O2, O3">3/3</span><a href="#cards" data-example="Motion of Thanks">Motion of Thanks</a><span class="status changed">Shared by S3</span></li>
+<li><span class="freq" title="O1, O2, O3">3/3</span><a href="#cards" data-example="Ordinance accountability answer path">Ordinance accountability answer path</a><span class="status">Stayed unique</span></li>
+<li><span class="freq" title="O1, O2, O3">3/3</span><a href="#cards" data-example="Role of the President answer path">Role of the President answer path</a><span class="status">Stayed unique</span></li>
+<li><span class="freq" title="O1, O2, O3">3/3</span><a href="#cards" data-example="State electoral mandate">State electoral mandate</a><span class="status changed">Shared by S3</span></li>
+<li><span class="freq" title="O1, O2, O3">3/3</span><a href="#cards" data-example="State policy variation">State policy variation</a><span class="status">Stayed unique</span></li>
+<li><span class="freq" title="O1, O2, O3">3/3</span><a href="#cards" data-example="Union territory regulations">Union territory regulations</a><span class="status changed">Shared by S3</span></li>
+<li><span class="freq" title="O2, O3">2/3</span><a href="#cards" data-example="Committee scrutiny">Committee scrutiny</a><span class="status">Stayed unique</span></li>
+<li><span class="freq" title="O1, O2">2/3</span><a href="#cards" data-example="Defection">Defection</a><span class="status">Stayed unique</span></li>
+<li><span class="freq" title="O1, O2">2/3</span><a href="#cards" data-example="Election Commission opinion">Election Commission opinion</a><span class="status changed">Shared by S3</span></li>
+<li><span class="freq" title="O1, O3">2/3</span><a href="#cards" data-example="Exceptional lawmaking comparison">Exceptional lawmaking comparison</a><span class="status">Stayed unique</span></li>
+<li><span class="freq" title="O2, O3">2/3</span><a href="#cards" data-example="Former Anglo-Indian nominations">Former Anglo-Indian nominations</a><span class="status changed">Shared by S3</span></li>
+<li><span class="freq" title="O2, O3">2/3</span><a href="#cards" data-example="Missing prior recommendation or sanction">Missing prior recommendation or sanction</a><span class="status changed">Shared by S3</span></li>
+<li><span class="freq" title="O2, O3">2/3</span><a href="#cards" data-example="Presidential reference on assent">Presidential reference on assent</a><span class="status changed">Shared by S3</span></li>
+<li><span class="freq" title="O1, O2">2/3</span><a href="#cards" data-example="Sitting MP disqualification">Sitting MP disqualification</a><span class="status changed">Shared by S3</span></li>
+<li><span class="freq" title="O2, O3">2/3</span><a href="#cards" data-example="State trade restrictions">State trade restrictions</a><span class="status changed">Shared by S3</span></li>
+<li><span class="freq" title="O2, O3">2/3</span><a href="#cards" data-example="Sunset of reserved representation">Sunset of reserved representation</a><span class="status changed">Shared by S3</span></li>
+<li><span class="freq" title="O2, O3">2/3</span><a href="#cards" data-example="Tax proposals affecting State interests">Tax proposals affecting State interests</a><span class="status changed">Shared by S3</span></li>
+<li><span class="freq" title="O1">1/3</span><a href="#cards" data-example="Appropriation legislation">Appropriation legislation</a><span class="status changed">Shared by S3</span></li>
+<li><span class="freq" title="O3">1/3</span><a href="#cards" data-example="Assent deadline proposal">Assent deadline proposal</a><span class="status">Stayed unique</span></li>
+<li><span class="freq" title="O1">1/3</span><a href="#cards" data-example="Control of public money answer path">Control of public money answer path</a><span class="status">Stayed unique</span></li>
+<li><span class="freq" title="O3">1/3</span><a href="#cards" data-example="Executive dominance">Executive dominance</a><span class="status">Stayed unique</span></li>
+<li><span class="freq" title="O3">1/3</span><a href="#cards" data-example="Finance Commission recommendations">Finance Commission recommendations</a><span class="status changed">Shared by S3</span></li>
+<li><span class="freq" title="O2">1/3</span><a href="#cards" data-example="Legislative certainty">Legislative certainty</a><span class="status">Stayed unique</span></li>
+<li><span class="freq" title="O1">1/3</span><a href="#cards" data-example="Public debate on objections">Public debate on objections</a><span class="status">Stayed unique</span></li>
+<li><span class="freq" title="O3">1/3</span><a href="#cards" data-example="Publish pending bills and elapsed time">Publish pending bills and elapsed time</a><span class="status">Stayed unique</span></li>
+<li><span class="freq" title="O3">1/3</span><a href="#cards" data-example="Rules for joint sittings and communications">Rules for joint sittings and communications</a><span class="status changed">Shared by S3</span></li>
+<li><span class="freq" title="O2">1/3</span><a href="#cards" data-example="Shamsher Singh">Shamsher Singh</a><span class="status">Stayed unique</span></li>
+<li><span class="freq" title="O2">1/3</span><a href="#cards" data-example="Short-answer priorities">Short-answer priorities</a><span class="status">Stayed unique</span></li>
+<li><span class="freq" title="O2">1/3</span><a href="#cards" data-example="Tamil Nadu Governor litigation">Tamil Nadu Governor litigation</a><span class="status changed">Shared by S3</span></li>
+</ul></div>
+</div>
+<div class="evo-lists" id="evo-s3" hidden>
+<div><h3>Guided only · <span>9</span></h3><ul aria-label="Guided only at S3.3c" tabindex="0">
+<li><a href="#cards" data-example="Article 109 procedure for Money Bills">Article 109 procedure for Money Bills</a><span class="status changed">New by S3</span></li>
+<li><a href="#cards" data-example="Change one fact">Change one fact</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="Commencement">Commencement</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="Comptroller and Auditor General">Comptroller and Auditor General</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="Representation of States and Union territories">Representation of States and Union territories</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="Revenue account and other expenditure">Revenue account and other expenditure</a><span class="status changed">New by S3</span></li>
+<li><a href="#cards" data-example="Staggered reassembly exercise">Staggered reassembly exercise</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="State Legislative Council">State Legislative Council</a><span class="status changed">New by S3</span></li>
+<li><a href="#cards" data-example="Union ordinance expiry">Union ordinance expiry</a><span class="status changed">New by S3</span></li>
+</ul></div>
+<div><h3>Open-ended only · <span>22</span></h3><ul aria-label="Open-ended only at S3.3c" tabindex="0">
+<li><a href="#cards" data-example="Assent deadline proposal">Assent deadline proposal</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="Committee scrutiny">Committee scrutiny</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="Control of public money answer path">Control of public money answer path</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="Deemed passage of a Money Bill">Deemed passage of a Money Bill</a><span class="status changed">New by S3</span></li>
+<li><a href="#cards" data-example="Defection">Defection</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="Exceptional lawmaking comparison">Exceptional lawmaking comparison</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="Executive dominance">Executive dominance</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="Federal autonomy">Federal autonomy</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="Federalism answer path">Federalism answer path</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="Government programme">Government programme</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="Institutional boundaries">Institutional boundaries</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="Legislative certainty">Legislative certainty</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="Legislative cycle">Legislative cycle</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="Ordinance accountability answer path">Ordinance accountability answer path</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="Public debate on objections">Public debate on objections</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="Publish pending bills and elapsed time">Publish pending bills and elapsed time</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="Role of the President answer path">Role of the President answer path</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="Shamsher Singh">Shamsher Singh</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="Short-answer priorities">Short-answer priorities</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="State Council of Ministers">State Council of Ministers</a><span class="status changed">New by S3</span></li>
+<li><a href="#cards" data-example="State policy variation">State policy variation</a><span class="status">Stayed unique</span></li>
+<li><a href="#cards" data-example="State recess for Article 213 (sole Assembly or at least one of two Houses out of session)">State recess for Article 213 (sole Assembly or at least one of two Houses out of session)</a><span class="status changed">New by S3</span></li>
+</ul></div>
+</div>
+</div>
 </details>
 <details class="discussion">
 <summary><span>Tonight’s discussion</span>Does the graph help students recall more on a new question?</summary>
@@ -110,6 +254,7 @@
 </section>
 <div class="cards" id="cards"></div>
 <p class="note">Larger dots have more connections. A dark ring marks your selection. Choose “Highlight differences” to dim names found in all three graphs. Names match exactly across views.</p>
+<a id="back-evo" href="#evolution" hidden>↑ Back to the entity lists</a>
 <section class="detail">
 <div class="title"><div><small>Selected entity</small><h2 id="name"></h2></div><select aria-label="Filter by graph" id="mode"><option value="all">All relationships</option><option value="different">Differences only</option><option value="guided">Guided</option><option value="open">Open-ended</option><option value="combined">Hybrid</option></select></div>
 <p class="note">Each row groups links with the same direction, wording and qualification. Select the other entity to follow a link.</p><div id="rows"></div></section>
@@ -167,6 +312,34 @@ $('cards').onpointermove=e=>{let el=$('t'),i=e.target.dataset.i;el.hidden=i==nul
 $('cards').onpointerleave=()=>$('t').hidden=true
 $('find').onsubmit=e=>{e.preventDefault();let q=$('search').value.trim().toLowerCase(),s=q&&(names.find(n=>n.toLowerCase()===q)||names.find(n=>n.toLowerCase().includes(q)));if(s)select(s);else $('msg').textContent='Choose an entity from the search list.'}
 function toggled(v){diff=v;$('diff').classList.toggle('active',v);$('diff').setAttribute('aria-pressed',v);$('diff').textContent=v?'Show all entities':'Highlight differences';$('mode').value=v?'different':'all';render()}
+function showEvolution(stage){
+ const initial=stage==='s0', filter=$('changes-only').checked
+ for(const key of ['s0','s3']){
+  const active=stage===key
+  $('show-'+key).setAttribute('aria-pressed',String(active))
+  $('evo-'+key).hidden=!active
+ }
+ $('changes-label').textContent=initial?'Only show the 17 that became shared':'Only show the 7 new entities'
+ $('evo-info').textContent=(initial?'The fraction shows how many of the three runs found each entity. ':'“New by S3” means the entity was absent from both S0 lists. ')+'Scroll each list to see more. Select a name to see it in the final graphs.'
+ for(const list of $('evo-'+stage).querySelectorAll('ul')){
+  let visible=0
+  for(const row of list.children){
+   row.hidden=filter&&!row.querySelector('.changed')
+   if(!row.hidden)visible++
+  }
+  list.previousElementSibling.querySelector('span').textContent=visible
+  list.scrollTop=0
+ }
+}
+for(const stage of ['s0','s3'])$('show-'+stage).onclick=()=>showEvolution(stage)
+$('changes-only').onchange=()=>showEvolution($('evo-s0').hidden?'s3':'s0')
+showEvolution('s0')
+document.querySelectorAll('#evolution a[data-example]').forEach(link=>link.addEventListener('click',()=>{
+  toggled(false)
+  select(link.dataset.example)
+  $('back-evo').hidden=false
+}))
+$('back-evo').onclick=()=>{$('evolution').open=true}
 document.querySelectorAll('.walk a[data-example]').forEach(link=>link.addEventListener('click',()=>{
   toggled(false)
   select(link.dataset.example)
