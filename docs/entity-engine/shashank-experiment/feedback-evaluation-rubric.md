@@ -31,6 +31,4 @@ A brief acknowledgement can earn **Good** on every criterion when the outline is
 
 **SHG example** — A student wrote “financial autonomy” and “balanced diet”. A useful cue is “If a woman earns more, who decides how that income is spent?” Crediting the student with a specific scheme found only in the notes would invent recall.
 
-## Separate work in progress
-
-The proposed student assessment covers introduction, identification of dimensions, point adequacy, point quality, way forward when needed, conclusion and presentation. Section scores are still open. Keep these separate from the five feedback ratings and leave the experiment prompt unchanged.
+The [seven-part answer rubric](answer-evaluation.md) guides generation. Keep the above five criteria for comparing feedback. See [run prompts](run-prompts.md) for the verification and control runs.

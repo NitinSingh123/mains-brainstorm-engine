@@ -2,7 +2,7 @@
 
 **[Download the complete experiment kit (ZIP, 13 MB)](./Anviksha-Shashank.zip?raw=true)**
 
-The ZIP includes all 116 study pages in PDF and JSONL, the 12 questions, these instructions, the source map and checksums. Use one copy of each page for indexing. Keep the question bank outside the index.
+The ZIP includes all 116 study pages in PDF and JSONL, the 12 questions, the shared rubrics, run prompts, these instructions, the source map and checksums. Use one copy of each page for indexing. Keep the question bank outside the index.
 
 [Timed questions](./Questions.pdf) · [Question CSV](./questions.csv) · [Source pages](./sources.md) · [Experiment design](../feedback-experiment/)
 
@@ -34,13 +34,13 @@ Use the same supplied passages, questions, original responses, feedback model, e
 
 ## 3. Use one feedback prompt
 
-> Read the question and outline. Recognise one specific strength where earned. If the outline covers the demand sufficiently, say so and stop. Otherwise develop the student's own idea first. Offer at most two useful suggestions and one short recall cue, all within 95 words. Accept shorthand and alternative valid arguments. Use only the supplied passages for factual additions and cite their IDs. Distinguish what the student wrote from what the notes contain. Never assume the student studied or forgot a passage.
+Use the [seven-part answer rubric](answer-evaluation.md) and [shared prompts and verification checks](run-prompts.md) for every method. Freeze one demand framework and three sets of searches per question. Start with a 3,000-token evidence budget. Keep every attempt independent.
 
-**Example from the SHG pilot** — “You mentioned financial autonomy and diet quality. If a woman earns more, who decides how that income is spent?” Avoid crediting the student with examples found only in the notes. Check that each citation supports the claim.
+Generate a full diagnosis, a retry hint and a short reveal. Compare the multi-stage pipeline with a single-pass control separately. The current experiment uses textual feedback only.
 
 ## 4. Return one results file and a separate answer key
 
-Give Nitin 12 groups of six replies, shuffled within each question. Include the question, original brainstorm, anonymous reply ID, feedback and cited passages. Keep the mapping from reply IDs to methods separate until review. Record time and cost where available.
+Give Nitin 12 groups of six replies, shuffled within each question. Include the question, original brainstorm, anonymous reply ID, hint, reveal, detailed diagnosis and cited passages. Keep the mapping from reply IDs to methods separate until review. Record time and cost where available.
 
 Nitin will rate question understanding, personalisation, educational value, accuracy and simplicity using Good, Needs improvement or Poor. He will flag critical errors and choose the best two replies or none. No scoring or UPSC preparation is required from you.
 
