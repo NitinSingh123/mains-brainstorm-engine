@@ -15,3 +15,6 @@ students/
 .idea/
 __pycache__/
 .venv/
+
+# Isolated environment for the local MLX prototype
+.venv-anviksha/

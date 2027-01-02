@@ -1,0 +1,41 @@
+#!/bin/bash
+# Bootstrap a repo-local environment. Never read another project's API keys.
+set -eu
+cd "$(dirname "$0")"
+umask 077
+if [[ "$(uname -s)" != Darwin || "$(uname -m)" != arm64 ]]; then
+  echo "Local inference requires an Apple Silicon Mac and native arm64 terminal." >&2
+  exit 1
+fi
+if ! xcrun --find swiftc >/dev/null 2>&1; then
+  echo "Install the Xcode command line tools with xcode-select --install first." >&2
+  exit 1
+fi
+if ! command -v uv >/dev/null; then
+  echo "Install uv (for example, brew install uv) and run ./setup-anviksha again." >&2
+  exit 1
+fi
+mkdir -p students/anviksha
+swiftc -O studio/Reader.swift -o students/anviksha/reader
+if [[ ! -x .venv-anviksha/bin/python ]]; then
+  uv venv --python 3.12 .venv-anviksha
+fi
+uv pip install --python .venv-anviksha/bin/python -r studio/requirements.txt -r requirements.txt
+.venv-anviksha/bin/python - <<'PY'
+import os
+from pathlib import Path
+from huggingface_hub import snapshot_download
+
+if os.getenv("ANVIKSHA_MODEL"):
+    dest=Path(os.environ["ANVIKSHA_MODEL"])
+else:
+    dest=Path("students/anviksha/model")
+    snapshot_download("mlx-community/Qwen3-4B-4bit",
+                      revision="4dcb3d101c2a062e5c1d4bb173588c54ea6c4d25",
+                      allow_patterns=["*.json","*.safetensors","merges.txt"],
+                      local_dir=dest)
+for name in ("config.json","tokenizer.json","model.safetensors"):
+    if not (dest/name).is_file():
+        raise SystemExit(f"Missing {name} under {dest}. Check the download and rerun setup.")
+PY
+echo 'Setup complete. Run ./anviksha and open http://127.0.0.1:8765/'

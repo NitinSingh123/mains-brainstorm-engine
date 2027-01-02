@@ -1,3 +1,39 @@
+# Anviksha · PDF practice pilot
+
+[Architecture and design decisions](docs/08-anviksha-architecture.md) · [Screen flows and student journey](docs/06-prototype-design.md) · [Earlier PRD](docs/05-prototype-prd.md)
+
+## Run the prototype on an Apple Silicon Mac
+
+Use a native arm64 terminal with Git, Xcode command line tools and [uv](https://docs.astral.sh/uv/). If needed, run `xcode-select --install` and install uv with `brew install uv`. The first setup downloads Python 3.12 if needed, dependencies and about 2.3 GB of [Qwen3 4B weights](https://huggingface.co/mlx-community/Qwen3-4B-4bit). No API key or previous experiment folders are required. Windows and Linux are currently unsupported because the PDF reader, OCR, embeddings and local inference use Apple frameworks.
+
+```bash
+git clone --branch local-prototype --single-branch https://github.com/NitinSingh123/mains-brainstorm-engine.git
+cd mains-brainstorm-engine
+./setup-anviksha
+./anviksha
+```
+
+Open [the practice desk](http://127.0.0.1:8765/). Stop with Ctrl+C. Next time, run just `./anviksha`. Use `./anviksha --port 8766` if the default port is busy. To run the regression suite use `.venv-anviksha/bin/python -m unittest discover -s tests`.
+
+## Five-minute check
+
+1. Under **My notes**, add a PDF you can use for testing. A blank library is expected on a fresh clone. For a quick source check, make a one-page PDF with the sentence “NABARD initiated the SHG Bank Linkage Programme in 1992 with RBI support.” Search for NABARD and open the page.
+2. Under **Set up practice**, choose Q5 and **Full answer**. Try “RBI initiated the SHG Bank Linkage Programme in 1992. A bank loan can help a group finance a sewing machine beyond the reach of pooled savings.”
+3. Check whether the hint flags the attribution without disclosing the correction. Retry with NABARD in place of RBI. Check the original answer, correction, PDF page and retry explanation. Compare the seven review sections under **Progress**. Model output can vary.
+4. Switch profiles to check that the second library and history are empty. You can also practise without notes.
+
+## Configuration and privacy
+
+Run only on localhost. Profiles are for one trusted local user. PDFs, student history and model weights stay under the ignored `students/anviksha/` directory. The Python environment is in `.venv-anviksha/`. The original experiment installation remains a fallback. For custom installations, export `ANVIKSHA_MODEL` with an absolute path to an existing MLX Qwen3 model directory before setup and launch. `ANVIKSHA_PYTHON` can override the runtime interpreter.
+
+Optional remote evaluation requires both `ANVIKSHA_GPT` set to a compatible chat model name and `OPENAI_API_KEY` supplied privately. This sends questions, answers and selected text to OpenAI and may incur charges. Leave both unset for local inference. The remote adapter has not been live-tested.
+
+---
+
+## Earlier demo and research notes
+
+The instructions below apply to the older `run.py` demo. Use the launcher above for the current prototype.
+
 # Mains Brainstorm Engine
 
 A brainstorming coach for UPSC Mains aspirants. It trains points to come to

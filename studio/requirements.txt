@@ -1,0 +1,6 @@
+# Apple Silicon, Python 3.12. Local evaluator and model download.
+mlx-lm==0.32.2
+mlx==0.33.0
+transformers==5.27.1
+huggingface-hub==2.9.0
+tokenizers==0.23.3

@@ -1,0 +1,20 @@
+#!/bin/bash
+set -eu
+cd "$(dirname "$0")"
+umask 077
+mkdir -p students/anviksha
+if [[ ! -x students/anviksha/reader || studio/Reader.swift -nt students/anviksha/reader ]]; then
+  swiftc -O studio/Reader.swift -o students/anviksha/reader
+fi
+if [[ -n "${ANVIKSHA_GPT:-}" ]]; then
+  exec "${ANVIKSHA_PYTHON:-python3}" anviksha.py "$@"
+fi
+runtime="${ANVIKSHA_PYTHON:-.venv-anviksha/bin/python}"
+if [[ -z "${ANVIKSHA_PYTHON:-}" && ! -x "$runtime" && -x ../output/shg-B/.venv/bin/python ]]; then
+  runtime=../output/shg-B/.venv/bin/python
+fi
+if ! command -v "$runtime" >/dev/null; then
+  echo 'Run ./setup-anviksha first. See README.md for prerequisites.' >&2
+  exit 1
+fi
+exec "$runtime" anviksha.py "$@"
