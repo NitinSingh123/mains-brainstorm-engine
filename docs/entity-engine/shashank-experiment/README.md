@@ -43,3 +43,5 @@ Use the same supplied passages, questions, original responses, feedback model, e
 Give Nitin 12 groups of six replies, shuffled within each question. Include the question, original brainstorm, anonymous reply ID, feedback and cited passages. Keep the mapping from reply IDs to methods separate until review. Record time and cost where available.
 
 Nitin will rate question understanding, personalisation, educational value, accuracy and simplicity using Good, Needs improvement or Poor. He will flag critical errors and choose the best two replies or none. No scoring or UPSC preparation is required from you.
+
+[Open the feedback evaluation rubric](feedback-evaluation-rubric.md) for rating examples, critical errors and blind review steps.
